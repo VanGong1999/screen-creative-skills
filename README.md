@@ -8,6 +8,8 @@
 > 版本：2.2.0 | 更新日期：2026-10-12  
 > 兼容：**Claude Code** · **Cursor** · **Codex**（Agent Skills 开放格式） 
 
+我在 [**X @huahua11022**](https://x.com/huahua11022) 分享剧本评估、分镜设计和 AI 创作技巧，欢迎关注。
+
 ---
 ## 剧本知识库：
 https://github.com/VanGong1999/skills
