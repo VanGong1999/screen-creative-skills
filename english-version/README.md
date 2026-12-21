@@ -463,6 +463,8 @@ script-evaluator → story-summarizer → character-profile → script-evaluator
 
 Each skill is a standard Agent Skills folder (`SKILL.md` + optional `references/`). Install with the repo script (from repo root):
 
+To test `character-profile` on a story excerpt before installing all 31 skills locally, you can [run Character Profile Expert online](https://socialistic.ai/en/skill/character-profile-2dcb40?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) by pasting text or uploading a document.
+
 ```bash
 ./scripts/install-skills.sh claude en   # → ~/.claude/skills
 ./scripts/install-skills.sh cursor en   # → ~/.cursor/skills
