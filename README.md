@@ -477,8 +477,10 @@ script-evaluator → story-summarizer → character-profile → script-evaluator
 
 本仓库每个 skill 都是标准 Agent Skills 目录（`SKILL.md` + 可选 `references/`），三端可共用。用安装脚本一键软链到对应目录即可（推荐，升级仓库后自动生效）。
 
+如果只想先试跑 `character-profile`（人物小传生成专家），无需克隆整套 31 个 skills，可以直接[在线试用人物小传生成专家](https://socialistic.ai/zh/skill/character-profile-2dcb40?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)（粘贴故事文本或上传文档即可产出五段式人物小传）。
+
 ```bash
-git clone https://github.com/GongLingRui/screen-creative-skills.git
+git clone https://github.com/VanGong1999/screen-creative-skills.git
 cd screen-creative-skills
 
 # 中文 skills（默认）
