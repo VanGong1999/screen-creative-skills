@@ -1,0 +1,58 @@
+# ==============================================================================
+# 04_wan22_moe_lora_diffusion_pipe.toml
+# Wan 2.2 14B MoE（高噪专家 High-Noise + 低噪专家 Low-Noise）LoRA 训练配置
+# 适配框架: tdrussell/diffusion-pipe (https://github.com/tdrussell/diffusion-pipe)
+# 核心要点:
+#   Wan 2.2 采用 MoE 双专家架构，必须按信噪比边界分别训练或分阶段切换：
+#   - High-Noise Expert (min_t=0.875, max_t=1.0): 控制全局构图、运镜轨迹与大动作结构
+#   - Low-Noise Expert  (min_t=0.0,   max_t=0.875): 控制人脸五官一致性、皮肤纹理与微观细节
+#   实战建议：角色/画风 LoRA 重点训 Low-Noise Expert，或分别训两个权重在 ComfyUI 分别挂载。
+# ==============================================================================
+
+output_dir = "./output/wan22_moe_low_noise_lora"
+dataset = "./configs/wan22_dataset.toml"   # 指向符合 diffusion-pipe 格式的数据集 TOML
+
+epochs = 40
+micro_batch_size_per_gpu = 1
+pipeline_stages = 1
+gradient_accumulation_steps = 4
+gradient_clipping = 1.0
+warmup_steps = 50
+
+# 验证与保存策略
+eval_every_n_epochs = 5
+eval_before_first_step = false
+eval_micro_batch_size_per_gpu = 1
+eval_gradient_accumulation_steps = 1
+save_every_n_epochs = 5
+checkpoint_every_n_minutes = 60
+activation_checkpointing = "unsloth"       # 显著降低 14B MoE 激活显存占用
+partition_method = "parameters"
+save_dtype = "bfloat16"
+caching_batch_size = 1
+steps_per_print = 5
+video_clip_mode = "single_beginning"
+
+[model]
+type = "wan"
+ckpt_path = "/models/Wan2.2-T2V-A14B"
+# 指定单专家权重路径（若训高噪专家，请切换为 high_noise_model 并设 min_t=0.875, max_t=1.0）
+transformer_path = "/models/Wan2.2-T2V-A14B/low_noise_model"
+dtype = "bfloat16"
+transformer_dtype = "float8"             # FP8 量化主干，支持 24GB~48GB 单卡训练
+timestep_sample_method = "logit_normal"
+min_t = 0.0
+max_t = 0.875
+
+[adapter]
+type = "lora"
+rank = 32
+alpha = 16
+dtype = "bfloat16"
+
+[optimizer]
+type = "adamw_optimi"
+lr = 1.5e-4
+betas = [0.9, 0.99]
+weight_decay = 0.01
+eps = 1e-8

@@ -1,0 +1,30 @@
+{
+  "template_name": "FrameWeave_AI_Film_PostProduction_Scaffold_v1",
+  "naming_convention": "{ProjectCode}_{Episode}_{Scene}_{Shot}_{Model}_{Take}_{Version}.{ext}",
+  "example_filename": "FW01_EP01_SC03_SH012_KLING_T02_v01.mp4",
+  "directories": [
+    "00_Admin_Docs/01_Scripts_StoryBible",
+    "00_Admin_Docs/02_ShotLists_Storyboards",
+    "00_Admin_Docs/03_Client_Notes_Approvals",
+    "01_Media_Raw_AI/01_Keyframes_Stills",
+    "01_Media_Raw_AI/02_Video_Takes_Selected",
+    "01_Media_Raw_AI/03_Video_Takes_Rejects_Archive",
+    "01_Media_Raw_AI/04_3D_Greybox_Passes",
+    "02_Audio/01_Dialogue_TTS_VO",
+    "02_Audio/02_Ambience_RoomTone",
+    "02_Audio/03_SFX_Foley",
+    "02_Audio/04_Music_Stems",
+    "03_Projects/01_DaVinci_Resolve",
+    "03_Projects/02_Premiere_Pro",
+    "03_Projects/03_AfterEffects_Nuke_VFX",
+    "04_VFX_Upscale_Renders/01_Deflicker_Upscale_4K",
+    "04_VFX_Upscale_Renders/02_Inpaint_Logo_Comp",
+    "05_Color_LUTs_Overlays/01_Show_LUTs",
+    "05_Color_LUTs_Overlays/02_FilmGrain_Halation",
+    "06_Subtitles_Graphics/01_SRT_ASS",
+    "06_Subtitles_Graphics/02_TitleCards_LowerThirds",
+    "07_Exports_Deliverables/01_WIP_Review_Proxies",
+    "07_Exports_Deliverables/02_Master_ProRes422HQ",
+    "07_Exports_Deliverables/03_Web_9x16_16x9_H264_Final"
+  ]
+}

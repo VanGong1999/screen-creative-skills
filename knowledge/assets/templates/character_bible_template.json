@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "FW_DEMO_001",
+  "characters": [
+    {
+      "character_id": "CHAR_LINMO",
+      "name_zh": "林默",
+      "name_en": "Lin Mo",
+      "role": "Protagonist / Investigative Journalist",
+      "age": 28,
+      "gender": "Female",
+      "ethnicity_and_build": "East Asian, 168cm, slender athletic build, composed posture",
+      "visual_anchors": {
+        "face_bone_structure": "Oval face with defined jawline, dark monolid-to-subtle-double eyes, quiet resolute gaze, small natural mole below left cheekbone, natural unretouched skin pores",
+        "hair": "Shoulder-length dark straight hair tucked loosely behind right ear, slightly damp strands in rain scenes",
+        "non_face_silhouettes": [
+          "Matte dark charcoal double-breasted trench coat",
+          "Minimal silver rectangular wristwatch on left wrist",
+          "No dangling earrings (avoids frame-to-frame earring mismatch)"
+        ]
+      },
+      "model_consistency_assets": {
+        "trigger_word": "ohwx_linmo",
+        "flux_lora_path": "models/loras/char_linmo_flux_dev_r16_step1250.safetensors",
+        "flux_lora_weight": 0.8,
+        "wan_lora_path": "models/loras/char_linmo_wan22_low_noise_r32.safetensors",
+        "wan_lora_weight": 0.85,
+        "reference_sheets": {
+          "front_neutral": "assets/chars/CHAR_LINMO/ref_01_front_neutral.png",
+          "three_quarter_left": "assets/chars/CHAR_LINMO/ref_02_3q_left.png",
+          "profile_right": "assets/chars/CHAR_LINMO/ref_03_profile_right.png",
+          "full_body_trench": "assets/chars/CHAR_LINMO/ref_04_full_ward01.png"
+        },
+        "kling_elements_id": "elem_linmo_v1",
+        "anchor_seed": 420198
+      },
+      "wardrobe_table": [
+        {
+          "wardrobe_id": "WARD_01_TRENCH",
+          "scenes": [
+            "S01",
+            "S02"
+          ],
+          "description": "Matte dark charcoal water-resistant trench coat (solid color, zero stripes/plaid to prevent moire), dark navy knit turtleneck underneath, black leather ankle boots",
+          "continuity_notes": "Shoulders and lapels visibly rain-damp in S01 and early S02; dries slightly by S02_SH090"
+        },
+        {
+          "wardrobe_id": "WARD_02_DAY_COAT",
+          "scenes": [
+            "S03_FLASHBACK"
+          ],
+          "description": "Muted olive cotton utility jacket over off-white crew-neck shirt, worn canvas messenger bag",
+          "continuity_notes": "Dry daytime look, hair tied in low ponytail"
+        }
+      ],
+      "voice_and_audio": {
+        "tts_provider": "F5-TTS / ElevenLabs / MiniMax Speech-02",
+        "voice_id": "voice_linmo_zh_calm_v2",
+        "pitch_and_timbre": "Alto, restrained, crisp diction with subtle breathiness under tension",
+        "speaking_pace_chars_per_sec": "3.2 - 3.8 Mandarin chars/sec (optimal for LatentSync 1.5 / Seedance lip-sync)"
+      },
+      "forbidden_traits": [
+        "No influencer glossy makeup or plastic airbrushed skin",
+        "No exaggerated toothy commercial smile",
+        "No fine pinstripe or checkered fabrics",
+        "No eye contact directly into camera lens"
+      ],
+      "character_arc": "Enters the archive convinced her father's case was a bureaucratic cover-up; discovers the archivist erased the reel to protect her, shifting from cold pursuit to conflicted silence."
+    },
+    {
+      "character_id": "CHAR_CHENXU",
+      "name_zh": "陈序",
+      "name_en": "Chen Xu",
+      "role": "Deuteragonist / Veteran Film Archivist",
+      "age": 52,
+      "gender": "Male",
+      "ethnicity_and_build": "East Asian, 174cm, slightly stooped shoulders, calm deliberate movements",
+      "visual_anchors": {
+        "face_bone_structure": "Weathered angular face, deep laugh lines and tired under-eye shadows, thinning dark hair with silver-gray streaks at both temples, short neatly trimmed stubble",
+        "eyewear": "Thin matte gunmetal round wire-rimmed glasses (anti-reflective coating, avoid heavy glare in prompts)",
+        "non_face_silhouettes": [
+          "Heavy dark brown wool shawl-collar cardigan",
+          "Faded light-gray button-down shirt",
+          "White cotton archival glove optional only for film-handling inserts"
+        ]
+      },
+      "model_consistency_assets": {
+        "trigger_word": "ohwx_chenxu",
+        "flux_lora_path": "models/loras/char_chenxu_flux_dev_r16_step1250.safetensors",
+        "flux_lora_weight": 0.82,
+        "wan_lora_path": "models/loras/char_chenxu_wan22_low_noise_r32.safetensors",
+        "wan_lora_weight": 0.85,
+        "reference_sheets": {
+          "front_neutral": "assets/chars/CHAR_CHENXU/ref_01_front_neutral.png",
+          "three_quarter_right": "assets/chars/CHAR_CHENXU/ref_02_3q_right.png",
+          "profile_left": "assets/chars/CHAR_CHENXU/ref_03_profile_left.png",
+          "full_body_cardigan": "assets/chars/CHAR_CHENXU/ref_04_full_ward01.png"
+        },
+        "kling_elements_id": "elem_chenxu_v1",
+        "anchor_seed": 520811
+      },
+      "wardrobe_table": [
+        {
+          "wardrobe_id": "WARD_01_CARDIGAN",
+          "scenes": [
+            "S02"
+          ],
+          "description": "Heavyweight dark brown ribbed wool cardigan (solid matte weave), muted slate-gray Oxford shirt unbuttoned at collar, dark charcoal wool trousers",
+          "continuity_notes": "Glasses stay on throughout S02; cardigan buttons fastened on bottom two buttons only"
+        }
+      ],
+      "voice_and_audio": {
+        "tts_provider": "F5-TTS / MiniMax Speech-02",
+        "voice_id": "voice_chenxu_zh_baritone_v1",
+        "pitch_and_timbre": "Deep weathered baritone, measured pauses, slight gravel at sentence endings",
+        "speaking_pace_chars_per_sec": "2.8 - 3.4 Mandarin chars/sec"
+      },
+      "forbidden_traits": [
+        "No thick opaque reflections hiding eyes behind glasses",
+        "No abrupt posture straightening or youthful skin smoothing",
+        "No melodramatic shouting or tearing up"
+      ],
+      "character_arc": "Has waited twelve years in self-imposed subterranean exile for Lin Mo to arrive; hands over the final reel with quiet resignation, accepting the cost of his past choice."
+    }
+  ]
+}

@@ -1,0 +1,2087 @@
+{
+  "style-3d-cgi-motion": [
+    {
+      "sub_style": "ue5_octane_photoreal_cg",
+      "count": 19968,
+      "recipe": ""
+    },
+    {
+      "sub_style": "3d_cg_unreal",
+      "count": 19966,
+      "recipe": ""
+    },
+    {
+      "sub_style": "3d_ue5_cgi_render",
+      "count": 2418,
+      "recipe": ""
+    },
+    {
+      "sub_style": "c4d_octane_frosted_glass_motion",
+      "count": 1304,
+      "recipe": "`Cinema 4D Octane commercial motion design, floating translucent frosted-glass geometric ribbons with creamy pastel subsurface scattering, soft studio rim light, silky 60fps minimalist loop`"
+    },
+    {
+      "sub_style": "pixel_ps1_voxel_retro_game",
+      "count": 1149,
+      "recipe": "16-bit Pixel Art / PS1-PS2 复古低模 3D / Voxel 体素 / 等距 RPG"
+    },
+    {
+      "sub_style": "mechanical_exploded_transparent_tech",
+      "count": 1100,
+      "recipe": "- 锚点：`hyper-detailed isometric exploded-view cutaway of a Swiss mechanical tourbillon watch, suspended brushed titanium gears, ruby bearings and hairspring floating in precision alignment on matte studio backdrop`"
+    },
+    {
+      "sub_style": "photogrammetry_hyperreal_ruins_scan",
+      "count": 146,
+      "recipe": "`Quixel Megascans photogrammetry-grade hyperreal 3D scan of damp moss-covered Roman aqueduct ruins, microscopic lichen, weathered limestone pores and wet mud specular micro-detail`"
+    },
+    {
+      "sub_style": "abstract_liquid_glass_iridescent_3d",
+      "count": 61,
+      "recipe": "abstract iridescent liquid glass sculpture, Apple keynote 3D motion graphics, clean chromatic dispersion & glass refraction on seamless studio backdrop | 科技产品发布会/UI 动态背景/品牌片头"
+    },
+    {
+      "sub_style": "rube_goldberg_satisfying_3d_loop",
+      "count": 54,
+      "recipe": "`oddly satisfying 60fps 3D Rube Goldberg kinetic sculpture loop, polished brass marbles rolling seamlessly across pastel matte ceramic ramps and wooden chimes, crisp tactile studio lighting`"
+    },
+    {
+      "sub_style": "cnc_milling_titanium_metal_coolant_sparks_macro",
+      "count": 6,
+      "recipe": "五轴 CNC 精密铣削钛合金、银亮金属切屑飞溅与冷却液高速折射 | 100mm 微距 240fps 升格工业特写"
+    },
+    {
+      "sub_style": "bauhaus_kinetic_3d_typography_title",
+      "count": 4,
+      "recipe": "Bauhaus kinetic 3D motion graphics title sequence, bold primary red-yellow-blue geometric cylinders & clean sans-serif blocks flipping in crisp isometric studio choreography | 商业片头包装/设计节与品牌动态视觉"
+    }
+  ],
+  "style-aerial-sports-fpv": [
+    {
+      "sub_style": "aerial_fpv_onetake",
+      "count": 11379,
+      "recipe": ""
+    },
+    {
+      "sub_style": "aerial_fpv_drone_onetake",
+      "count": 3850,
+      "recipe": ""
+    },
+    {
+      "sub_style": "extreme_sports_phantom_1000fps",
+      "count": 2904,
+      "recipe": "- 锚点：`captured on Phantom Flex4K at 1000fps ultra slow-motion, razor-sharp frozen rubber smoke and glowing brake rotor sparks during midnight drift, individual water droplets suspended mid-air`"
+    },
+    {
+      "sub_style": "desert_rally_dakar_sand_rooster_tail_helicopter",
+      "count": 50,
+      "recipe": "达喀尔拉力赛越野车翻越金色沙丘、巨型沙尘尾流冲天、烈日硬阴影 | 航拍低空并线高速追拍（Heli Chase）"
+    },
+    {
+      "sub_style": "grand_canyon_red_rock_helicopter_sunset",
+      "count": 46,
+      "recipe": "大峡谷红岩峭壁日落直升机航拍 | `Grand Canyon monumental layered red sandstone cliffs bathed in fiery crimson-gold sunset light, deep purple canyon shadows, dramatic low-altitude helicopter aerial sweep, IMAX 70mm`"
+    },
+    {
+      "sub_style": "volcanic_obsidian_lava_flow_aerial_night_glow",
+      "count": 44,
+      "recipe": "无人机垂直俯拍缓慢平移 | cracked black obsidian crust, incandescent molten orange-red magma rivers, rising heat shimmer & glowing embers"
+    },
+    {
+      "sub_style": "abandoned_soviet_brutalist_monument_snow_drone",
+      "count": 38,
+      "recipe": "无人机大拉远+风雪前景 | massive weathered raw concrete geometry, overcast flat winter sky, blowing snow drift, solitary scale figure"
+    },
+    {
+      "sub_style": "swiss_glacier_paraglider_mountain_pov",
+      "count": 26,
+      "recipe": "瑞士雪山冰川滑翔伞第一人称 | `Swiss Alps paraglider soaring over jagged snow-capped peaks and glacial blue crevasses, wide-angle 16mm GoPro chest POV, crisp high-altitude sunlight, exhilarating wind motion`"
+    },
+    {
+      "sub_style": "savanna_golden_dust_migration_aerial",
+      "count": 18,
+      "recipe": "东非大草原金色扬尘大迁徙航拍 | `East African Serengeti savanna at golden hour, thousands of wildebeest migrating across dusty ochre plains, backlit golden dust clouds, lone acacia tree silhouettes, sweeping low-altitude helicopter aerial shot, BBC Earth 600mm telephoto`"
+    },
+    {
+      "sub_style": "hot_air_balloons_cappadocia_sunrise_aerial",
+      "count": 16,
+      "recipe": "卡帕多奇亚热气球日出奇岩航拍 | `Cappadocia Turkey at golden sunrise, hundreds of colorful hot air balloons floating above surreal fairy chimney rock formations, warm low directional dawn sun, sweeping cinematic drone wide shot`"
+    },
+    {
+      "sub_style": "fpv_drone_canyon_waterfall_dive_onetake",
+      "count": 14,
+      "recipe": "FPV 穿越机贴崖俯冲穿越大瀑布水雾、阳光彩虹折射、高速广角畸变 | 14mm 超广角 FPV 第一人称一镜到底"
+    },
+    {
+      "sub_style": "sunlit_lavender_fields_provence_drone_golden",
+      "count": 14,
+      "recipe": "普罗旺斯紫色薰衣草田垄几何线条、金色夕阳长影、微风麦浪起伏 | 无人机低空匀速顺垄飞越"
+    },
+    {
+      "sub_style": "ultra_wide_14mm_low_angle_skateboard_fisheye_street",
+      "count": 12,
+      "recipe": "14mm 超广角贴地仰拍滑板飞跃 | dynamic 14mm ultra-wide perspective distortion, crisp concrete textures, sun-flared urban skatepark"
+    },
+    {
+      "sub_style": "amazon_canopy_emerald_river_mist_aerial",
+      "count": 11,
+      "recipe": "亚马逊雨林翡翠蜿蜒河道航拍 | `Amazon rainforest endless emerald tree canopy, sinuous muddy-jade river winding through low morning condensation mist, sweeping high-altitude National Geographic helicopter aerial`"
+    },
+    {
+      "sub_style": "arctic_icebreaker_ship_cracking_frozen_sea_aerial",
+      "count": 10,
+      "recipe": "无人机高空俯拍破冰船劈开冰原 | bright red hull icebreaker carving dark water wake, vast cracked white sea ice floes, crisp pale polar sun"
+    },
+    {
+      "sub_style": "alpine_cablecar_snowy_peaks_golden_alpenglow",
+      "count": 8,
+      "recipe": "阿尔卑斯雪山缆车穿越云海、落日金山（Alpenglow）粉金雪峰、冰晶反光 | 24mm 车厢窗外航拍跟随穿云"
+    },
+    {
+      "sub_style": "arctic_icebreaker_ship_cracking_frozen_sea",
+      "count": 6,
+      "recipe": "极地破冰船橙红船首碾碎蓝白冰层、冰块飞溅与低温海雾、冷峻天光 | 无人机高空斜俯角缓慢拉升跟拍"
+    },
+    {
+      "sub_style": "autumn_steam_train_viaduct_golden_foliage_aerial",
+      "count": 6,
+      "recipe": "复古蒸汽火车吐白烟驶过红叶山谷石拱高架桥、秋日斜阳史诗构图 | 航拍斜侧高速平行跟拍"
+    },
+    {
+      "sub_style": "coral_atoll_turquoise_sandbar_drone_topdown",
+      "count": 6,
+      "recipe": "热带珊瑚环礁蓝绿浅滩上帝视角 | `Maldives tropical coral atoll from 90-degree top-down drone view, luminous turquoise shallow lagoon meeting deep cobalt ocean drop-off, white curved sandbar and gentle foaming wave ripples`"
+    },
+    {
+      "sub_style": "rodeo_bull_rider_stadium_dust_backlight",
+      "count": 6,
+      "recipe": "斗牛竞技场黄金逆光、漫天扬尘光柱、慢动作汗水与皮革质感 | 135mm 长焦 120fps 升格侧跟拍"
+    },
+    {
+      "sub_style": "snowy_trans_siberian_railway_forest_sunrise",
+      "count": 6,
+      "recipe": "西伯利亚雪原森林列车穿行、金红极寒日出穿透白桦林霜雾、火车头蒸汽 | 航拍低空顺铁轨平行匀速跟拍"
+    },
+    {
+      "sub_style": "southeast_asian_floating_market_dawn_mist_drone_boats",
+      "count": 6,
+      "recipe": "无人机晨雾低空掠过水上木船集市 | colorful tropical fruits piled on wooden sampans, golden sunrise mist over river canal, rippling wakes"
+    },
+    {
+      "sub_style": "volcanic_lava_waterfall_ocean_steam_aerial",
+      "count": 6,
+      "recipe": "炽红熔岩瀑布倾泻入海、巨量白色蒸汽柱翻涌、黑曜石礁岸 | 无人机高空俯冲拉升（FPV Dive-to-Reveal）"
+    },
+    {
+      "sub_style": "wingsuit_basejump_alpine_cliff_pov_gopro",
+      "count": 6,
+      "recipe": "翼装飞行员贴近阿尔卑斯绝壁高速俯冲、云海掠过、极限速度压迫感 | 16mm 头盔 POV 第一人称极速穿梭"
+    },
+    {
+      "sub_style": "neon_cyber_rooftop_parkour_rain",
+      "count": 4,
+      "recipe": "赛博高楼天台雨夜跑酷 FPV | `cyberpunk skyscraper rooftop parkour in pouring rain, first-person wide-angle 14mm FPV dash jumping across neon billboard ledges, drenched concrete reflections, magenta and electric cyan city abyss below, motion blur`"
+    }
+  ],
+  "style-anime-donghua": [
+    {
+      "sub_style": "anime_2d_general",
+      "count": 36417,
+      "recipe": ""
+    },
+    {
+      "sub_style": "anime_2d",
+      "count": 24006,
+      "recipe": ""
+    },
+    {
+      "sub_style": "ghibli_handpainted_pastoral_clouds",
+      "count": 9434,
+      "recipe": "`Studio Ghibli hand-painted gouache summer pastoral landscape, towering luminous cumulonimbus clouds over wind-rippled emerald meadow, warm nostalgic golden sunlight, gentle fluttering linen dress`"
+    },
+    {
+      "sub_style": "shinkai_twilight_clouds_lensflare",
+      "count": 7739,
+      "recipe": "`Makoto Shinkai twilight anime sky, hyper-detailed towering violet-pink-gold clouds crisscrossed by silhouetted utility power lines, dazzling prismatic lens flare glinting off raindrop-covered train window`"
+    },
+    {
+      "sub_style": "retro_90s_anime_ova",
+      "count": 6289,
+      "recipe": ""
+    },
+    {
+      "sub_style": "pixar_disney_3d_stylized",
+      "count": 5986,
+      "recipe": ""
+    },
+    {
+      "sub_style": "pixar_illumination_subsurface_character",
+      "count": 4905,
+      "recipe": "Pixar/Illumination feature 3D animation, warm subsurface scattering skin, groom-simulated micro fur, expressive oversized eyes micro-acting | 合家欢 3D 动画短片/萌宠 IP"
+    },
+    {
+      "sub_style": "ghibli_makoto_shinkai_anime",
+      "count": 1739,
+      "recipe": ""
+    },
+    {
+      "sub_style": "anime_sakuga_ghibli",
+      "count": 1560,
+      "recipe": ""
+    },
+    {
+      "sub_style": "satoshi_kon_psychological_matchcut",
+      "count": 1042,
+      "recipe": "`Satoshi Kon Paprika / Perfect Blue psychological anime montage, seamless surreal match-cut dissolving bustling neon Tokyo crosswalk into fractured floating glass mirrors, electric dreamlike pacing`"
+    },
+    {
+      "sub_style": "cyberpunk_90s_cel_akira_gits",
+      "count": 989,
+      "recipe": "`1995 Ghost in the Shell / Akira hand-inked 90s cel animation, dense mechanical cable linework, painted gouache night cityscape with glowing magenta bike light trails, authentic celluloid shadow offset`"
+    },
+    {
+      "sub_style": "manga_blackwhite_screentone_ink",
+      "count": 357,
+      "recipe": "black and white Japanese manga panel, authentic Ben-Day screentone shading, dynamic speed lines, high-contrast dip pen ink crosshatching | 黑白日漫分镜/动态漫高燃切镜"
+    },
+    {
+      "sub_style": "oshii_mamoru_rainy_philosophical_anime",
+      "count": 113,
+      "recipe": "Mamoru Oshii 1990s philosophical anime, overcast rainy cyberpunk megacity, muted teal-gray concrete reflections, contemplative static long takes, intricate hand-drawn cel architecture | 哲思科幻漫剧/阴郁雨夜空镜"
+    },
+    {
+      "sub_style": "anime_1980s_citypop_palm_sunset",
+      "count": 88,
+      "recipe": "1980s Japanese City Pop cel animation, coastal palm-tree highway at violet-magenta sunset, glossy retro convertible reflections, Hiroshi Nagai inspired crisp graphic shadows | 复古潮流 MV / 夏日氛围短视频"
+    },
+    {
+      "sub_style": "ghibli_hand_painted_summer_clouds_countryside_train",
+      "count": 62,
+      "recipe": "车窗横移+远景巨型积雨云 | hand-painted gouache & watercolor clouds, lush emerald rice fields, warm afternoon sunlight, 12fps gentle breeze"
+    },
+    {
+      "sub_style": "cel_shaded_90s_ova_anime_mecha_cockpit",
+      "count": 24,
+      "recipe": "驾驶舱肩后中景+仪表盘HUD反光 | 1990s OVA hand-inked cel animation, flat two-tone shadow, glowing green CRT cockpit displays, subtle film halation"
+    },
+    {
+      "sub_style": "chinese_xianxia_donghua_3d_guoman",
+      "count": 5,
+      "recipe": "3D Chinese xianxia donghua, Unreal Engine 5 cinematic particles, glowing sword qi aura, flowing silk robes physics, celestial jade palace clouds | 3D 国漫仙侠/凡人修仙/斗罗质感漫剧"
+    },
+    {
+      "sub_style": "rotoscope_painterly_fluid_animation",
+      "count": 4,
+      "recipe": "`Richard Linklater A Scanner Darkly painterly rotoscope animation, fluid hand-painted outlines shifting organically frame-by-frame, expressive thick oil-brush shading over realistic human motion`"
+    }
+  ],
+  "style-architecture-travel": [
+    {
+      "sub_style": "architecture_interior_brutalist",
+      "count": 29151,
+      "recipe": ""
+    },
+    {
+      "sub_style": "architecture_brutalist_wabisabi_cutaway",
+      "count": 2180,
+      "recipe": "粗野主义混凝土 / 扎哈参数化曲线 / 日式侘寂 / 建筑剖面透视图 Cutaway | 1,334"
+    },
+    {
+      "sub_style": "archviz_bluehour_glass_minimalism",
+      "count": 475,
+      "recipe": "`photorealistic architectural visualization of cantilevered minimalist concrete-and-glass cliffside villa at twilight blue hour, warm 3000K oak interior glowing softly against calm infinity pool reflections`"
+    },
+    {
+      "sub_style": "asian_night_market_bazaar_handheld",
+      "count": 110,
+      "recipe": "bustling Asian / Middle Eastern night market bazaar, authentic handheld 35mm documentary camera weaving past glowing tungsten lanterns, sizzling wok flames & vibrant crowd energy | 城市纪实/美食纪录片/接地气剧情片"
+    },
+    {
+      "sub_style": "dark_academia_oxford_candle_library",
+      "count": 110,
+      "recipe": "Dark Academia Oxford Gothic library, towering oak bookshelves, flickering beeswax candles, antique leather-bound grimoires, floating dust motes in arched window Tyndall beams | 欧美悬疑短剧/魔幻学院题材"
+    },
+    {
+      "sub_style": "santorini_whitewash_cobalt_aegean_noon",
+      "count": 82,
+      "recipe": "圣托里尼蓝白拱顶正午强光 | `Santorini cliffside whitewashed stucco domes and cobalt blue roofs overlooking sparkling Aegean Sea, crisp high-noon Mediterranean sunlight casting razor-sharp geometric indigo shadows, sweeping aerial`"
+    },
+    {
+      "sub_style": "moroccan_marrakech_zellige_courtyard",
+      "count": 79,
+      "recipe": "Moroccan Marrakech riad courtyard, intricate geometric turquoise-amber zellige mosaic tiles, ornate keyhole archways casting crisp afternoon sun shadows across tranquil fountain | 异域时尚大片/文旅与高端酒店广告"
+    },
+    {
+      "sub_style": "modern_minimalist_office_glass_dialogue_drama",
+      "count": 62,
+      "recipe": "现代极简玻璃幕墙写字楼、自然冷白日光、职场商战/都市轻剧双人对峙 | 50mm 稳推接 85mm 眼神切镜"
+    },
+    {
+      "sub_style": "rainy_london_red_doubledecker_bus_bokeh",
+      "count": 34,
+      "recipe": "伦敦雨夜红色双层巴士柔焦街景 | `rainy London street at dusk, iconic crimson red double-decker bus glowing through wet windshield bokeh, gleaming black asphalt reflections, umbrella silhouettes, moody 85mm shallow DOF`"
+    },
+    {
+      "sub_style": "japanese_onsen_snowy_steam_lantern_night",
+      "count": 28,
+      "recipe": "露天雪夜温泉、浓密热雾升腾、竹篱暖黄和纸灯笼、落雪融水 | 50mm 极缓水面平推 + 浅景深前景虚化"
+    },
+    {
+      "sub_style": "brutalist_soviet_monumental_concrete",
+      "count": 24,
+      "recipe": "Soviet monumental brutalist concrete megastructure, towering Spomenik geometry shrouded in freezing blizzard mist, oppressive low-angle wide lens, desaturated cold concrete | 硬核反乌托邦/巨物压迫感电影"
+    },
+    {
+      "sub_style": "paris_rainy_bistro_terrace_eiffel_dusk",
+      "count": 21,
+      "recipe": "巴黎雨夜街角咖啡馆铁塔蓝调 | `Parisian corner bistro terrace on rainy blue-hour evening, warm glowing tungsten awning and wicker chairs, wet cobblestone reflections with distant illuminated Eiffel Tower silhouette, romantic 50mm`"
+    },
+    {
+      "sub_style": "brutalist_museum_projection_mapping_light_installation",
+      "count": 20,
+      "recipe": "广角慢推展现人与光影空间尺度 | raw concrete museum hall, dynamic geometric projection mapping rays, silhouette visitors, atmospheric haze"
+    },
+    {
+      "sub_style": "luxury_swiss_chalet_fireplace_snow_window",
+      "count": 16,
+      "recipe": "瑞士雪山木屋壁炉暖火窗外飞雪 | `cozy luxury Swiss alpine wooden chalet interior at night, crackling stone fireplace casting warm amber glow on shearling throws, panoramic window showing heavy falling snow on pine peaks`"
+    },
+    {
+      "sub_style": "moroccan_lantern_souk_twilight_warm_shadows_alley",
+      "count": 14,
+      "recipe": "穿梭窄巷手持中景+灯笼前景虚化 | pierced brass Moroccan lanterns casting intricate filigree shadows, deep twilight indigo sky, warm spice bazaar"
+    },
+    {
+      "sub_style": "biophilic_solarpunk_vertical_forest",
+      "count": 12,
+      "recipe": "biophilic vertical forest skyscraper, lush cascading terrace gardens integrated into glass greenhouse towers, warm volumetric sunlight shafts, serene eco-futurist architecture | 未来城市/环保科技宣传片"
+    },
+    {
+      "sub_style": "kyoto_autumn_maple_temple_rain",
+      "count": 12,
+      "recipe": "京都红叶古寺细雨 | `Kyoto ancient wooden temple in gentle autumn rain, crimson Japanese maple leaves carpeting wet mossy stones, vermilion torii gates fading into mist, soft overcast diffused light, serene 50mm slow dolly`"
+    },
+    {
+      "sub_style": "moroccan_spice_souk_sunbeams_dust_alley",
+      "count": 8,
+      "recipe": "摩洛哥传统香料集市、高饱和姜黄/藏红花金字塔、竹棚缝隙斜射耶稣光 | 35mm 手持第一人称穿梭稳拍"
+    },
+    {
+      "sub_style": "urban_coffee_shop_rainy_window_romance_natural",
+      "count": 8,
+      "recipe": "现代都市咖啡馆雨天窗边、柔和阴天自然窗光、男女主对视微表情与热气 | 50mm 过肩正反打（OTS Eyeline Match）"
+    },
+    {
+      "sub_style": "venice_gondola_foggy_dawn_canal_reflection",
+      "count": 8,
+      "recipe": "威尼斯清晨薄雾运河、木质贡多拉剪影、古老石桥拱门水面金光倒影 | 50mm 船头低角度极缓前推"
+    },
+    {
+      "sub_style": "english_cotswolds_stone_cottage_mist",
+      "count": 6,
+      "recipe": "英伦科茨沃尔德乡村石屋晨雾 | `English Cotswolds honey-colored limestone cottage in early morning mist, damp cobblestone lane, climbing ivy and mossy slate roof, soft overcast drizzle, quiet 50mm British period drama cinematography`"
+    },
+    {
+      "sub_style": "rainy_seoul_pojangmacha_orange_tent_steam_night",
+      "count": 6,
+      "recipe": "首尔雨夜布帐马车橙色塑料棚、滚烫鱼饼汤蒸汽与湿润沥青霓虹倒影 | 50mm 暖冷高对比街头纪实缓推"
+    },
+    {
+      "sub_style": "sunny_mediterranean_lemon_grove_terrace_breeze",
+      "count": 6,
+      "recipe": "地中海阳光柠檬果园露台、海风吹动白亚麻桌布、高透光夏日清新胶片感 | 50mm 柔和自然光缓推"
+    },
+    {
+      "sub_style": "mexican_barragan_pink_sunlight_wall",
+      "count": 4,
+      "recipe": "巴拉甘极简高饱和粉橘光影建筑 | `Luis Barragan modernist Mexican architecture, monolithic textured stucco walls in vibrant bougainvillea pink and terracotta orange, razor-sharp geometric midday shadow lines across tranquil reflecting pool, minimal architectural cinematography`"
+    },
+    {
+      "sub_style": "vintage_library_spiral_staircase_sunbeams",
+      "count": 4,
+      "recipe": "古典旋转楼梯图书馆金色尘埃光柱 | `grand antique European library hall, ornate wrought-iron spiral staircase winding up towering mahogany bookshelves, golden afternoon sunbeams illuminating floating dust motes, slow vertical crane`"
+    }
+  ],
+  "style-auteur-cinema": [
+    {
+      "sub_style": "monochrome_bw_silver_darkroom",
+      "count": 78274,
+      "recipe": "- 锚点：`shot on Leica M11 Monochrom, Ilford HP5 Plus 400 silver gelatin print aesthetic, rich deep blacks, crisp midtone separation, dramatic chiaroscuro window shadow, fine organic film grain`"
+    },
+    {
+      "sub_style": "villeneuve_brutalist_monolith_amber",
+      "count": 6747,
+      "recipe": "`Denis Villeneuve Dune / Blade Runner 2049 brutalist scale, colossal matte-black geometric monolith emerging from dense glowing amber sandstorm haze, tiny human silhouette for overwhelming scale`"
+    },
+    {
+      "sub_style": "wes_anderson_symmetrical_pastel",
+      "count": 4192,
+      "recipe": "`strict one-point centered symmetry, curated pastel mint-pink-ochre palette, flat lateral tracking shot, storybook miniature production design, crisp even softbox lighting`"
+    },
+    {
+      "sub_style": "kubrick_onepoint_cold_precision",
+      "count": 2175,
+      "recipe": "`Stanley Kubrick strict one-point perspective down an endless sterile futuristic corridor, cold clinical fluorescent symmetry, slow steady forward dolly, unsettling architectural precision`"
+    },
+    {
+      "sub_style": "tarkovsky_poetic_slow_cinema",
+      "count": 1594,
+      "recipe": "`Andrei Tarkovsky Stalker poetic slow cinema, meditative unbroken slow push-in through rain-soaked ruined stone chapel, gentle water ripples over submerged relics, muted olive and sepia mist`"
+    },
+    {
+      "sub_style": "imax_70mm_practical_epic_scale",
+      "count": 1000,
+      "recipe": "`shot on IMAX 70mm 15-perf film, monumental real-world practical scale, towering desert dust plume and authentic physical pyrotechnics, razor-sharp crisp natural sunlight, zero CGI sheen`"
+    },
+    {
+      "sub_style": "tarantino_70mm_grindhouse_trunk",
+      "count": 515,
+      "recipe": "`Quentin Tarantino 70mm Ultra Panavision grindhouse frame, iconic low-angle trunk shot looking upward at two sharp-suited figures against blazing California sky, punchy retro contrast and warm film grain`"
+    },
+    {
+      "sub_style": "german_expressionism_chiaroscuro",
+      "count": 489,
+      "recipe": "`1920s German Expressionist cinema, razor-sharp jagged architectural shadows, distorted oblique angles, stark chiaroscuro contrast, Cabinet of Dr. Caligari theatrical set`"
+    },
+    {
+      "sub_style": "french_newwave_italian_neorealism",
+      "count": 209,
+      "recipe": "`1960s French New Wave natural-light handheld 35mm street shot, candid unposed energy, grainy monochrome Parisian boulevard, Godard spontaneous framing`"
+    },
+    {
+      "sub_style": "kurosawa_edo_samurai_rain_monochrome",
+      "count": 208,
+      "recipe": "Akira Kurosawa Edo samurai cinema, torrential pouring rain & mud splatters, high-contrast silver-gelatin monochrome, whipping battle banners, compressed 200mm telephoto | 极致武士动作短片/黑白史诗电影"
+    },
+    {
+      "sub_style": "wong_kar_wai_step_printing_neon",
+      "count": 97,
+      "recipe": "`Wong Kar-wai Chungking Express step-printed slow-shutter motion blur, dreamy trailing emerald green and ruby red neon streaks in midnight Hong Kong corridor, 35mm grainy pushed film stock`"
+    },
+    {
+      "sub_style": "hk_1980s_johnwoo_action_cinema",
+      "count": 32,
+      "recipe": "1980s Hong Kong heroic bloodshed cinema, John Woo slow-motion 120fps gunfight, white doves fluttering past muzzle flashes, neon-lit church pillars, warm Kodak 5247 grain | 港风动作短片/双枪慢镜燃向剪辑"
+    },
+    {
+      "sub_style": "hitchcock_dolly_zoom_vertigo_corridor_suspense_shift",
+      "count": 18,
+      "recipe": "希区柯克变焦推拉走廊主观震撼 | dramatic dolly zoom vertigo effect, background hallway stretching rapidly, tense thriller lighting"
+    },
+    {
+      "sub_style": "wong_kar_wai_neon_step_printing_hong_kong_alley",
+      "count": 18,
+      "recipe": "28mm 贴身手持跟拍+抽帧拖影 | step-printing motion blur, fluorescent cyan-green & crimson neon reflections, wet Hong Kong alley, 35mm 500T grain"
+    },
+    {
+      "sub_style": "anamorphic_239_blue_horizontal_lens_flare_night_highway",
+      "count": 6,
+      "recipe": "2.39:1 变形宽银幕车流低机位跟拍 | vintage anamorphic lens, horizontal cyan streak flares, oval bokeh headlights, wet midnight asphalt"
+    },
+    {
+      "sub_style": "suburban_1980s_spielberg_bike_fog",
+      "count": 5,
+      "recipe": "1980s 斯皮尔伯格小镇夜雾科幻 | `1980s American suburban street at night blanketed in low mist, kids riding BMX bicycles with bright halogen flashlight beams cutting through blue-teal fog, mysterious glowing sky behind pine trees, Amblin anamorphic flare`"
+    },
+    {
+      "sub_style": "dogme95_cinema_verite_raw_handheld",
+      "count": 3,
+      "recipe": "`Dogme 95 cinema verite raw handheld documentary frame, zero artificial lighting, candid unpolished overcast window daylight, intimate slightly unsteady 16mm camera movement`"
+    }
+  ],
+  "style-chinese-guofeng": [
+    {
+      "sub_style": "chinese_guofeng_ink",
+      "count": 5494,
+      "recipe": ""
+    },
+    {
+      "sub_style": "shadow_puppet_lacquer_cloisonne",
+      "count": 1397,
+      "recipe": "- 锚点：`translucent carved donkey-hide Chinese shadow puppet backlit by warm oil lamp on textured mulberry paper` / `intricate gilt copper cloisonne enamel and crimson cinnabar lacquer relief`"
+    },
+    {
+      "sub_style": "chinese_guofeng_wuxia",
+      "count": 415,
+      "recipe": ""
+    },
+    {
+      "sub_style": "sumi_e_zen_calligraphy_minimal",
+      "count": 222,
+      "recipe": "`minimalist Japanese sumi-e ink wash and karesansui Zen rock garden, single expressive black calligraphy stroke dissolving into vast untouched warm cream rice-paper negative space`"
+    },
+    {
+      "sub_style": "dunhuang_song_wuxia_folk",
+      "count": 206,
+      "recipe": "敦煌壁画 / 宋代青绿山水与工笔 / 武侠江湖实拍运镜 / 中式民俗志怪 / 新中式赛博"
+    },
+    {
+      "sub_style": "republic_era_shanghai_rainy_noir",
+      "count": 182,
+      "recipe": "`1930s Republic-era Shanghai rainy alley at night, woman in tailored emerald silk qipao holding a translucent oiled-paper umbrella, warm 2700K tungsten streetlamps diffused in misty rain, glistening cobblestones`"
+    },
+    {
+      "sub_style": "kintsugi_porcelain_ceramic_glaze",
+      "count": 158,
+      "recipe": "`extreme macro of Song-dynasty celadon porcelain bowl repaired with gleaming molten-gold Kintsugi lacquer seams, translucent sky-blue ice-crackle glaze catching soft directional studio light`"
+    },
+    {
+      "sub_style": "tang_dynasty_changan_palace_gold",
+      "count": 106,
+      "recipe": "Tang Dynasty Chang'an imperial palace, gilded upturned eaves, crimson vermilion pillars, floating peony petals, opulent silk brocade hanfu, warm golden lantern haze | 古装大剧/国风盛唐短剧/文旅宣传"
+    },
+    {
+      "sub_style": "dunhuang_feitian_mineral_mural",
+      "count": 50,
+      "recipe": "敦煌飞天岩彩壁画 | `Dunhuang Mogao cave mural aesthetic, flying apsaras with flowing silk ribbons, weathered cinnabar red, lapis lazuli blue, tarnished gold leaf, cracked mineral plaster wall, warm flickering cave torchlight`"
+    },
+    {
+      "sub_style": "song_dynasty_blue_green_shan_shui",
+      "count": 35,
+      "recipe": "宋代青绿山水 / 千里江山 | `Song dynasty blue-green shan shui landscape, azurite blue and malachite green mineral pigments, gold-leaf mountain ridges, aged silk scroll texture, layered misty peaks, slow horizontal scroll pan`"
+    },
+    {
+      "sub_style": "thangka_tibetan_mineral_gold",
+      "count": 30,
+      "recipe": "`traditional Tibetan Thangka scroll painting, finely ground lapis lazuli, malachite green and cinnabar mineral pigments outlined in delicate 24k gold filigree, intricate symmetrical sacred mandala`"
+    },
+    {
+      "sub_style": "chinese_mythology_shanhaijing_celestial_beast",
+      "count": 20,
+      "recipe": "山海经上古神兽踏祥云出没、青绿金箔古画质感、仙雾缭绕与威严灵光 | 24mm 低角度仰拍缓推揭示巨兽体量"
+    },
+    {
+      "sub_style": "jiangnan_ming_qing_rainy_garden",
+      "count": 14,
+      "recipe": "Ming-Qing Jiangnan Suzhou classical garden, whitewashed walls & dark slate tiles, gentle spring rain pattering on lush banana leaves, misty stone bridges & koi pond reflections | 古风言情短剧/国风文旅/诗意片头"
+    },
+    {
+      "sub_style": "song_celadon_porcelain_macro_studio",
+      "count": 11,
+      "recipe": "宋瓷天青釉汝窑微距光影 | `Song dynasty Ru ware sky-blue celadon porcelain vase, delicate crackle ice-fissure glaze, macro 100mm studio tabletop photography, soft north-window diffused key light, subtle specular reflection on dark slate`"
+    },
+    {
+      "sub_style": "intangible_heritage_silk_embroidery_needle_macro_light",
+      "count": 8,
+      "recipe": "100mm 极微距俯拍金丝银线穿针 | shimmering hand-dyed silk threads, artisan fingers gliding embroidery needle, soft north window light"
+    },
+    {
+      "sub_style": "traditional_calligraphy_brush_ink_ricepaper_macro",
+      "count": 8,
+      "recipe": "狼毫毛笔饱蘸浓墨落于宣纸、墨迹纤维晕染扩散、禅意侧逆自然光 | 100mm 俯拍微距极缓跟笔"
+    },
+    {
+      "sub_style": "wuxia_bamboo_forest_sword_duel_leaves_rain",
+      "count": 8,
+      "recipe": "翠绿竹海轻功剑客对决、斩断竹叶随雨滴漫天飞舞、东方水墨写意动势 | 35mm 360° 高速环绕接升格定格"
+    },
+    {
+      "sub_style": "japanese_katana_forging_sparks_anvil_macro",
+      "count": 6,
+      "recipe": "传统刀匠锻造炉、炽红钢坯锤击迸发金色火花雨、黑烟与汗珠反光 | 100mm 微距 240fps 超高速升格特写"
+    },
+    {
+      "sub_style": "xianxia_jade_sword_flying_cloud_sea_epic",
+      "count": 6,
+      "recipe": "仙侠御剑飞行云海、青白道袍猎猎作响、悬空仙山瀑布与金色灵气粒子 | 24mm 动态跟拍绕飞（Aerial Chase）"
+    },
+    {
+      "sub_style": "chinese_terracotta_shadow_lantern_festival",
+      "count": 2,
+      "recipe": "元宵花灯夜市鱼灯巡游民俗 | `traditional Chinese Lantern Festival night parade, giant glowing handcrafted silk fish lanterns weaving through ancient stone street, warm amber-red festive glow, handheld cultural documentary cinema`"
+    }
+  ],
+  "style-cinematic-realism": [
+    {
+      "sub_style": "cinematic_live_action_drama",
+      "count": 1051427,
+      "recipe": ""
+    },
+    {
+      "sub_style": "general_cinematic_mixed",
+      "count": 139821,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cinematic_realism",
+      "count": 33444,
+      "recipe": ""
+    },
+    {
+      "sub_style": "general_creative",
+      "count": 20269,
+      "recipe": ""
+    },
+    {
+      "sub_style": "general_cinematic_scene",
+      "count": 15246,
+      "recipe": ""
+    },
+    {
+      "sub_style": "western_desert_roadmovie",
+      "count": 10358,
+      "recipe": "- 锚点：`Sergio Leone spaghetti western wide anamorphic 2.39:1 frame, sun-bleached Monument Valley red rock canyon, swirling golden dust motes in harsh late-afternoon backlight, heat shimmer over asphalt`"
+    },
+    {
+      "sub_style": "cinematic_drama_liveaction",
+      "count": 7805,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cinematic_action_choreography",
+      "count": 1617,
+      "recipe": ""
+    },
+    {
+      "sub_style": "madmax_rust_wasteland_convoy",
+      "count": 622,
+      "recipe": "末日废土沙漠公路战车狂飙 | `post-apocalyptic rust wasteland desert convoy, supercharged welded steel war-rig kicking up towering ochre dust plumes, blistering high-noon sun, harsh teal-and-orange contrast, low-angle high-speed tracking shot, anamorphic lens dirt`"
+    },
+    {
+      "sub_style": "bollywood_maximalist_color_epic",
+      "count": 208,
+      "recipe": "`opulent Bollywood maximalist palace courtyard, explosions of saffron and magenta Holi powder suspended in 120fps slow-motion, ornate gold-embroidered silk saris, sweeping crane shot`"
+    },
+    {
+      "sub_style": "vintage_boxing_ring_smoke_overhead_light",
+      "count": 113,
+      "recipe": "复古拳击擂台顶灯烟雾汗珠胶片 | `1950s smoky boxing arena, harsh single overhead tungsten ring spotlight illuminating two boxers trading punches, airborne sweat droplets and chalk dust, high-contrast grainy monochrome 35mm`"
+    },
+    {
+      "sub_style": "chess_grandmaster_clock_mahogany_tension",
+      "count": 54,
+      "recipe": "红木棋盘与老式机械棋钟、顶置硬光伦勃朗阴影、手指落子特写 | 85mm 浅景深焦点切换（Rack Focus 棋子→眼神）"
+    },
+    {
+      "sub_style": "vintage_steam_locomotive_forest_trestle",
+      "count": 50,
+      "recipe": "复古蒸汽火车森林木质高架桥 | `vintage black iron steam locomotive billowing thick white coal smoke across towering wooden forest trestle bridge in misty pine canyon, warm autumn side-lighting, sweeping drone tracking shot`"
+    },
+    {
+      "sub_style": "chinese_shortdrama_revenge_ceo_vertical",
+      "count": 48,
+      "recipe": "9:16 vertical frame, high-contrast rim lighting, dramatic micro-expression close-up, luxury penthouse/banquet shallow DOF, sharp eye-line tension | 竖屏霸总/逆袭/战神短剧前 3 秒钩子特写"
+    },
+    {
+      "sub_style": "molten_glassblowing_forge_blacksmith",
+      "count": 40,
+      "recipe": "1200C molten glassblowing & blacksmith forge macro, incandescent orange magma glow, showering incandescent anvil sparks at 500fps, heat shimmer distortion | 匠人纪录片/工业力量感片头"
+    },
+    {
+      "sub_style": "circus_bigtop_trapeze_spotlight_vintage",
+      "count": 38,
+      "recipe": "复古马戏大帐篷、高空秋千剪影、烟雾中交叉探照光束 | 28mm 仰拍摇镜追随（Whip Tilt Follow）"
+    },
+    {
+      "sub_style": "podcast_studio_warm_neon_condenser_mic_closeup",
+      "count": 32,
+      "recipe": "现代播客录音室、电容麦金属网罩特写、柔和琥珀/品红背景散景光斑 | 85mm 浅景深双机位切镜（A/B Cam）"
+    },
+    {
+      "sub_style": "rooftop_golden_hour_couple_laughing_handheld",
+      "count": 20,
+      "recipe": "城市天台日落黄金逆光、发丝金边、都市轻喜剧情侣互动自然手持感 | 35mm 贴近呼吸感微晃跟拍"
+    },
+    {
+      "sub_style": "monsoon_indian_train_window_rain_emerald",
+      "count": 12,
+      "recipe": "季风雨季列车铁窗、玻璃雨滴滑落、窗外翠绿茶园与云雾疾驰 | 35mm 车厢内半主观固定机位 + 窗外动态模糊"
+    },
+    {
+      "sub_style": "industrial_foundry_spark_shower_slowmo",
+      "count": 7,
+      "recipe": "重工业炼钢厂铁水火花升格 | `heavy industrial steel foundry interior, glowing white-orange molten iron pouring from giant crucible, cascading shower of incandescent sparks captured in 500fps extreme slow motion, dramatic rim light`"
+    },
+    {
+      "sub_style": "luxury_penthouse_champagne_glass_bokeh_ceo_drama",
+      "count": 6,
+      "recipe": "落地窗前景香槟杯+城市夜景大光圈 | gleaming skyline bokeh behind floor-to-ceiling glass, warm champagne gold reflections, sleek tuxedo"
+    },
+    {
+      "sub_style": "telephoto_200mm_compressed_tokyo_crosswalk_crowd_bokeh",
+      "count": 6,
+      "recipe": "200mm 长焦极度压缩东京十字路口 | intense telephoto spatial compression, dense commuters walking in slow motion, glowing neon bokeh"
+    },
+    {
+      "sub_style": "violin_luthier_workshop_woodshavings_sunbeam",
+      "count": 6,
+      "recipe": "传统制琴师工坊、卷曲云杉木刨花、斜射丁达尔阳光与悬浮木屑 | 50mm 桌面低角度缓滑（Tabletop Dolly）"
+    },
+    {
+      "sub_style": "touge_rainy_night_jdm_drift_cinema",
+      "count": 3,
+      "recipe": "midnight Japanese touge mountain pass, 1990s JDM sports car drifting on rain-slicked asphalt, streaking crimson taillight trails, billowing tire smoke, ultra-low bumper chase cam | 赛车动作短片/汽车广告/燃向混剪"
+    },
+    {
+      "sub_style": "vintage_watchmaker_loupe_brass_gears_macro",
+      "count": 2,
+      "recipe": "瑞士老制表师目镜微距、黄铜齿轮与红宝石轴承精密咬合、温暖台灯光束 | 100mm 微距滑轨极慢侧移（焦点穿梭）"
+    }
+  ],
+  "style-commercial-product": [
+    {
+      "sub_style": "commercial_luxury_product",
+      "count": 12137,
+      "recipe": ""
+    },
+    {
+      "sub_style": "commercial_product",
+      "count": 7131,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cosmetic_skincare_droplet_macro_studio",
+      "count": 358,
+      "recipe": "`luxury commercial skincare macro shot, crystal-clear hyaluronic serum droplet landing in slow-motion on silky botanical cream wave, crisp translucent frosted glass bottle, clean diffused softbox specular highlights`"
+    },
+    {
+      "sub_style": "luxury_fragrance_fluid_gold_silk",
+      "count": 188,
+      "recipe": "luxury perfume commercial macro, molten liquid gold splash at 1000fps, translucent billowing silk ribbons, studio caustic highlights | 高奢香水/美妆/珠宝商业广告"
+    },
+    {
+      "sub_style": "supercar_wet_asphalt_tunnel_tracking_shot",
+      "count": 58,
+      "recipe": "超跑金属漆面流光、潮湿隧道橙青灯带反射、低角度轮胎水雾飞溅 | 24mm 摇臂贴地高速并线追拍（Russian Arm）"
+    },
+    {
+      "sub_style": "horology_jewelry_gemstone_refraction",
+      "count": 39,
+      "recipe": "`ultra-macro 100mm commercial horology shot, exposed Swiss mechanical tourbillon escapement oscillating in precision slow-motion, faceted diamond prism fire and spectral light dispersion on black velvet`"
+    },
+    {
+      "sub_style": "automotive_windtunnel_rain_commercial",
+      "count": 38,
+      "recipe": "`aerodynamic wind-tunnel smoke ribbons gliding smoothly over sculpted matte-carbon supercar bodywork` / `ultra-low Russian Arm tracking shot on rain-slicked midnight highway, razor-sharp neon reflections across wet paint`"
+    },
+    {
+      "sub_style": "clockmaker_micro_gears_brass_tweezers_warm_loupe",
+      "count": 32,
+      "recipe": "极微距俯拍镊子夹取齿轮 | intricate gleaming brass escapement gears, steel watchmaker tweezers, warm focused desk lamp speculars"
+    },
+    {
+      "sub_style": "corporate_glass_atrium_presenter_motion_graphics",
+      "count": 30,
+      "recipe": "现代企业玻璃中庭讲师走动讲解、身旁悬浮极简 3D 白色信息图表 | 50mm 稳定器平推跟拍（右侧留白区）"
+    },
+    {
+      "sub_style": "mechanical_swiss_tourbillon_exploded_view_3d",
+      "count": 22,
+      "recipe": "精密机械陀飞轮/工业引擎 3D 爆炸图、钛合金齿轮悬浮旋转咬合、暗调硬光 | 50mm 360° 匀速轨道环绕拆解"
+    },
+    {
+      "sub_style": "highspeed_ballistic_glass_shatter",
+      "count": 17,
+      "recipe": "10,000fps Phantom high-speed ballistic capture, crystal glass exploding into suspended diamond shards & shockwave ripples, crisp rim-lit studio dark backdrop | 高能商业广告/动作片转场特效"
+    },
+    {
+      "sub_style": "futuristic_electric_hypercar_battery_xray_cutaway",
+      "count": 16,
+      "recipe": "电动超跑透明 X 光透视剖面、流动蓝色电流能量线、暗调工业科技棚拍 | 35mm 沿车身低角度平滑扫过"
+    },
+    {
+      "sub_style": "sneaker_streetwear_fisheye_flash",
+      "count": 12,
+      "recipe": "`high-energy streetwear sneaker commercial, ultra-wide 8mm fisheye low-angle shot from concrete pavement, harsh direct on-camera xenon flash freezing mid-air jump against gritty twilight urban backdrop`"
+    },
+    {
+      "sub_style": "esports_sports_broadcast_ar_hud",
+      "count": 2,
+      "recipe": "`live stadium esports broadcast augmented-reality stage graphic, crisp floating 3D holographic telemetry HUD and glowing energy particles orbiting athlete in 120fps slow-motion`"
+    }
+  ],
+  "style-cyberpunk-scifi": [
+    {
+      "sub_style": "hard_scifi_space_mecha",
+      "count": 49792,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cyberpunk_scifi",
+      "count": 26582,
+      "recipe": ""
+    },
+    {
+      "sub_style": "astrophotography_deep_space_nebula",
+      "count": 25676,
+      "recipe": "- 锚点：`Hubble-grade deep space astrophotography, luminous ionized gas pillars, swirling golden accretion disk around an event horizon, razor-sharp pinpoint starfield, immense cosmic scale`"
+    },
+    {
+      "sub_style": "cyberpunk_neon_dystopia",
+      "count": 11195,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cyberpunk_neon_megacity",
+      "count": 10674,
+      "recipe": ""
+    },
+    {
+      "sub_style": "scifi_space_mecha",
+      "count": 5762,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cassette_futurism_retro_scifi",
+      "count": 5038,
+      "recipe": "- 锚点：`1979 analog sci-fi control room, chunky beige plastic consoles, glowing phosphor green CRT monitors, illuminated mechanical toggle switches, magnetic tape reels spinning, Syd Mead industrial design`"
+    },
+    {
+      "sub_style": "solarpunk_biopunk_ecofuturism",
+      "count": 4480,
+      "recipe": "- 锚点：`biomorphic glass towers overgrown with terraced vertical gardens, translucent solar canopies, wooden skybridges, warm morning sunlight, mist rising from canals, serene eco-futuristic utopia`"
+    },
+    {
+      "sub_style": "aviation_aerospace_mach_vapor_cone",
+      "count": 1313,
+      "recipe": "`supersonic fighter jet slicing through humid ocean air surrounded by dramatic crisp white Prandtl-Glauert Mach vapor cone, glowing twin afterburners backlit by high-altitude sunset`"
+    },
+    {
+      "sub_style": "afrofuturism_tribal_metallic_neon",
+      "count": 495,
+      "recipe": "`Afrofuturist royal citadel at golden twilight, sculpted liquid-gold cybernetic jewelry fused with hand-woven kente textiles, glowing bioluminescent tribal patterns, monumental futuristic savannah skyline`"
+    },
+    {
+      "sub_style": "hologram_lidar_pointcloud_wireframe",
+      "count": 346,
+      "recipe": "`3D LiDAR point-cloud architectural scan flying smoothly through an ancient ruins interior, millions of luminous cyan and amber elevation data points pulsing against deep obsidian void`"
+    },
+    {
+      "sub_style": "cybernetic_samurai_cherry_blossom_duel_moonlight",
+      "count": 146,
+      "recipe": "120fps 高速慢镜+花瓣横飞前景 | matte carbon-fiber katana edge glow, drifting pink sakura petals, cold silver moonlight rim light, mist"
+    },
+    {
+      "sub_style": "cyber_underground_dj_rave_strobe_fog",
+      "count": 126,
+      "recipe": "地下工业仓库锐舞现场、频闪激光切穿干冰浓雾、剪影人群律动 | 16mm 超广角低机位随节拍轻推拉"
+    },
+    {
+      "sub_style": "cosmic_blackhole_accretion_interstellar",
+      "count": 103,
+      "recipe": "Interstellar-grade supermassive black hole Gargantua, blazing relativistic accretion disk warped by authentic gravitational lensing, crisp starfield distortion, IMAX 70mm scale | 硬核太空史诗/科幻片高潮奇观"
+    },
+    {
+      "sub_style": "futuristic_orbital_elevator_megastructure",
+      "count": 92,
+      "recipe": "hard sci-fi orbital space elevator & Dyson ring megastructure, planetary curvature sunrise glow, minuscule spacecraft for colossal scale reference | 硬核科幻电影/世界观建立空镜"
+    },
+    {
+      "sub_style": "dyson_sphere_cosmic_megastructure",
+      "count": 82,
+      "recipe": "太空歌剧巨构 / 戴森球环世界 | `colossal Dyson sphere megastructure encircling a blazing white-gold star, immense orbital ringworld lattice, tiny starship silhouette for epic scale, hard vacuum sunlight, interstellar lens flare, IMAX 70mm sci-fi cinematography`"
+    },
+    {
+      "sub_style": "cyber_medieval_knight_neon_cathedral",
+      "count": 76,
+      "recipe": "cyber-medieval dark fantasy, Gothic neon cathedral shafts, glowing cyan rune-etched plate armor, volumetric incense smoke | 游戏 CG / 科幻史诗预告片"
+    },
+    {
+      "sub_style": "mecha_cockpit_hud_firstperson_pov",
+      "count": 61,
+      "recipe": "`first-person pilot POV inside weathered industrial mecha cockpit, glowing amber holographic HUD targeting reticles projected across rain-streaked armored canopy glass, subtle camera shake on heavy hydraulic footsteps`"
+    },
+    {
+      "sub_style": "neon_cyber_motorcycle_highway_tunnel",
+      "count": 38,
+      "recipe": "赛博机车地下隧道极速霓虹光轨 | `futuristic cyberpunk motorcycle blasting through subterranean concrete highway tunnel at 200mph, streaking cyan and crimson overhead neon light trails, low-angle rear tracking cam, heavy motion blur`"
+    },
+    {
+      "sub_style": "kowloon_shinjuku_dense_rainy_neon",
+      "count": 35,
+      "recipe": "`1990s Kowloon Walled City and rainy Shinjuku back-alley, overwhelming vertical canopy of overlapping flickering Cantonese and Japanese neon signboards, dripping air-conditioner units, mirror-like wet asphalt reflections`"
+    },
+    {
+      "sub_style": "giant_mecha_robot_rainy_tokyo_bay_hangar",
+      "count": 26,
+      "recipe": "极低仰拍仰视30米机甲压迫感 | weathered gunmetal armor panels, hydraulic steam vents, pouring rain sparks, towering gantry floodlights"
+    },
+    {
+      "sub_style": "cyber_biotech_cryo_lab_fluorescent",
+      "count": 19,
+      "recipe": "futuristic cyber-biotech laboratory, frost-rimmed cryogenic stasis pods, glowing cyan-emerald bioluminescent culture tubes, sterile brushed titanium & glass reflections | 硬核科幻悬疑/生物危机剧集"
+    },
+    {
+      "sub_style": "mars_terraforming_colony_biodome",
+      "count": 19,
+      "recipe": "Martian terraforming colony, geodesic glass biodomes glowing with lush hydroponic greenery against rusty ochre Mars canyon dust storms, astronaut helmet visor reflection | 硬核太空科幻/未来探索剧集"
+    },
+    {
+      "sub_style": "tokyo_shibuya_crossing_umbrella_rain_neon",
+      "count": 12,
+      "recipe": "东京涩谷雨夜十字路口、半透明塑料伞海、湿滑柏油路霓虹倒影 | 50mm 低机位逆人流稳推 / 高空俯拍延时"
+    },
+    {
+      "sub_style": "cyber_bio_lab_floating_hologram_human_anatomy",
+      "count": 6,
+      "recipe": "未来生物实验室、悬浮半透明发光人体解剖全息投影、冷青无影灯科技感 | 50mm 围绕全息体缓慢旋转推进"
+    },
+    {
+      "sub_style": "naked_eye_3d_anamorphic_led_billboard_cyber_tiger",
+      "count": 6,
+      "recipe": "街道仰拍 L 型折角大屏破框透视 | anamorphic naked-eye 3D LED billboard illusion, cybernetic tiger leaping past screen frame, night city glow"
+    },
+    {
+      "sub_style": "neon_cyber_server_room_fiber_optic_data_corridor",
+      "count": 6,
+      "recipe": "未来超算数据中心机房走廊、对称透视蓝色光纤脉冲、冷冽工业金属反射 | 16mm 超广角中心对称匀速推进"
+    },
+    {
+      "sub_style": "spacewalk_astronaut_earth_horizon_visor_reflection",
+      "count": 6,
+      "recipe": "太空出舱宇航员、镀金面罩反射蓝色地球弧线、极硬太阳侧逆光 | 24mm 无重力缓慢翻滚推进（Zero-G Drift）"
+    },
+    {
+      "sub_style": "neon_rain_cyber_streetfood_izakaya",
+      "count": 5,
+      "recipe": "late-night rain-slicked izakaya ramen stall, rising aromatic steam backlit by red-cyan neon lanterns, macro sizzling oil droplets, cozy wet asphalt reflections | 治愈美食/都市夜归/深夜食堂"
+    },
+    {
+      "sub_style": "futuristic_solar_sail_spaceship_jupiter_orbit",
+      "count": 4,
+      "recipe": "未来太阳帆飞船掠过木星大红斑 | `colossal gossamer gold solar-sail spacecraft gliding in silent orbit above Jupiter's swirling Great Red Spot storm bands, crisp hard vacuum sunlight, monumental hard sci-fi IMAX cinematography`"
+    },
+    {
+      "sub_style": "cyber_hacker_crt_multi_monitor_darkroom",
+      "count": 3,
+      "recipe": "硬核黑客多屏 CRT 暗室代码反光 | `cluttered underground hacker darkroom, wall of glowing vintage CRT and LCD monitors streaming emerald-green terminal code, blue-green screen glow reflecting off tired eyes and glasses, 1990s cyber thriller`"
+    },
+    {
+      "sub_style": "cyber_drone_swarm_stadium_lightshow_night",
+      "count": 2,
+      "recipe": "赛博千架无人机编队夜空全息光影秀 | `thousands of synchronized luminous LED drones forming a colossal glowing holographic dragon soaring above a packed futuristic stadium at night, crisp wide aerial shot, electric cyan and magenta`"
+    },
+    {
+      "sub_style": "cyber_megacorp_obsidian_brutalist_hq",
+      "count": 2,
+      "recipe": "futuristic cyber-megacorp headquarters, monolithic black obsidian atrium, towering geometric concrete columns, crisp cold-white skylight & floating holographic globe dome | 硬核科幻剧/商战反派大本营空镜"
+    },
+    {
+      "sub_style": "cyber_taoist_neon_cultivation",
+      "count": 2,
+      "recipe": "霓虹道朋克 / 赛博修仙 | `cyber-taoist xianxia, glowing neon holographic Bagua array floating in rainy megacity sky, levitating plasma spirit swords, traditional Daoist robe with fiber-optic embroidery, cyan and cinnabar red volumetric fog`"
+    },
+    {
+      "sub_style": "futuristic_holographic_stock_market_data_globe",
+      "count": 2,
+      "recipe": "悬浮半透明蓝色全息金融地球、实时跳动 K 线光带与粒子数据流、暗黑科技棚 | 35mm 360° 匀速环绕推近"
+    },
+    {
+      "sub_style": "submarine_sonar_periscope_red_alert_bridge",
+      "count": 2,
+      "recipe": "潜艇指挥舱、全舱暗红警报灯、绿色声呐扫描屏、金属铆钉水汽 | 24mm 贴脸手持微晃 + 潜望镜特写推进"
+    }
+  ],
+  "style-documentary-science": [
+    {
+      "sub_style": "nature_wildlife_aerial_doc",
+      "count": 90194,
+      "recipe": ""
+    },
+    {
+      "sub_style": "documentary_bodycam_cctv_space",
+      "count": 6687,
+      "recipe": "自然纪录片长焦 / 执法记录仪 Bodycam / CCTV 监控 / 行车记录仪 / 深海与太空望远镜 | 3,407"
+    },
+    {
+      "sub_style": "infrared_thermal_xray_microscopy",
+      "count": 3713,
+      "recipe": "- 锚点：`Kodak Aerochrome false-color infrared photography, vivid crimson foliage against deep cobalt sky` / `scanning electron microscope macro visualization, intricate cellular lattice, dramatic rim lighting`"
+    },
+    {
+      "sub_style": "winter_blizzard_aurora_polar_expedition",
+      "count": 1784,
+      "recipe": "Arctic polar expedition live-action, howling snowstorm blizzard particles, emerald aurora borealis overhead, frost-crusted beard & visible frozen breath | 冒险求生/极地纪录片/史诗开场"
+    },
+    {
+      "sub_style": "bioluminescent_cellular_nano_science",
+      "count": 118,
+      "recipe": "`scientific 3D molecular dynamics visualization, glowing bioluminescent cyan electrical impulses racing across delicate translucent neural synapses in deep microscopic space, shallow optical depth`"
+    },
+    {
+      "sub_style": "medical_endoscopy_3d_bio_molecular",
+      "count": 65,
+      "recipe": "`high-precision 3D medical scientific animation inside translucent arterial vessel, glowing lipid nanoparticles navigating past tumbling crimson red blood cells, soft endoscopic macro depth of field`"
+    },
+    {
+      "sub_style": "handheld_16mm_documentary_imperfect_focus_breathing",
+      "count": 28,
+      "recipe": "贴身肩扛 16mm 手持跟拍+自然失焦 | authentic 16mm Kodak film grain, slight focus breathing, natural overcast daylight, unpolished human realism"
+    },
+    {
+      "sub_style": "microscopic_dna_helix_bioluminescent_science",
+      "count": 12,
+      "recipe": "双螺旋 DNA 分子链发光旋转、纳米级景深虚化、深蓝科幻医疗视觉 | 85mm 微距缓慢螺旋推进"
+    },
+    {
+      "sub_style": "medical_bloodstream_red_blood_cells_3d_macro",
+      "count": 6,
+      "recipe": "微观血管内红细胞流体穿梭、半透明生物膜次表面散射、科研级蓝红荧光 | 18mm 微观广角无缝穿梭推进"
+    },
+    {
+      "sub_style": "polarized_microscopic_mineral_crystal",
+      "count": 1,
+      "recipe": "微观矿物晶体偏振光干涉 | `polarized light microscopy of thin-section mineral crystal, vivid prismatic birefringence rainbow interference colors, geometric crystalline cleavage fractures, ultra-sharp macro scientific wonder`"
+    }
+  ],
+  "style-experimental-abstract": [
+    {
+      "sub_style": "surreal_dreamcore_abstract",
+      "count": 12445,
+      "recipe": ""
+    },
+    {
+      "sub_style": "double_exposure_prism_long_exposure",
+      "count": 2880,
+      "recipe": "- 锚点：`artistic double exposure blending a side-profile silhouette with misty pine forest, prismatic rainbow light refraction at frame edges, 4-second long exposure silky motion trails`"
+    },
+    {
+      "sub_style": "stained_glass_kaleidoscope_cathedral",
+      "count": 2064,
+      "recipe": "`soaring Gothic cathedral rose window, jewel-toned ruby sapphire and emerald stained glass casting kaleidoscopic volumetric Tyndall light beams across ancient dust-filled stone pillars`"
+    },
+    {
+      "sub_style": "dreamcore_weirdcore_liminal_nostalgia",
+      "count": 580,
+      "recipe": "`ethereal Dreamcore liminal nostalgia, endless pastel-blue tiled indoor pool hall bathed in hazy golden afternoon mist, soft halation glow and tranquil uncanny stillness`"
+    },
+    {
+      "sub_style": "concert_stage_laser_projection_mapping",
+      "count": 344,
+      "recipe": "`colossal stadium concert stage, synchronized volumetric emerald and violet laser matrix slicing through atmospheric haze, 3D architectural projection mapping across towering brutalist facade`"
+    },
+    {
+      "sub_style": "ferrofluid_liquid_mercury_macro_lab",
+      "count": 174,
+      "recipe": "extreme studio macro of black ferrofluid & liquid mercury forming hypnotic geometric magnetic spikes at 500fps, razor-sharp silver specular highlights on dark obsidian lab surface | 科技发布会/先锋视觉片头/ASMR"
+    },
+    {
+      "sub_style": "experimental_glitch_kinetic_fluid",
+      "count": 130,
+      "recipe": "液态金属色散 / 抽象生成艺术 / 故障艺术 Glitch / 动态排版 / 电影片头"
+    },
+    {
+      "sub_style": "crystal_geode_opal_prism_caustics",
+      "count": 18,
+      "recipe": "`extreme macro inside fractured amethyst crystal geode and Australian black opal, dazzling rainbow spectral fire and sharp prismatic caustics refracting across faceted mineral walls`"
+    },
+    {
+      "sub_style": "sand_glass_ink_kinetic_animation",
+      "count": 16,
+      "recipe": "`backlit illuminated sand-table animation, fine golden quartz grains seamlessly morphing from a galloping horse into swirling mountain clouds, warm amber light table glow`"
+    },
+    {
+      "sub_style": "vox_editorial_paper_cutout_finance_infographic",
+      "count": 12,
+      "recipe": "Vox 杂志拼贴风新闻纸纹理、立体折线图/地图动态高亮、高对比商业配色 | 固定平面正交视角（2.5D 视差平移）"
+    }
+  ],
+  "style-fantasy-myth": [
+    {
+      "sub_style": "high_fantasy_epic_myth",
+      "count": 88383,
+      "recipe": ""
+    },
+    {
+      "sub_style": "surreal_fantasy",
+      "count": 25043,
+      "recipe": ""
+    },
+    {
+      "sub_style": "steampunk_dieselpunk_atompunk",
+      "count": 9766,
+      "recipe": "- 锚点：`intricate riveted brass machinery, venting pressurized steam, copper pipes, clockwork gears, Victorian leather and goggles, warm tungsten industrial glow, heavy atmospheric haze`"
+    },
+    {
+      "sub_style": "dark_fantasy_soulsborne_gothic",
+      "count": 2928,
+      "recipe": "`Bloodborne / Elden Ring dark fantasy megalophobia, colossal crumbling gothic cathedral spires piercing ash-choked eclipse sky, lone weathered knight in tarnished plate armor, cold moonlight fog`"
+    },
+    {
+      "sub_style": "fantasy_mythic_surreal",
+      "count": 1795,
+      "recipe": ""
+    },
+    {
+      "sub_style": "latin_magical_realism_dia_muertos",
+      "count": 1143,
+      "recipe": "`Latin American magical realism night street, glowing rivers of orange marigold petals drifting upward in the breeze, delicate backlit papel picado banners, warm beeswax candlelight and surreal wonder`"
+    },
+    {
+      "sub_style": "floating_sky_islands_cloud_waterfall",
+      "count": 319,
+      "recipe": "epic high-fantasy floating sky islands suspended above endless golden clouds, colossal cascading waterfalls dissolving into mist, distant wyverns gliding past ancient monoliths | 仙侠/奇幻番剧世界观建立镜头"
+    },
+    {
+      "sub_style": "steampunk_brass_airship_skyport",
+      "count": 128,
+      "recipe": "Steampunk brass airship docking at towering Victorian skyport above golden cloud sea, spinning copper clockwork gears, billowing white steam valves & riveted dirigible hull | 奇幻冒险番剧/游戏世界观预告"
+    },
+    {
+      "sub_style": "medieval_tavern_hearth_wooden_tankard_mood",
+      "count": 107,
+      "recipe": "中世纪酒馆壁炉木杯暗暖油画奇幻 | `atmospheric medieval fantasy tavern interior at night, roaring stone hearth fire, carved oak tables with foaming wooden tankards and flickering beeswax candles, smoky warm Rembrandt chiaroscuro`"
+    },
+    {
+      "sub_style": "enchanted_crystal_dragon_cavern_glowing_gems",
+      "count": 72,
+      "recipe": "巨龙盘踞发光水晶矿洞、宝石折射彩虹焦散、洞顶瀑布与史诗魔法粒子 | 20mm 广角缓慢穿洞推进揭示巨龙"
+    },
+    {
+      "sub_style": "underwater_mermaid_biolum_coral_palace",
+      "count": 40,
+      "recipe": "underwater Atlantis palace, weightless flowing translucent gauze gown, bioluminescent coral reefs, shimmering sunlight caustics & rising air bubbles | 奇幻神话/国风人鱼/MV 意境"
+    },
+    {
+      "sub_style": "scottish_highlands_misty_castle_drone",
+      "count": 38,
+      "recipe": "苏格兰高地迷雾古堡冷绿航拍 | `Scottish Highlands dramatic overcast mist rolling over weathered stone medieval castle beside dark loch, rugged emerald-and-peat moorland hills, moody cold slate sky, sweeping cinematic drone pullback`"
+    },
+    {
+      "sub_style": "bioluminescent_pandora_night_forest",
+      "count": 28,
+      "recipe": "`alien Pandora bioluminescent night rainforest, glowing cyan and violet translucent fungi, drifting luminous spores rising from mossy canopy floor, ethereal nocturnal magical realism`"
+    },
+    {
+      "sub_style": "medieval_battlefield_arrow_volley_fog_epic",
+      "count": 28,
+      "recipe": "中世纪古战场晨雾弥漫、万箭齐发遮天蔽日、泥泞铁甲与火光逆光剪影 | 35mm 高空俯冲接地面贴身跟拍"
+    },
+    {
+      "sub_style": "steampunk_brass_airship_docking_clocktower_clouds",
+      "count": 24,
+      "recipe": "航拍环绕宏大飞艇靠泊钟楼 | riveted tarnished brass hull, billowing white steam exhaust, golden-hour cloud sea, intricate rotating gears"
+    },
+    {
+      "sub_style": "sunken_shipwreck_underwater_cathedral",
+      "count": 23,
+      "recipe": "abyssal sunken wooden galleon & underwater gothic cathedral ruins, schools of silver fish weaving through eerie cerulean sunbeam shafts, drifting marine snow particles | 海洋探索纪录片/暗黑奇幻短片"
+    },
+    {
+      "sub_style": "wooden_sailing_galleon_kraken_storm_waves",
+      "count": 20,
+      "recipe": "古代木质大帆船劈开惊涛骇浪、雷电照亮翻涌白沫与海怪暗影、油画史诗感 | 24mm 随甲板颠簸广角镜头"
+    },
+    {
+      "sub_style": "medieval_castle_siege_torches_catapult",
+      "count": 15,
+      "recipe": "中世纪古堡夜袭攻城火把投石机 | `epic medieval castle siege at stormy night, hundreds of flaming torches marching toward stone battlements, wooden trebuchet launching blazing fireballs through rain and smoke, wide cinematic battle`"
+    },
+    {
+      "sub_style": "medieval_alchemist_apothecary_candle",
+      "count": 8,
+      "recipe": "medieval alchemist apothecary workshop, shelves of glowing amber glass elixirs, dried botanical herbs, brass astrolabe illuminated by warm flickering beeswax candlelight & dust motes | 奇幻剧集内景/RPG 游戏 CG"
+    },
+    {
+      "sub_style": "steampunk_clockwork_observatory_brass_telescope",
+      "count": 6,
+      "recipe": "蒸汽庞克黄铜天文台、巨型齿轮穹顶开启、机械星象仪与星海夜空 | 24mm 广角缓慢仰摇并推进望远镜"
+    }
+  ],
+  "style-fashion-portrait": [
+    {
+      "sub_style": "portrait_cinematic_closeup",
+      "count": 188502,
+      "recipe": ""
+    },
+    {
+      "sub_style": "portrait_beauty_cinematic",
+      "count": 10957,
+      "recipe": ""
+    },
+    {
+      "sub_style": "portrait_fashion",
+      "count": 10357,
+      "recipe": ""
+    },
+    {
+      "sub_style": "haute_couture_editorial_fashion",
+      "count": 2281,
+      "recipe": ""
+    },
+    {
+      "sub_style": "haute_couture_editorial_macro",
+      "count": 328,
+      "recipe": "Vogue 杂志棚拍布光 / 高定织物物理 / 先锋彩妆微距 / 秀场运镜"
+    },
+    {
+      "sub_style": "hollywood_1940s_glamour_butterfly_light",
+      "count": 30,
+      "recipe": "1940s Golden Age Hollywood glamour portrait, classic Paramount butterfly key lighting, soft-focus vintage lens diffusion, luminous satin gown & crisp silver-gelatin monochrome | 复古人物肖像/高奢珠宝与香水广告"
+    },
+    {
+      "sub_style": "ballerina_stage_backlit_dust_motes_slow_motion",
+      "count": 18,
+      "recipe": "逆光剪影+高速慢动作旋转 | dramatic single theater spotlight, illuminated floating rosin dust motes, flowing white tulle dress rim light"
+    },
+    {
+      "sub_style": "street_dancer_rain_puddle_mirror_neon_slowmo",
+      "count": 14,
+      "recipe": "街头舞者雨夜积水倒影跃起、水花四溅冻结空中、霓虹红蓝逆光轮廓 | 35mm 贴水面超低机位 120fps 升格"
+    },
+    {
+      "sub_style": "grand_ballroom_waltz_chandelier_silk_gown",
+      "count": 12,
+      "recipe": "巴洛克金箔舞厅、巨型水晶吊灯柔焦、丝绸礼服高速旋转拖尾 | 35mm 360° 轨道环绕跟拍（Steadicam Orbit）"
+    },
+    {
+      "sub_style": "haute_couture_runway_flashbulb_slowmo",
+      "count": 12,
+      "recipe": "高定秀场 T 台、镜面黑地板倒影、连拍闪光灯冷白频闪、丝绸裙摆飘动 | 85mm 低机位 120fps 逆走升格跟拍"
+    },
+    {
+      "sub_style": "ballet_rehearsal_studio_tutu_backlit_dust",
+      "count": 10,
+      "recipe": "芭蕾排练厅高窗逆光、缎面足尖鞋与薄纱裙摆、飘浮松香粉尘 | 85mm 低机位升格跟随跳跃弧线"
+    },
+    {
+      "sub_style": "rembrandt_triangle_chiaroscuro_portrait_dramatic_key",
+      "count": 6,
+      "recipe": "85mm 暗调半身特写+45°高位主光 | Rembrandt lighting triangle on shadowed cheek, deep chiaroscuro falloff, crisp catchlight in eyes"
+    },
+    {
+      "sub_style": "butterfly_paramount_glamour_studio_portrait_softbox",
+      "count": 4,
+      "recipe": "正面 85mm 高位蝴蝶光时尚肖像 | classic Paramount butterfly lighting under nose, luminous softbox skin sheen, glossy editorial glamour"
+    }
+  ],
+  "style-food-culinary": [
+    {
+      "sub_style": "luxury_product_macro_food",
+      "count": 49553,
+      "recipe": ""
+    },
+    {
+      "sub_style": "commercial_food_beverage",
+      "count": 39531,
+      "recipe": ""
+    },
+    {
+      "sub_style": "cottagecore_sunlit_botanical_bakery",
+      "count": 1089,
+      "recipe": "cozy Cottagecore rustic bakery, warm morning sunbeams through linen curtains, golden wildflower bouquets, slow-motion flour dust cloud hovering above artisan sourdough | 美食治愈/生活方式商业广告"
+    },
+    {
+      "sub_style": "michelin_molecular_culinary_macro",
+      "count": 347,
+      "recipe": "`ultra-sharp 100mm macro commercial culinary shot, cascading glossy golden caramel drizzle over dark ganache, billowing white liquid nitrogen vapor, warm copper kitchen backlight`"
+    },
+    {
+      "sub_style": "espresso_crema_milk_swirl_macro_1000fps",
+      "count": 136,
+      "recipe": "透明玻璃杯浓缩咖啡倾倒入冰牛奶、丝滑焦糖旋涡与微气泡透光 | 100mm 微距 1000fps 超高速升格慢推"
+    },
+    {
+      "sub_style": "craft_cocktail_smoked_glass_ice_cube_drop",
+      "count": 124,
+      "recipe": "威士忌烟熏古典杯、晶莹方冰慢动作坠入琥珀酒液、暗调酒吧霓虹倒影 | 100mm 微距 500fps 升格侧推"
+    },
+    {
+      "sub_style": "ramen_broth_boiling_steam_chopsticks_lift",
+      "count": 112,
+      "recipe": "日式豚骨拉面滚烫蒸汽升腾、筷子挑起挂汁面条、暖钨丝灯光泽食欲感 | 85mm 浅景深微距缓推聚焦热气"
+    },
+    {
+      "sub_style": "melting_chocolate_caramel_drizzle_studio_slowmo",
+      "count": 66,
+      "recipe": "温热黑巧克力与拉丝焦糖瀑布浇淋甜品、镜面高光与暗调商业棚拍 | 90mm 微距 240fps 升格俯角缓降"
+    },
+    {
+      "sub_style": "french_patisserie_croissant_morning_steam",
+      "count": 22,
+      "recipe": "法式甜品面包房牛角包晨光微距 | `Parisian artisan patisserie counter at dawn, flaky golden-brown croissants dusted with sugar beside espresso cup rising with delicate backlit morning steam, 100mm macro commercial food film`"
+    },
+    {
+      "sub_style": "champagne_cork_pop_golden_bubbles_macro",
+      "count": 16,
+      "recipe": "香槟开瓶金色泡沫喷涌、水晶杯细密上升气泡、暖金奢华散景光斑 | 100mm 微距 1000fps 超高速凝固瞬间"
+    },
+    {
+      "sub_style": "cyber_neon_ramen_alley_steam_rain",
+      "count": 8,
+      "recipe": "东京深夜拉面摊热气雨巷烟火 | `narrow rainy Tokyo back-alley ramen stall at midnight, billowing warm savory steam lit by glowing amber and cyan neon shop signs, wet vinyl curtain, intimate handheld documentary cinema`"
+    },
+    {
+      "sub_style": "steaming_ramen_shop_midnight_shinjuku_rain_window",
+      "count": 6,
+      "recipe": "室外隔着雨滴玻璃窗向内推镜 | warm amber lantern glow inside, rising broth steam, rain-streaked glass bokeh, cold blue midnight street"
+    }
+  ],
+  "style-historical-period": [
+    {
+      "sub_style": "historical_period_costume_epic",
+      "count": 15140,
+      "recipe": "- 锚点：`historically authentic Edo period / Victorian candlelit interior, hand-woven coarse linen and embroidered silk, natural beeswax candlelight, Barry Lyndon f/0.7 shallow depth of field`"
+    },
+    {
+      "sub_style": "ancient_egypt_sandstone_torchlight",
+      "count": 1285,
+      "recipe": "Ancient Egyptian sandstone temple interior, deeply carved hieroglyphs illuminated by flickering warm oil torches, gleaming hammered gold jewelry macro, floating desert dust | 历史悬疑/考古探险/奇幻大片"
+    },
+    {
+      "sub_style": "venetian_masquerade_candle_canal",
+      "count": 204,
+      "recipe": "威尼斯狂欢节面具雾夜运河 | `Venetian masquerade night along foggy grand canal, ornate gold-leaf plague doctor and velvet masks, wooden gondola gliding past flickering candlelit palazzo windows, rippling golden water reflections, moody baroque chiaroscuro`"
+    },
+    {
+      "sub_style": "ww2_vintage_warbird_dogfight_clouds_film",
+      "count": 106,
+      "recipe": "二战复古螺旋桨战机云海空战胶片 | `1940s WW2 propeller fighter plane dogfight banking steeply through dramatic sunlit cumulus cloud canyons, spinning prop blur, authentic grainy 16mm Kodachrome aerial combat documentary`"
+    },
+    {
+      "sub_style": "kabuki_noh_japanese_theatrical",
+      "count": 81,
+      "recipe": "`traditional Japanese Kabuki and Noh theater stage, dramatic overhead spotlight illuminating carved wooden mask and crimson-gold silk kimono against glowing 24k gold-leaf folding screen`"
+    },
+    {
+      "sub_style": "ancient_egyptian_temple_hieroglyphs_torch_flicker",
+      "count": 68,
+      "recipe": "古埃及神庙幽暗石壁象形文字、摇曳火把暖光扫过金箔浮雕、悬浮尘埃 | 35mm 第一人称手持火把缓慢横移"
+    },
+    {
+      "sub_style": "museum_bronze_terracotta_patina",
+      "count": 58,
+      "recipe": "`museum-grade macro cinematography of ancient Shang-dynasty bronze vessel with oxidized turquoise verdigris patina, dramatic overhead museum spotlight against velvety pitch-black backdrop`"
+    },
+    {
+      "sub_style": "nordic_viking_fjord_mist_epic",
+      "count": 44,
+      "recipe": "Nordic Viking epic, icy mist-shrouded Norwegian fjord, carved dragon-prow wooden longship, flickering pine torches against cold steel armor & slate-blue overcast sky | 欧美奇幻史诗/出海历史战争剧"
+    },
+    {
+      "sub_style": "roman_colosseum_gladiator_arena_dust_epic",
+      "count": 35,
+      "recipe": "古罗马斗兽场角斗士烈日黄沙史诗 | `ancient Roman Colosseum arena at harsh afternoon sun, armored gladiator standing amid swirling golden sand dust, towering roaring spectator tiers, sweeping low-angle Ridley Scott 70mm epic`"
+    },
+    {
+      "sub_style": "latin_american_colonial_plaza_carnival_dusk_steadicam",
+      "count": 20,
+      "recipe": "斯坦尼康一镜到底穿梭黄昏狂欢广场 | vibrant colonial facades, festive paper banners, warm dusk golden streetlamps, energetic crowd flow"
+    },
+    {
+      "sub_style": "middle_eastern_desert_palace_lantern_courtyard_epic",
+      "count": 16,
+      "recipe": "航拍缓降进入阿拉伯宫殿灯火庭院 | ornate sandstone arches, hundreds of warm hanging brass lanterns, starry desert night reflections"
+    },
+    {
+      "sub_style": "ancient_mayan_jungle_pyramid_golden_sunrise",
+      "count": 14,
+      "recipe": "玛雅阶梯石金字塔刺破翡翠雨林晨雾、金色破晓耶稣光 | 航拍低空贴树冠掠过并缓慢抬头揭示全貌"
+    },
+    {
+      "sub_style": "desert_caravan_mirage_dune_epic",
+      "count": 11,
+      "recipe": "Silk Road camel caravan across towering golden dunes, shimmering heat-haze mirage distortion, blazing backlit sunset dust clouds, anamorphic wide shot | 历史史诗/西域奇幻/文旅宣传片"
+    },
+    {
+      "sub_style": "french_riviera_1960s_super16_coastal",
+      "count": 9,
+      "recipe": "1960s French Riviera Côte d'Azur, authentic Super 16mm film grain & warm Kodak colors, striped beach umbrellas fluttering in sea breeze, sparkling turquoise Mediterranean waves | 复古时尚大片/度假香水商业广告"
+    },
+    {
+      "sub_style": "ancient_bronze_relic_museum_turntable_spotlight_macro",
+      "count": 6,
+      "recipe": "360° 缓转微距展示青铜器铭文包浆 | oxidized turquoise bronze patina, carved ancient inscriptions, dramatic museum pin-spotlight on black"
+    },
+    {
+      "sub_style": "retro_1960s_nasa_mission_control_console",
+      "count": 6,
+      "recipe": "60 年代阿波罗任务控制室、绿色示波器 CRT、香烟烟雾与领带衬衫群像 | 40mm 变形宽银幕缓慢横摇（Panning）"
+    },
+    {
+      "sub_style": "ancient_chinese_palace_red_wall_falling_snow",
+      "count": 4,
+      "recipe": "故宫朱红宫墙与金瓦飞檐、漫天大雪纷飞、提灯宫女背影留白构图 | 50mm 对称缓慢后拉揭示建筑纵深"
+    },
+    {
+      "sub_style": "french_riviera_1960s_super18_coastal",
+      "count": 4,
+      "recipe": ""
+    },
+    {
+      "sub_style": "french_riviera_1960s_super17_coastal",
+      "count": 1,
+      "recipe": ""
+    }
+  ],
+  "style-nature-wildlife": [
+    {
+      "sub_style": "nature_landscape_timelapse",
+      "count": 76396,
+      "recipe": ""
+    },
+    {
+      "sub_style": "underwater_deepsea_caustics",
+      "count": 34980,
+      "recipe": "- 锚点：`submerged underwater cinematography, shimmering sunlit caustics dancing across coral and skin, suspended plankton particles, deep abyssal indigo gradient, bioluminescent cyan jellyfish glow`"
+    },
+    {
+      "sub_style": "macro_nature_timelapse",
+      "count": 26587,
+      "recipe": ""
+    },
+    {
+      "sub_style": "wildlife_equestrian_600mm_telephoto",
+      "count": 391,
+      "recipe": "`captured on 600mm f/4 super-telephoto lens, wild stallion galloping across golden savannah kicking up backlit amber dust plumes, razor-sharp eyes isolated against creamy compressed bokeh`"
+    },
+    {
+      "sub_style": "macro_botanical_insect",
+      "count": 99,
+      "recipe": ""
+    },
+    {
+      "sub_style": "japanese_bamboo_grove_arashiyama_sunbeams",
+      "count": 81,
+      "recipe": "京都岚山竹林秘境翠绿光柱 | `Arashiyama Kyoto towering emerald bamboo grove, golden-green Tyndall sunbeams slicing through swaying stalks, quiet wooden pathway, serene 35mm slow Steadicam glide`"
+    },
+    {
+      "sub_style": "tuscan_cypress_vineyard_golden_hill",
+      "count": 79,
+      "recipe": "托斯卡纳柏树庄园金色晨雾山丘 | `Tuscan rolling hills at golden sunrise, winding gravel lane lined with tall slender cypress trees leading to stone vineyard villa, warm low valley mist, painterly 50mm Italian cinema`"
+    },
+    {
+      "sub_style": "bioluminescent_stalactite_limestone_cave",
+      "count": 71,
+      "recipe": "地下钟乳石溶洞生物荧光暗河 | `vast subterranean limestone cavern with towering wet stalactites, glowing blue-cyan bioluminescent glowworms across ceiling, emerald underground river mirror reflection, slow wide dolly boat shot`"
+    },
+    {
+      "sub_style": "macro_insect_compound_eye_dewdrop",
+      "count": 70,
+      "recipe": "extreme focus-stacked macro photography, iridescent insect compound eye facets & crystal morning dewdrops acting as natural lenses, razor-sharp 10x magnification | 自然微距奇观/高帧率科普大片"
+    },
+    {
+      "sub_style": "underwater_kelp_forest_sunlight_sea_lion",
+      "count": 35,
+      "recipe": "加州海底巨藻森林阳光海狮穿行 | `California underwater giant kelp forest, swaying golden-emerald kelp fronds reaching toward shimmering ocean surface, diagonal sunbeams dancing around agile gliding sea lion, serene aquatic cinema`"
+    },
+    {
+      "sub_style": "northern_lights_reindeer_herd_frozen_tundra",
+      "count": 28,
+      "recipe": "极光绿紫光幕舞动夜空、驯鹿群踏雪穿越冰封苔原、冷蓝星光氛围 | 24mm 航拍高空缓慢平移（Epic Pan）"
+    },
+    {
+      "sub_style": "solar_eclipse_corona_desert_silhouette_timelapse",
+      "count": 28,
+      "recipe": "沙漠地平线日全食爆发耀眼日冕光环、孤独旅人剪影与瞬间入夜星空 | 85mm 长焦固定三脚架史诗延时"
+    },
+    {
+      "sub_style": "antarctic_research_station_red_beacon",
+      "count": 26,
+      "recipe": "南极科考站暴风雪极夜红灯 | `isolated Antarctic polar research station during howling polar night blizzard, pulsing crimson warning beacon cutting through horizontal blowing snow, frost-encrusted steel modules, cold desolate sci-fi thriller`"
+    },
+    {
+      "sub_style": "iceland_black_sand_beach_basalt_waves",
+      "count": 26,
+      "recipe": "冰岛黑沙滩玄武岩海蚀柱巨浪 | `Reynisfjara Iceland volcanic black sand beach, towering hexagonal basalt columns, dramatic white Atlantic waves crashing in cold sea mist, moody overcast slate-blue Nordic cinematography`"
+    },
+    {
+      "sub_style": "lighthouse_stormy_cliff_crashing_waves_beam",
+      "count": 26,
+      "recipe": "暴风雨悬崖灯塔、十米巨浪拍岸炸裂白沫、旋转强光柱穿透浓雾 | 35mm 航拍逆风悬停缓慢拉远"
+    },
+    {
+      "sub_style": "underwater_humpback_whale_sunbeam_cathedral",
+      "count": 26,
+      "recipe": "湛蓝深海座头鲸优雅滑行、海面垂直耶稣光束穿透气泡幕、史诗尺度 | 20mm 水下广角缓慢仰拍伴游"
+    },
+    {
+      "sub_style": "autumn_new_england_covered_bridge_fog",
+      "count": 23,
+      "recipe": "新英格兰秋日红叶木质廊桥晨雾 | `historic red wooden covered bridge in New England autumn, vibrant fiery crimson and amber maple foliage reflected in misty creek, golden morning sunbeams piercing valley fog, 35mm film aesthetic`"
+    },
+    {
+      "sub_style": "desert_salt_flat_mirror_sky_reflection",
+      "count": 22,
+      "recipe": "乌尤尼天空之镜盐沼对称倒影 | `Salar de Uyuni vast flooded desert salt flat at twilight, flawless infinite mirror reflection of pastel clouds and Milky Way stars, lone silhouette walking across shallow water, surreal symmetrical wide shot`"
+    },
+    {
+      "sub_style": "bioluminescent_deep_sea_jellyfish_abyss_macro",
+      "count": 18,
+      "recipe": "100mm 微距悬浮缓慢跟拍 | translucent neon-cyan & violet bioluminescent tentacles, pitch-black abyssal water, floating marine snow particles"
+    },
+    {
+      "sub_style": "golden_hour_rim_backlit_silhouette_wheat_field_wind",
+      "count": 16,
+      "recipe": "逆光低角度中远景+前景麦浪虚化 | glowing golden hour rim backlight outlining hair & shoulders, floating pollen motes, warm lens bloom"
+    },
+    {
+      "sub_style": "snow_leopard_himalayan_ridge_telephoto_600mm",
+      "count": 14,
+      "recipe": "喜马拉雅雪脊雪豹潜行、600mm 长焦虚化飘雪、冷冽逆光皮毛细节 | 600mm 超长焦三脚架微摇稳跟"
+    },
+    {
+      "sub_style": "subterranean_volcanic_magma_epic",
+      "count": 14,
+      "recipe": "`monumental subterranean volcanic cavern, incandescent rivers of molten orange magma illuminating towering jagged basalt columns, shimmering convective heat-haze distortion and drifting glowing embers`"
+    },
+    {
+      "sub_style": "coral_reef_clownfish_anemone_macro_underwater",
+      "count": 12,
+      "recipe": "热带珊瑚礁海葵触手随海流摇曳、小丑鱼穿梭、浅海阳光焦散波纹 | 60mm 水下微距柔和浮动跟拍"
+    },
+    {
+      "sub_style": "underwater_kelp_forest_sun_rays_sea_otter_glide",
+      "count": 12,
+      "recipe": "水下广角平稳跟拍穿梭海藻林 | towering golden-green kelp fronds swaying, shimmering ocean surface caustic rays, clear Pacific water"
+    },
+    {
+      "sub_style": "deepsea_hydrothermal_vent_abyss",
+      "count": 10,
+      "recipe": "abyssal deep-sea ROV documentary, towering black-smoker hydrothermal vents billowing mineral plumes, pale blind shrimp, stark submersible floodlights cutting pitch-black pressure | 科教纪录片/深海科幻探索"
+    },
+    {
+      "sub_style": "himalayan_prayer_flags_monastery_cloud",
+      "count": 8,
+      "recipe": "喜马拉雅悬崖古寺风马经幡云海 | `ancient Tibetan Himalayan cliffside monastery perched above sea of clouds, colorful five-element prayer flags snapping in high-altitude wind, snow-capped peaks at sunrise, majestic IMAX aerial pullback`"
+    },
+    {
+      "sub_style": "hummingbird_hovering_hibiscus_nectar_slowmo",
+      "count": 8,
+      "recipe": "蜂鸟悬停吸食扶桑花蜜、每秒 80 次振翅彩虹羽翼在升格中清晰可见 | 180mm 微距长焦 1000fps 凝固羽翼"
+    },
+    {
+      "sub_style": "japanese_sakura_petal_storm_river_spring",
+      "count": 8,
+      "recipe": "日本樱花漫天吹雪河流春日电影 | `Japanese spring riverside lined with full-bloom sakura cherry blossom trees, gentle breeze triggering swirling pink-white petal storm drifting across shimmering water, dreamy soft 85mm backlight`"
+    },
+    {
+      "sub_style": "bioluminescent_jellyfish_abyss_ballet_dark",
+      "count": 6,
+      "recipe": "深海纯黑背景、半透明发光水母霓虹蓝紫触须舒展、悬浮浮游光点 | 50mm 零重力缓慢螺旋上升跟拍"
+    },
+    {
+      "sub_style": "minimalist_nordic_glass_villa_dusk_timelapse",
+      "count": 6,
+      "recipe": "极简北欧玻璃别墅、黄昏蓝调室内暖光渐亮、云层流动与倒影水池 | 24mm 移轴固定机位 24h 昼夜延时"
+    },
+    {
+      "sub_style": "orchid_greenhouse_tropical_mist_macro",
+      "count": 6,
+      "recipe": "热带兰花玻璃温室、自动喷雾细密水珠、花瓣脉络透光微距 | 100mm 微距电动滑轨极缓推进"
+    },
+    {
+      "sub_style": "sahara_starry_milkyway_desert_tent_campfire",
+      "count": 6,
+      "recipe": "撒哈拉沙漠星空银河帐篷营火延时 | `Sahara desert dunes at midnight under crystal-clear arching Milky Way galaxy, glowing Berber nomad tent beside crackling campfire casting warm orange rim light on sand ripples, crisp wide timelapse`"
+    },
+    {
+      "sub_style": "glacial_blue_ice_cave_aurora_crystal",
+      "count": 5,
+      "recipe": "sub-glacial translucent sapphire blue ice cave, jagged crystal facets refracting emerald aurora borealis glow from above, hyper-crisp sub-zero clarity & diamond caustics | 自然奇观/高奢珠宝/冰爽饮品广告"
+    },
+    {
+      "sub_style": "aurora_glass_igloo_lapland_starry_snow",
+      "count": 3,
+      "recipe": "拉普兰极光玻璃穹顶小屋雪地银河 | `Finnish Lapland heated glass-dome igloo nestled in deep powdery snow, warm cozy amber interior glow beneath swirling emerald-violet northern lights and starry Arctic sky, tranquil wide shot`"
+    },
+    {
+      "sub_style": "freediving_bluehole_vertical_sunbeams",
+      "count": 2,
+      "recipe": "freediver weightlessly suspended in deep sapphire oceanic blue hole, piercing vertical underwater god-rays cutting through crystal abyss, serene rising silver bubbles | 极限运动/环保大片/冥想治愈视觉"
+    }
+  ],
+  "style-noir-horror": [
+    {
+      "sub_style": "gothic_lovecraft_dark_horror",
+      "count": 26653,
+      "recipe": ""
+    },
+    {
+      "sub_style": "dark_noir_suspense",
+      "count": 18689,
+      "recipe": ""
+    },
+    {
+      "sub_style": "film_noir_neo_noir",
+      "count": 2398,
+      "recipe": ""
+    },
+    {
+      "sub_style": "nightvision_found_footage_camcorder",
+      "count": 1565,
+      "recipe": "`grainy green phosphor night-vision camcorder found footage, harsh on-camera IR spotlight falloff, handheld shaky breathing motion, timestamp overlay aesthetic, eerie urban exploration`"
+    },
+    {
+      "sub_style": "gothic_liminal_analog_horror",
+      "count": 1000,
+      "recipe": "阈限空间 Liminal Space / Backrooms / 维多利亚哥特 / 克苏鲁 / Analog Horror"
+    },
+    {
+      "sub_style": "noir_crime_suspense",
+      "count": 283,
+      "recipe": ""
+    },
+    {
+      "sub_style": "fincher_clinical_green_thriller",
+      "count": 235,
+      "recipe": "`David Fincher Se7en / Zodiac clinical thriller aesthetic, oppressive sickly green-cyan fluorescent shadow palette, ultra-precise motorized tracking glide, rain-streaked glass and razor-sharp dark tension`"
+    },
+    {
+      "sub_style": "giallo_italian_neon_horror",
+      "count": 148,
+      "recipe": "`1977 Dario Argento Suspiria Giallo aesthetic, hyper-saturated crimson red and electric cobalt blue gel lighting, ornate stained glass shadows, dramatic extreme close-up, 35mm Technicolor grain`"
+    },
+    {
+      "sub_style": "victorian_gaslamp_fog_detective",
+      "count": 70,
+      "recipe": "维多利亚雾都煤气灯悬疑 | `1890s Victorian London cobblestone alley in thick pea-soup fog, flickering wrought-iron gaslamps casting amber halos, silhouette in tweed overcoat and top hat beside horse-drawn hansom cab, moody Sherlock mystery noir`"
+    },
+    {
+      "sub_style": "gothic_werewolf_moonlit_mansion_fog_overseas_drama",
+      "count": 32,
+      "recipe": "哥特古堡冷月光低仰拍+铁门前景 | towering Victorian gothic mansion, silver full moon mist, dramatic cold blue rim light, dark romance"
+    },
+    {
+      "sub_style": "gothic_abandoned_greenhouse_overgrown_vines",
+      "count": 24,
+      "recipe": "哥特废弃玻璃温室蔓生藤蔓光柱 | `abandoned Victorian gothic wrought-iron glass conservatory overgrown with wild ivy, ferns and moss, shattered skylight panes letting dramatic golden god-rays pierce dusty air, atmospheric slow dolly`"
+    },
+    {
+      "sub_style": "jazz_speakeasy_saxophone_spotlight_monochrome_noir",
+      "count": 24,
+      "recipe": "85mm 浅景深特写+单束顶光 | gleaming brass saxophone highlights, deep velvety black shadows, floating dust motes, silver gelatin contrast"
+    },
+    {
+      "sub_style": "lovecraftian_cosmic_leviathan_stormy_ocean",
+      "count": 24,
+      "recipe": "克苏鲁深海巨型触手古神刺破暴风雨黑海、闪电剪影与窒息级巨物压迫感 | 18mm 海面低机位剧烈摇晃仰拍"
+    },
+    {
+      "sub_style": "hard_light_venetian_blinds_film_noir_detective",
+      "count": 20,
+      "recipe": "侧逆光特写+斜切百叶窗阴影 | classic 1940s monochrome chiaroscuro, razor-sharp venetian blind shadow stripes, drifting cigarette smoke shafts"
+    },
+    {
+      "sub_style": "candlelit_jazz_club_saxophone_smoke_noir",
+      "count": 16,
+      "recipe": "复古爵士乐俱乐部、铜管萨克斯高光反光、雪茄轻烟与暖红蓝舞台背光 | 85mm 浅景深缓慢侧移（Dolly）"
+    },
+    {
+      "sub_style": "nordic_noir_minimal_cold",
+      "count": 12,
+      "recipe": "`bleak Scandinavian Nordic noir atmosphere, overcast steel-blue winter sky, minimalist concrete cabin beside frozen black fjord, muted desaturated slate palette, quiet psychological tension`"
+    },
+    {
+      "sub_style": "korean_thriller_rainy_green_cinema",
+      "count": 7,
+      "recipe": "`Park Chan-wook / Bong Joon-ho Korean thriller cinematography, rain-drenched narrow Seoul alley bathed in sickly emerald fluorescent and sodium-vapor reflections, taut methodical camera glide`"
+    },
+    {
+      "sub_style": "neon_practical_lamp_split_lighting_motel_room_drama",
+      "count": 6,
+      "recipe": "90° 分割光双色温旅馆室内对峙 | harsh split lighting, practical red motel neon outside window vs warm tungsten bedside lamp inside"
+    },
+    {
+      "sub_style": "republic_shanghai_spy_rainy_tram_alley",
+      "count": 6,
+      "recipe": "1930s 民国老上海有轨电车、雨夜油纸伞与风衣礼帽剪影、霓虹湿路 | 40mm 变形宽银幕低角度缓慢侧移"
+    },
+    {
+      "sub_style": "horror_folk_chinese_red_lantern_mist",
+      "count": 2,
+      "recipe": "Chinese folk horror atmosphere, eerie crimson paper lanterns glowing in dense cyan-gray ancestral hall mist, antique wood carvings, chilling slow push-in | 中式民俗悬疑/诡异短剧/游戏宣传"
+    }
+  ],
+  "style-painting-illustration": [
+    {
+      "sub_style": "western_comic_moebius_halftone",
+      "count": 10566,
+      "recipe": "- 锚点：`Moebius Jean Giraud ligne claire illustration, crisp ink linework, vast pastel desert sky, subtle Ben-Day halftone dot shading, Spider-Verse chromatic offset print texture`"
+    },
+    {
+      "sub_style": "woodcut_risograph_vintage_poster",
+      "count": 8565,
+      "recipe": "- 锚点：`two-tone fluorescent coral and teal risograph print, visible soy-ink grain and slight registration misprint, bold hand-carved woodcut textures, 1960s Polish vintage film poster typography`"
+    },
+    {
+      "sub_style": "watercolor_gouache_storybook",
+      "count": 7021,
+      "recipe": ""
+    },
+    {
+      "sub_style": "oil_impasto_classical_painting",
+      "count": 6908,
+      "recipe": ""
+    },
+    {
+      "sub_style": "surrealist_dali_magritte_dream",
+      "count": 6855,
+      "recipe": "`René Magritte poetic surrealism, floating obsidian spheres above calm twilight ocean, impossible Escher staircase suspended in clear pastel sky, crisp uncanny realism`"
+    },
+    {
+      "sub_style": "baroque_renaissance_caravaggio",
+      "count": 6579,
+      "recipe": "`Caravaggio tenebrism Baroque oil painting aesthetic, single dramatic diagonal shaft of candlelight piercing pitch-black background, luminous skin highlights, rich crimson velvet drapery`"
+    },
+    {
+      "sub_style": "art_nouveau_mucha_botanical_gold",
+      "count": 5739,
+      "recipe": "新艺术运动穆夏风藤蔓镶金 | `Art Nouveau Alphonse Mucha ornamental composition, sinuous whiplash floral vines, circular gilded halo filigree, muted sage green, dusty rose and antique gold palette, graceful flowing hair, fine ink linework`"
+    },
+    {
+      "sub_style": "art_deco_1920s_gold_geometry",
+      "count": 4689,
+      "recipe": "`1920s Art Deco grand ballroom, polished obsidian marble floors inlaid with brushed brass sunburst geometry, towering fluted gold columns, warm champagne chandelier reflections`"
+    },
+    {
+      "sub_style": "ukiyoe_japanese_traditional",
+      "count": 3128,
+      "recipe": ""
+    },
+    {
+      "sub_style": "storybook_gouache_plush_fairytale",
+      "count": 3115,
+      "recipe": "`cozy children's storybook gouache illustration, tactile felted plush wool textures, warm amber cottage hearth glow against snowy twilight forest, delicate hand-painted brush strokes`"
+    },
+    {
+      "sub_style": "preraphaelite_romantic_mythic_oil",
+      "count": 3085,
+      "recipe": "Pre-Raphaelite oil painting masterpiece, John William Waterhouse & Millais style, jewel-toned velvet tapestry, floating wildflowers in crystal stream, luminous porcelain skin | 浪漫神话史诗/古典奇幻绘本"
+    },
+    {
+      "sub_style": "pop_art_warhol_benday_halftone",
+      "count": 2549,
+      "recipe": "`1960s Andy Warhol screenprint and Roy Lichtenstein Pop Art aesthetic, bold high-contrast cyan magenta yellow color blocking, crisp black ink outlines and magnified Ben-Day halftone dots`"
+    },
+    {
+      "sub_style": "oil_painting_ukiyoe_watercolor",
+      "count": 2374,
+      "recipe": "厚涂油画 impasto / 浮世绘版画 / 水彩水粉 / Art Nouveau / Art Deco / 巴洛克 / 彩绘玻璃 | 2,289"
+    },
+    {
+      "sub_style": "cyanotype_wetplate_collodion_19c",
+      "count": 1627,
+      "recipe": "`1865 wet-plate collodion ambrotype portrait on dark glass, haunting shallow depth of field, chemical silver-halide edge artifacts and subtle vignette` / `Prussian blue cyanotype botanical sun-print on textured cotton rag`"
+    },
+    {
+      "sub_style": "cubism_futurism_geometric_fragment",
+      "count": 1477,
+      "recipe": "`early 20th-century Cubist and Italian Futurist visual composition, fractured multi-perspective ochre and cobalt geometric planes capturing kinetic motion trails in dynamic angular rhythm`"
+    },
+    {
+      "sub_style": "impressionist_monet_plein_air",
+      "count": 1460,
+      "recipe": "`Claude Monet plein air Impressionist oil painting in motion, broken shimmering brushstrokes of lavender, sunlit gold and cerulean reflecting across tranquil water lily pond`"
+    },
+    {
+      "sub_style": "bauhaus_swiss_constructivist",
+      "count": 1362,
+      "recipe": "`1926 Bauhaus Constructivist graphic composition, bold primary red yellow cobalt geometric shapes, strict diagonal Swiss grid, textured matte archival paper, crisp kinetic balance`"
+    },
+    {
+      "sub_style": "pointillism_fauvism_vivid_color",
+      "count": 705,
+      "recipe": "`Georges Seurat pointillism and Henri Matisse Fauvist color explosion, thousands of distinct luminous pigment dots blending optically into bold cobalt, vermilion and cadmium yellow coastal scene`"
+    },
+    {
+      "sub_style": "art_brut_collage_zine_punk_motion",
+      "count": 515,
+      "recipe": "朋克拼贴杂志撕纸动态美学 | `anarchic punk zine mixed-media paper collage animation, torn xerox halftone newsprint cutouts, masking tape, neon highlighter scribbles, jerky 12fps stop-motion cut-out kinetic rhythm`"
+    },
+    {
+      "sub_style": "botanical_natural_history_manuscript",
+      "count": 311,
+      "recipe": "`19th-century Darwin natural history field manuscript on aged deckle-edge parchment, meticulous ink-and-watercolor botanical cross-sections, translucent amber insect fossils, Latin calligraphy annotations`"
+    },
+    {
+      "sub_style": "batik_tapestry_embroidery_textile",
+      "count": 192,
+      "recipe": "`tactile macro cinematography of intricate Suzhou silk embroidery and medieval woven tapestry, shimmering metallic gold and indigo threads catching raking side-light, visible individual fiber weave`"
+    },
+    {
+      "sub_style": "islamic_geometric_persian_miniature",
+      "count": 175,
+      "recipe": "`intricate Persian miniature gold-leaf illumination` / `soaring Moroccan muqarnas dome with cobalt and turquoise zellige geometric mosaic, slanted afternoon sunbeams piercing carved mashrabiya lattice`"
+    },
+    {
+      "sub_style": "charcoal_graphite_sanguine_atelier",
+      "count": 102,
+      "recipe": "`classical Parisian atelier sanguine red chalk and willow charcoal life drawing on heavy toothy cream cotton paper, expressive cross-hatching, soft paper-stump tonal shading and raw smudge texture`"
+    },
+    {
+      "sub_style": "classical_greek_roman_marble_sunlight",
+      "count": 95,
+      "recipe": "Classical Greco-Roman white marble sculpture & Doric colonnade, warm Mediterranean golden-hour raking sunlight, crisp shadow geometry, timeless museum serenity | 高端奢侈品/文化艺术短片"
+    },
+    {
+      "sub_style": "baroque_opera_house_velvet_chandelier",
+      "count": 71,
+      "recipe": "巴洛克皇家歌剧院红丝绒吊灯 | `opulent European baroque opera house interior, tiered crimson velvet balconies, gilded rococo carvings, massive crystal chandelier casting warm theatrical spotlights through subtle stage haze, dramatic wide crane shot`"
+    },
+    {
+      "sub_style": "medieval_illuminated_manuscript_goldleaf",
+      "count": 67,
+      "recipe": "medieval illuminated manuscript on aged vellum parchment, genuine hammered gold-leaf floral marginalia, ultramarine & vermilion mineral pigments, gothic calligraphy | 奇幻世界观开场/历史解说包装"
+    },
+    {
+      "sub_style": "byzantine_gold_mosaic_fresco",
+      "count": 42,
+      "recipe": "`Byzantine cathedral apse mosaic crafted from thousands of hand-cut glittering 24k gold-leaf and lapis lazuli glass tesserae, flickering beeswax candlelight glinting across uneven sacred stonework`"
+    },
+    {
+      "sub_style": "living_oil_portrait_museum_frame_blinking_breathing",
+      "count": 34,
+      "recipe": "固定正面中景画框内人物微动活化 | authentic 17th-century oil painting brushwork, subtle natural blinking & breathing, museum spotlight"
+    },
+    {
+      "sub_style": "watercolor_wet_on_wet_urban_sketch",
+      "count": 11,
+      "recipe": "水彩湿画法城市建筑速写 | `loose wet-on-wet watercolor architectural urban sketch, expressive fountain pen ink linework, blooming cerulean and burnt sienna pigment washes on cold-press cotton paper, sunlit European street corner`"
+    },
+    {
+      "sub_style": "vintage_1930s_aviation_travel_poster",
+      "count": 8,
+      "recipe": "1930s Art Deco vintage aviation & railway travel poster, bold geometric flat-color gradients, streamlined chrome propellers, dramatic diagonal clouds, lithograph grain | 文旅海报/复古风格片头包装"
+    },
+    {
+      "sub_style": "candlelit_renaissance_oil_painting_baroque_feast",
+      "count": 6,
+      "recipe": "缓慢横向摇镜展现古典群像 | Caravaggio tenebrism candlelight, rich velvet & gilded goblet speculars, warm chiaroscuro oil canvas texture"
+    },
+    {
+      "sub_style": "stained_glass_cathedral_rainbow_sunbeams_timelapse",
+      "count": 6,
+      "recipe": "固定广角延时记录光柱扫过石柱 | medieval gothic stained glass window, vibrant ruby & cobalt sunbeam shafts moving across stone floor"
+    },
+    {
+      "sub_style": "stained_glass_sunlight_cathedral_choir_dust",
+      "count": 6,
+      "recipe": "哥特大教堂玫瑰彩窗、七彩光柱穿透香炉青烟、石柱浮雕与合唱剪影 | 28mm 仰拍极缓推镜揭示穹顶"
+    },
+    {
+      "sub_style": "japanese_ukiyoe_great_wave_animated_woodblock",
+      "count": 4,
+      "recipe": "浮世绘葛饰北斋巨浪动态化、木刻版画粗线条与矿物质靛蓝浪花粒子 | 35mm 平面横移配合层叠浪涌动势"
+    }
+  ],
+  "style-stopmotion-handmade": [
+    {
+      "sub_style": "stop_motion_claymation_felt",
+      "count": 4857,
+      "recipe": ""
+    },
+    {
+      "sub_style": "miniature_tiltshift_diorama",
+      "count": 4580,
+      "recipe": ""
+    },
+    {
+      "sub_style": "stopmotion_miniature",
+      "count": 4548,
+      "recipe": ""
+    },
+    {
+      "sub_style": "miniature_railway_warhammer_tabletop",
+      "count": 2948,
+      "recipe": "`macro tilt-shift view of an intricately hand-painted tabletop miniature railway diorama, tiny warm LED station lanterns illuminating weathered plaster cottages, visible artisan brushwork and mossy flock terrain`"
+    },
+    {
+      "sub_style": "tokusatsu_kaiju_miniature_pyrotechnics",
+      "count": 1496,
+      "recipe": "`1960s Japanese Showa Tokusatsu kaiju cinema, colossal scaly monster towering over intricately built miniature Tokyo skyscrapers, practical black-powder pyrotechnic fireballs and billowing scale smoke, low-angle 35mm lens`"
+    },
+    {
+      "sub_style": "handmade_felt_clay_origami",
+      "count": 1148,
+      "recipe": "羊毛毡 needle felt / 粘土定格 Claymation / 折纸剪纸 / 针织毛线 / 陶瓷吹制玻璃 / 刺绣"
+    },
+    {
+      "sub_style": "marionette_puppetry_supermarionation",
+      "count": 173,
+      "recipe": "`vintage 1960s Thunderbirds supermarionation puppet theater, hand-carved lacquered wooden marionette with delicate visible silk strings, miniature velvet proscenium stage and warm tungsten footlights`"
+    },
+    {
+      "sub_style": "paper_cutout_shadowbox_layered_3d",
+      "count": 85,
+      "recipe": "multi-layered 3D paper cutout shadowbox diorama, warm amber backlight glowing through handcrafted cardstock silhouettes, tactile paper grain & tilt-shift depth | 节日贺岁/绘本故事/品牌质感片头"
+    },
+    {
+      "sub_style": "urban_graffiti_mural_stopmotion_paint",
+      "count": 83,
+      "recipe": "urban street graffiti mural stop-motion animation, vivid spray-paint splatters morphing frame-by-frame across weathered red brick city wall, energetic hip-hop tactile rhythm | 潮牌球鞋/音乐 MV / 城市青年广告"
+    },
+    {
+      "sub_style": "miniature_diorama_tiltshift",
+      "count": 63,
+      "recipe": ""
+    },
+    {
+      "sub_style": "stopmotion_laika_coraline_dark_whimsy",
+      "count": 57,
+      "recipe": "Laika Studios Coraline dark-whimsy stop-motion, handmade stitched felt fabric & button-eye puppet textures, miniature practical set tungsten glow, shallow macro depth of field | 暗黑童话短片/独立定格动画"
+    },
+    {
+      "sub_style": "white_architectural_origami_paper_light",
+      "count": 56,
+      "recipe": "pure white architectural origami paper sculpture, razor-sharp geometric kirigami folds, soft diffused gallery raking light casting delicate layered shadows | 建筑美学/极简科技发布会视觉"
+    },
+    {
+      "sub_style": "isometric_city_diorama_tiltshift",
+      "count": 29,
+      "recipe": "`hyper-detailed isometric architectural city block cutaway diorama, tilt-shift f/1.4 shallow focus, tiny glowing train cars and bustling miniature street life, soft afternoon studio sunlight`"
+    },
+    {
+      "sub_style": "lego_brick_stop_motion_city_chase_micro_lighting",
+      "count": 26,
+      "recipe": "积木人仔低视角跟拍+微缩街道 | glossy ABS plastic bricks with micro scratches, miniature LED streetlamps, playful stop-motion frame step"
+    },
+    {
+      "sub_style": "handcrafted_claymation_stop_motion_fingerprints_macro",
+      "count": 18,
+      "recipe": "85mm 微距浅景深+12fps 定格感 | plasticine clay figure, visible artisan thumbprints, warm studio desk lamp shadows, tactile stop-motion"
+    },
+    {
+      "sub_style": "tiltshift_lilliput_aerial_hyperlapse",
+      "count": 13,
+      "recipe": "`high-altitude tilt-shift aerial hyperlapse over bustling Tokyo intersection at dusk, toy-like miniature vehicles leaving crisp golden-white and ruby light trails, shallow f/2.0 optical blur top and bottom`"
+    },
+    {
+      "sub_style": "wooden_marionette_puppet_workshop_dusty_sunbeams",
+      "count": 10,
+      "recipe": "侧逆光中景+丝线微动特写 | carved weathered oak marionette, tangled linen strings, dusty afternoon sunbeams in antique workshop"
+    },
+    {
+      "sub_style": "claymation_woodland_animal_tea_party_miniature",
+      "count": 8,
+      "recipe": "定格手工陶土森林小动物、指纹肌理与毛毡苔藓微缩茶会、暖色柔光 | 50mm 微距轻微定格帧率（12fps 拍二质感）"
+    },
+    {
+      "sub_style": "snowglobe_winter_village_miniature_glass_refraction",
+      "count": 8,
+      "recipe": "环绕微距拍摄水晶球折射雪花 | curved glass dome refraction, swirling miniature snow particles, glowing tiny cabin windows inside globe"
+    },
+    {
+      "sub_style": "artisan_ceramic_pottery_wheel_wet_clay_macro_hands",
+      "count": 6,
+      "recipe": "100mm 特写泥浆旋转与双手肌理 | glistening wet stoneware clay on spinning wheel, earthy studio window side light, fine water droplets"
+    },
+    {
+      "sub_style": "needle_felted_wool_miniature_forest_diorama_tiltshift",
+      "count": 6,
+      "recipe": "移轴微缩俯拍+前景虚化苔藓 | fuzzy needle-felted wool fibers catching rim light, miniature handmade forest diorama, cozy golden bokeh"
+    },
+    {
+      "sub_style": "origami_paper_cranes_flock_folding_magic_sunlight",
+      "count": 6,
+      "recipe": "数百只白色折纸千纸鹤在阳光中自动折叠起飞、柔和纸质纤维透光与唯美慢镜 | 50mm 升格跟随纸鹤群螺旋飞升"
+    },
+    {
+      "sub_style": "paper_cutout_shadowbox_folktale_backlit_layers",
+      "count": 6,
+      "recipe": "固定正面多层景深视差推镜 | layered cardstock paper cutout diorama, warm backlit shadowbox depth, delicate kraft paper fiber texture"
+    },
+    {
+      "sub_style": "pottery_wheel_wet_clay_hands_window_light",
+      "count": 6,
+      "recipe": "陶艺拉坯机高速旋转、湿润陶泥在双手中塑形、侧逆自然窗光水膜反光 | 85mm 浅景深特写极缓绕拍"
+    }
+  ],
+  "style-vintage-analog": [
+    {
+      "sub_style": "analog_35mm_kodak_retro",
+      "count": 26633,
+      "recipe": ""
+    },
+    {
+      "sub_style": "synthwave_vaporwave_outrun_80s",
+      "count": 7739,
+      "recipe": "`1984 outrun synthwave horizon, glowing magenta wireframe grid receding toward striped chrome sunset, sleek wedge sports car reflections, subtle VHS tracking scanlines`"
+    },
+    {
+      "sub_style": "y2k_vaporwave_synthwave",
+      "count": 2263,
+      "recipe": ""
+    },
+    {
+      "sub_style": "vintage_1950s_kodachrome_midcentury",
+      "count": 1811,
+      "recipe": "`1956 Kodachrome 64 color slide photograph, Mid-Century Modern Palm Springs chrome diner and pastel turquoise vintage convertible, rich saturated crimson reds and crisp nostalgic afternoon sun`"
+    },
+    {
+      "sub_style": "vintage_film_vhs_hk",
+      "count": 602,
+      "recipe": "Kodak 35mm / Super 8mm / VHS / 王家卫抽帧港风霓虹 / halation / 宝丽来"
+    },
+    {
+      "sub_style": "silent_era_1920s_iris_film",
+      "count": 502,
+      "recipe": "`1924 hand-cranked nitrate silent film frame, warm sepia silver toning, subtle projector flicker and fine vertical scratches, classic circular iris-in vignette, expressive theatrical pantomime`"
+    },
+    {
+      "sub_style": "y2k_acid_chrome_avantgarde",
+      "count": 235,
+      "recipe": "`Y2K avant-garde editorial visual, molten liquid chrome sculptural typography, iridescent holographic foil reflections, electric lime and cobalt acid-graphics lighting, fisheye wide lens`"
+    },
+    {
+      "sub_style": "american_1950s_neon_diner_night",
+      "count": 53,
+      "recipe": "美式 1950s 公路汽车餐厅雨夜 | `1950s American roadside chrome diner at rainy night, glowing turquoise and cherry-red neon signage, wet asphalt reflections, vintage Cadillac parked outside, warm tungsten interior through steamy glass, 35mm Kodak Vision3 500T`"
+    },
+    {
+      "sub_style": "retro_80s_vhs_synthwave_arcade_cabinet_glow",
+      "count": 40,
+      "recipe": "低机位缓慢推进霓虹街机通道 | CRT scanline reflections, magenta & cyan neon tubes, slight VHS chromatic aberration, carpeted dark arcade"
+    },
+    {
+      "sub_style": "studio54_1970s_disco_mirrorball_velvet",
+      "count": 35,
+      "recipe": "1970s 迪斯科舞厅镜面球丝绒 | `1970s Studio 54 disco dancefloor, spinning silver mirrorball scattering warm golden and magenta light flares through smoky haze, crushed velvet fashion, vintage 35mm grainy flash cinema`"
+    },
+    {
+      "sub_style": "neon_arcade_pinball_macro_chrome_reflection",
+      "count": 34,
+      "recipe": "复古弹珠机微距镀铬反光机械动态 | `extreme macro close-up inside vintage 1980s arcade pinball machine, gleaming chrome steel ball ricocheting off glowing neon bumpers and flashing score lights, dynamic reflections, 120fps slow motion`"
+    },
+    {
+      "sub_style": "vintage_vinyl_record_store_warm_tungsten",
+      "count": 22,
+      "recipe": "复古黑胶唱片店暖黄钨丝灯人文 | `cozy vintage vinyl record store interior, wooden crates packed with colorful album sleeves, warm amber tungsten pendant lamps, dust motes in afternoon window beam, nostalgic 35mm indie film`"
+    },
+    {
+      "sub_style": "vintage_record_player_needle_drop_vinyl_macro",
+      "count": 18,
+      "recipe": "黑胶唱片机唱针缓缓落下、微距沟槽反光、暖色台灯尘埃颗粒氛围 | 100mm 微距固定低角度缓推"
+    },
+    {
+      "sub_style": "neon_synth_arcade_1980s_bowling_mall",
+      "count": 16,
+      "recipe": "1980s American shopping mall & neon arcade, glowing CRT cabinets, patterned carpet, warm halation haze on 35mm film, nostalgic synth-era teen atmosphere | 复古青春剧/怀旧 MV"
+    },
+    {
+      "sub_style": "suburban_american_drivein_cinema_twilight",
+      "count": 12,
+      "recipe": "美式复古露天汽车影院黄昏霓虹 | `1960s American suburban drive-in movie theater at deep violet twilight, rows of vintage parked cars facing colossal glowing cinema screen, neon concession stand sign, warm nostalgic 35mm`"
+    },
+    {
+      "sub_style": "vintage_hong_kong_mahjong_parlor_emerald_smoke",
+      "count": 12,
+      "recipe": "顶拍俯视牌桌+人物侧脸反打 | emerald green banker lamps, thick swirling smoke haze, warm tungsten contrast, 1990s Kodak film texture"
+    },
+    {
+      "sub_style": "havana_1950s_pastel_classic_car_sun",
+      "count": 11,
+      "recipe": "哈瓦那彩色复古老爷车殖民老街 | `Old Havana colonial street in vibrant tropical sunlight, mint green and coral pink 1950s American classic convertible parked beside weathered pastel stucco archways, Kodak Portra 400 warm film`"
+    },
+    {
+      "sub_style": "vintage_1970s_panavision_earthtones",
+      "count": 10,
+      "recipe": "`1974 New Hollywood cinema shot on Panavision anamorphic 35mm, warm earthy ochre, rust brown and faded olive palette, organic halation and naturalistic gritty street atmosphere`"
+    },
+    {
+      "sub_style": "vintage_super8_home_movie_warm_sunflare_scratches",
+      "count": 8,
+      "recipe": "怀旧家庭录像手持摇镜 | Super 8mm home movie texture, warm orange film burn flare, subtle vertical emulsion scratches, soft focus"
+    },
+    {
+      "sub_style": "vintage_1960s_midcentury_space_age_lounge",
+      "count": 3,
+      "recipe": "1960s 太空时代复古未来主义客厅 | `1960s mid-century space-age futuristic sunken lounge, molded white fiberglass egg chairs, circular panoramic glass window, warm burnt orange shag rug, Kodak Ektachrome architectural film look`"
+    },
+    {
+      "sub_style": "vintage_1990s_camcorder_homevideo",
+      "count": 2,
+      "recipe": "1990s Hi8 camcorder home video footage, authentic handheld zoom motor, subtle VHS tracking jitter, nostalgic warm date-stamp overlay, chromatic bleed | 青春回忆杀/悬疑伪纪录片/情绪短片"
+    }
+  ]
+}

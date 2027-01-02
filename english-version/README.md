@@ -1,28 +1,84 @@
-# Film and TV Script Creation and Evaluation Skills Collection
+# Film Creation Skills: From Story to Picture
 
-> **Empowering Film and TV Creation, Unleashing Creative Potential**
+> **Get the story right, then make the shot.**
 >
-> 31 Professional AI Skills covering the full workflow from novel screening to script creation
-> Supporting multiple content types: vertical short dramas, medium-length dramas, long dramas/TV series, film scripts, and more
+> 86 Agent Skills for Claude Code, Cursor, and Codex  
+> 31 screenwriting and evaluation skills + 55 AI production skills
 >
-> Version: 2.2.0 | Update Date: 2026-10-12 | Maintainer: Gong Fan  
+> The new production skills were distilled from **real prompts in high-quality overseas open-source projects and public datasets**. The source corpus has **1,556,933** prompts, well above ten thousand. Core sources include VidProM, OpenVid-1M, Stable Diffusion Prompts, and GitHub collections for Seedance, Veo, Flux, and cinematic video prompts.
+>
+> Version: 3.0.0 | Update Date: 2027-01-03 | Maintainer: Gong Fan  
 > Compatible with **Claude Code** · **Cursor** · **Codex**
 
----
-
-## Why Choose These Skills?
-
-The film and TV industry is booming, with increasingly diverse content formats—from vertical short dramas to long-form series, from web novel IPs to film scripts. Creative efficiency and quality have become core competitive advantages. These 31 carefully designed Skills are crafted for film and TV creators, planners, and content evaluators, deeply integrating AI capabilities into the creative workflow to supercharge every step.
-
-### Core Value
-
-- **10x Efficiency Boost**: One-click completion from novel screening to script creation
-- **Guaranteed Creative Quality**: Professional evaluation systems that never miss a quality IP
-- **Lower Creation Barrier**: Even beginners can create professional-grade scripts
-- **Full Process Control**: Each step can be invoked independently for precise creative direction
-- **Multi-Scenario Coverage**: Supports short dramas, medium-length dramas, long dramas, films, and more
+[中文 README](../README.md) · [Prompt sources](../docs/overseas-prompt-sources.md) · [Knowledge bases](#companion-knowledge-bases)
 
 ---
+
+## What this repo can do now
+
+A project can start from novel or IP evaluation, move through outlining and script writing, then continue into storyboards, prompts, model routing, face lock, repair, and delivery.
+
+| Job | Start here |
+|---|---|
+| Decide whether a novel is worth adapting | `novel-evaluator` → `ip-evaluator` → `drama-evaluator` |
+| Write a vertical short drama | `drama-planner` → `drama-creator` → `producing-vertical-shortdrama` |
+| Turn a script into shootable shots | `directing-ai-films` → format skill → style skill → `prompting-ai-video` |
+| Keep a face stable for 60 episodes | `character-scene-consistency` → `locking-first-frames` |
+| Repair a failed take | `diagnosing-ai-video-failures` → `scoring-ai-video` |
+
+### Why install it
+
+- The original 31 skills still handle screening, evaluation, planning, and script writing. The new 55 skills turn that script into camera-ready shots.
+- Production recipes were distilled from real overseas prompts, not invented style lists.
+- 20 style families cover 409 corpus `sub_styles`, from Wong Kar-wai step printing to guofeng wuxia, cyber rain, food macro, and claymation.
+- One Agent Skills layout works across Claude Code, Cursor, and Codex.
+
+---
+
+## Companion knowledge bases
+
+Skills execute the job. When you need shot references, lighting, UI styles, or prompt examples, open these two public libraries:
+
+| Library | What to look up | Open |
+|---|---|---|
+| **[AI Filmmaking Handbook](https://github.com/VanGong1999/ai-video-prompts-and-creators)** | Storyboards, camera, lighting, failure repair, ComfyUI, creators, and sample clips. The public edition can search about 1.03 million image/video texts | [Browse online](https://vangong1999.github.io/ai-video-prompts-and-creators/) |
+| **[AI UI Aesthetics Atlas](https://github.com/VanGong1999/ai-ui-aesthetics-and-prompts)** | 360 UI styles, 100 prompt sets, 28 interactive demos, 366 cases, and 89 live screenshots | [Browse online](https://vangong1999.github.io/ai-ui-aesthetics-and-prompts/) |
+
+For short dramas, ads, and storyboards, use this repo's skills first, then check shots and samples in the filmmaking handbook. For product pages, tool sites, and demo UIs, pick a style and prompt from the aesthetics atlas.
+
+---
+
+## 55 new AI production skills
+
+These skills address the gap after the script exists: drifting prompts, face swaps, wrong model choice, broken screen direction, and flicker. Source notes: [docs/overseas-prompt-sources.md](../docs/overseas-prompt-sources.md).
+
+Try:
+
+```text
+Make a 75-second vertical CEO short-drama episode. Open with a 3-second hook: the heroine turns back in the rain.
+Break it into shots, then write first-frame and I2V prompts and recommend a model.
+```
+
+### Formats
+`producing-vertical-shortdrama`, `producing-ai-manga-drama`, `producing-tvc-commercials`, `producing-ecommerce-product-video`, `producing-music-videos`, `producing-documentary-films`, `producing-interactive-film-games`, `producing-game-cinematics`, `producing-social-hooks`, `producing-educational-explainers`, `producing-festival-shorts`, `producing-heritage-culture-films`, `producing-brand-films`, `producing-kids-animation`, `producing-virtual-humans`, `producing-news-finance-explainers`
+
+### Style families
+`style-cinematic-realism`, `style-auteur-cinema`, `style-vintage-analog`, `style-anime-donghua`, `style-chinese-guofeng`, `style-cyberpunk-scifi`, `style-fantasy-myth`, `style-noir-horror`, `style-stopmotion-handmade`, `style-painting-illustration`, `style-3d-cgi-motion`, `style-commercial-product`, `style-food-culinary`, `style-fashion-portrait`, `style-architecture-travel`, `style-nature-wildlife`, `style-aerial-sports-fpv`, `style-documentary-science`, `style-historical-period`, `style-experimental-abstract`
+
+### Production
+`directing-ai-films`, `writing-ai-screenplays`, `prompting-ai-video`, `locking-first-frames`, `character-scene-consistency`, `cinematography-ai`, `audiovisual-language`, `selecting-video-models`, `diagnosing-ai-video-failures`, `comfyui-film-workflows`, `blender-whitebox-previz`, `lora-character-style`, `postproduction-ai-film`, `scoring-ai-video`, `producing-cost-efficient-ai-film`, `searching-prompt-corpus`, `finding-ai-creators`, `commercial-ai-video-delivery`, `building-video-saas`
+
+```bash
+python3 scripts/search_knowledge.py "wong kar wai" --in styles
+python3 scripts/route_model.py "vertical drama rain dialogue close-up"
+python3 scripts/lint_prompt.py "Medium close-up, 50mm, slow dolly in, warm 3000K key light"
+```
+
+---
+
+## Original 31 screenwriting and evaluation skills
+
+The original catalog below still covers novel screening, story analysis, character bios, IP evaluation, and script planning. After the script is locked, continue with the AI production skills above.
 
 ## Supported Content Types
 
@@ -459,63 +515,37 @@ script-evaluator → story-summarizer → character-profile → script-evaluator
 
 ---
 
-## Usage Guide (Claude Code / Cursor / Codex)
-
-Each skill is a standard Agent Skills folder (`SKILL.md` + optional `references/`). Install with the repo script (from repo root):
-
-```bash
-./scripts/install-skills.sh claude en   # → ~/.claude/skills
-./scripts/install-skills.sh cursor en   # → ~/.cursor/skills
-./scripts/install-skills.sh codex en    # → ~/.agents/skills
-./scripts/install-skills.sh all en
-
-# Project-local
-./scripts/install-skills.sh .cursor/skills en
-python3 scripts/validate-skills.py
-```
-
-| Platform | Typical paths | How to invoke |
-|----------|---------------|---------------|
-| **Claude Code** | `~/.claude/skills/`, `.claude/skills/` | Mention the skill, or `/character-profile` |
-| **Cursor** | `~/.cursor/skills/`, `.cursor/skills/` (also reads `.claude/` / `.agents/`) | `/skill-name`, `@` attach, or auto-select via description |
-| **Codex** | `~/.agents/skills/`, `.agents/skills/` | `/skills`, `$character-profile`, or implicit match |
-
-Examples:
+## From script to picture
 
 ```text
-Use story-five-elements to analyze this story
-First drama-evaluator, then drama-planner
-/character-profile
-$ip-evaluator
+1. novel-summarizer / drama-evaluator
+2. drama-planner / drama-creator
+3. producing-vertical-shortdrama
+4. style-cinematic-realism
+5. character-scene-consistency
+6. locking-first-frames + prompting-ai-video
+7. selecting-video-models
+8. diagnosing-ai-video-failures
+9. postproduction-ai-film
 ```
-
-**Routing tips:** text-only screening → `novel-evaluator`; rights/market diligence → `ip-evaluator`; long drama pipeline → `drama-workflow`; beat sheet pipeline → `plot-workflow`.
-
-See [docs/skill-dependencies.md](docs/skill-dependencies.md) and [docs/workflow-examples.md](docs/workflow-examples.md).
-
-### Directory Structure
-
-```
-english-version/
-├── category/                 # English Skills (31)
-├── docs/
-│   ├── skill-dependencies.md
-│   └── workflow-examples.md
-└── README.md
-```
-
-(Repo root also has `scripts/install-skills.sh` and Chinese `category/`.)
 
 ---
 
-## Specifications
+## Usage Guide (Claude Code / Cursor / Codex)
 
-Open **Agent Skills** format shared by Claude Code, Cursor, and Codex:
+Each skill is a standard Agent Skills folder (`SKILL.md` + optional `references/`).
 
-- Frontmatter: `name`, `description`, `license` only
-- Descriptions include WHAT + WHEN for reliable triggering
-- Hard constraints in `SKILL.md`; long examples in `references/`
-- Workflow skills declare explicit sub-skill call chains
+```bash
+git clone https://github.com/VanGong1999/screen-creative-skills.git
+cd screen-creative-skills
+./scripts/install-skills.sh claude en
+./scripts/install-skills.sh cursor en
+./scripts/install-skills.sh codex en
+./scripts/install-skills.sh all en
+python3 scripts/validate-skills.py
+```
+
+Run search and lint commands from the repository root. Distilled indexes live in `knowledge/`. The full 1.55M prompt corpus is not bundled.
 
 ---
 
@@ -523,10 +553,20 @@ Open **Agent Skills** format shared by Claude Code, Cursor, and Codex:
 
 | Version | Date | Updates |
 |---------|------|---------|
-| 2.2.0 | 2026-10-12 | Cross-platform install docs/scripts; remove changelog noise; slim frontmatter; stronger workflows and novel/ip split |
+| 3.0.0 | 2027-01-03 | Added 55 AI production skills distilled from real overseas prompts; source corpus 1,556,933 entries |
+| 2.2.0 | 2026-10-12 | Cross-platform install docs/scripts; slim frontmatter; stronger workflows |
 | 2.1.0 | 2026-01-11 | Maintainer info; expanded README scenarios |
 | 2.0.0 | 2026-01-11 | Refactored 31 Skills to official format |
 | 1.0 | 2026-01-10 | Initial release |
+
+---
+
+## Related projects
+
+- AI Filmmaking Handbook: https://github.com/VanGong1999/ai-video-prompts-and-creators
+- AI UI Aesthetics Atlas: https://github.com/VanGong1999/ai-ui-aesthetics-and-prompts
+- Screenwriting skills: https://github.com/VanGong1999/skills
+- This repo: https://github.com/VanGong1999/screen-creative-skills
 
 ---
 
@@ -542,8 +582,8 @@ For questions or suggestions, please submit an Issue through the project reposit
 
 **Let AI Be Your Creative Partner**
 
-**31 Professional Skills, Guarding Your Film and TV Creation**
+**86 Skills: 31 to get the story right, 55 to make the shot**
 
-**Supporting Vertical Short Dramas · Medium-Length Dramas · Long Dramas/TV Series · Film Scripts · IP Adaptation**
+**Vertical shorts · motion comics · TVC · festival shorts · IP adaptation · script to picture**
 
 </div>

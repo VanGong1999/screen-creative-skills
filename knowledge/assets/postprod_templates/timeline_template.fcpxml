@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.11">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="100/2400s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+    <asset id="r2" name="FW01_EP01_SC01_SH001" src="file:///01_Media_Raw_AI/02_Video_Takes_Selected/FW01_EP01_SC01_SH001_KLING_T02_v01.mp4" start="0s" duration="12000/2400s" hasVideo="1" format="r1" hasAudio="0"/>
+    <asset id="r3" name="FW01_EP01_SC01_SH002" src="file:///01_Media_Raw_AI/02_Video_Takes_Selected/FW01_EP01_SC01_SH002_SEEDANCE_T01_v01.mp4" start="0s" duration="12000/2400s" hasVideo="1" format="r1" hasAudio="0"/>
+    <asset id="r4" name="DIA_SC01_Line01" src="file:///02_Audio/01_Dialogue_TTS_VO/SC01_Line01_48k24b.wav" start="0s" duration="15600/2400s" hasVideo="0" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"/>
+    <asset id="r5" name="AMB_Rain_Alley" src="file:///02_Audio/02_Ambience_RoomTone/AMB_Rain_Alley_Stereo.wav" start="0s" duration="15600/2400s" hasVideo="0" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"/>
+    <asset id="r6" name="MX_MainTheme" src="file:///02_Audio/04_Music_Stems/MX_MainTheme_48k24b.wav" start="0s" duration="15600/2400s" hasVideo="0" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"/>
+  </resources>
+  <library>
+    <event name="FrameWeave_AI_Project_Event">
+      <project name="FW01_EP01_Master_Timeline">
+        <sequence format="r1" duration="15600/2400s" tcStart="86400s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="SC01_SH001_Establishing_Wide" ref="r2" offset="0s" start="1200/2400s" duration="7200/2400s" tcFormat="NDF">
+              <asset-clip name="DIA_SC01_Line01" lane="-1" ref="r4" offset="1200/2400s" start="0s" duration="15600/2400s" role="dialogue"/>
+              <asset-clip name="AMB_Rain_Alley" lane="-2" ref="r5" offset="1200/2400s" start="0s" duration="15600/2400s" role="effects.ambience"/>
+              <asset-clip name="MX_MainTheme" lane="-3" ref="r6" offset="1200/2400s" start="0s" duration="15600/2400s" role="music"/>
+            </asset-clip>
+            <asset-clip name="SC01_SH002_OTS_Protagonist" ref="r3" offset="7200/2400s" start="800/2400s" duration="8400/2400s" tcFormat="NDF"/>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

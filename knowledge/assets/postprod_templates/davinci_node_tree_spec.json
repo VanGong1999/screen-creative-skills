@@ -1,0 +1,67 @@
+{
+  "template_name": "DaVinci_Resolve_AI_Cinema_10Node_Tree_v1",
+  "color_science": "DaVinci YRGB Color Managed (DWG/Intermediate) or ACEScct",
+  "output_color_space": "Rec.709-A (Web/macOS) or Rec.709 Gamma 2.4 (Broadcast)",
+  "nodes": [
+    {
+      "index": 1,
+      "label": "01_CST_IN",
+      "purpose": "Convert heterogeneous AI clips (sRGB/Rec.709) into DaVinci Wide Gamut",
+      "enabled_by_default": true
+    },
+    {
+      "index": 2,
+      "label": "02_NR_DEFLICKER",
+      "purpose": "Temporal NR (2-3 frames, luma 8-12) + Studio Deflicker to stabilize AI shimmer",
+      "enabled_by_default": true
+    },
+    {
+      "index": 3,
+      "label": "03_EXPOSURE_CONTRAST",
+      "purpose": "Normalize exposure, black floor (Lift), and highlight roll-off across shots",
+      "enabled_by_default": true
+    },
+    {
+      "index": 4,
+      "label": "04_WB_TINT",
+      "purpose": "Remove model-specific green/magenta color cast and match white balance",
+      "enabled_by_default": true
+    },
+    {
+      "index": 5,
+      "label": "05_SHOT_MATCH",
+      "purpose": "Per-shot primary curves to match adjacent reverse/OTS angles",
+      "enabled_by_default": true
+    },
+    {
+      "index": 6,
+      "label": "06_SKIN_QUALIFIER",
+      "purpose": "HSL Qualifier isolating skin tones; align cleanly on Vectorscope skin tone line",
+      "enabled_by_default": true
+    },
+    {
+      "index": 7,
+      "label": "07_SHOW_LUT",
+      "purpose": "Apply unified creative 3D LUT (.cube) at 40%-70% Key Output Gain",
+      "enabled_by_default": true
+    },
+    {
+      "index": 8,
+      "label": "08_HALATION_GLOW",
+      "purpose": "Subtle 35mm red-orange highlight halation to melt harsh digital AI edges",
+      "enabled_by_default": true
+    },
+    {
+      "index": 9,
+      "label": "09_FILM_GRAIN",
+      "purpose": "Unified 35mm 250D/500T grain overlay gluing mixed AI models into one camera look",
+      "enabled_by_default": true
+    },
+    {
+      "index": 10,
+      "label": "10_CST_OUT_SAFE",
+      "purpose": "Transform DWG -> Rec.709 with luminance mapping & gamut compression",
+      "enabled_by_default": true
+    }
+  ]
+}

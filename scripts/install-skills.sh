@@ -71,4 +71,5 @@ for dest in $(resolve_dirs "${TARGET}"); do
   link_skills "${dest}"
 done
 
-echo "Done. Invoke by name, e.g. /character-profile or ask the agent to use the skill."
+echo "Done. Invoke by name, e.g. /character-profile or /directing-ai-films."
+echo "AI film search tools: python3 scripts/search_knowledge.py \"wong kar wai\" --in styles"

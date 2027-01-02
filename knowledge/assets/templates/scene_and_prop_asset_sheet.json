@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "FW_DEMO_001",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "slugline": "EXT. OLD SHANGHAI ARCHIVE ALLEY - NIGHT (RAIN)",
+      "spatial_layout": "Narrow 3.5m-wide stone alley running north-to-south; iron archive gate located at north end; single vintage lamp post on west wall 6m before gate.",
+      "lighting_anchor": {
+        "primary_key": "2800K warm sodium/tungsten streetlamp (back-left relative to camera looking north)",
+        "secondary_fill": "6500K cyan-blue wet cobblestone ambient bounce",
+        "exposure_notes": "Preserve wet specular highlights; keep black level around 3% IRE (never crushed 0%)"
+      },
+      "room_tone_and_ambience": {
+        "audio_file": "audio/amb/AMB_001_alley_heavy_rain_48k24b.wav",
+        "target_lufs": -26,
+        "notes": "Continuous rain loop with distant muted urban rumble; zero sudden thunder claps"
+      },
+      "whitebox_3d_asset": "assets/3d_whitebox/S01_alley_depth_normal_v1.blend",
+      "axis_180_rule": "Lin Mo moves consistently screen-left to screen-right toward the iron gate."
+    },
+    {
+      "scene_id": "S02",
+      "slugline": "INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "spatial_layout": "14m long concrete vault; twin rows of 3m steel film-canister racks flanking central 2.2m aisle; oak archival desk with backlit 5000K light table and green banker lamp at far end. Lin Mo stands west (screen-left); Chen Xu sits east (screen-right).",
+      "lighting_anchor": {
+        "primary_key": "3200K warm green-shaded banker lamp on center desk + 5000K diffuse white light-table bounce",
+        "secondary_fill": "5600K dim overhead fluorescent tube (flickers once in S02_SH010, extinguished in S02_SH070)",
+        "exposure_notes": "Strict single-key anchor on desk so reverse shots (SH020/SH030) match warm cheek falloff"
+      },
+      "room_tone_and_ambience": {
+        "audio_file": "audio/amb/AMB_002_vault_roomtone_hum_48k24b.wav",
+        "target_lufs": -32,
+        "notes": "Continuous 50Hz quiet fluorescent hum + muffled basement rain bleed through upper vent"
+      },
+      "whitebox_3d_asset": "assets/3d_whitebox/S02_archive_vault_v2.blend",
+      "axis_180_rule": "Conversation line runs west-to-east: Lin Mo always screen-left looking right; Chen Xu always screen-right looking left."
+    }
+  ],
+  "core_props": [
+    {
+      "prop_id": "PROP_001_BRASS_KEY",
+      "name": "Weathered Brass Archive Key",
+      "visual_spec": "7cm antique tarnished brass skeleton-style key with oval bow, zero engraved text",
+      "reference_image": "assets/props/PROP_001_brass_key_ref.png",
+      "cross_shot_state_tracking": [
+        {
+          "shot_id": "S01_SH030",
+          "state": "Already inserted halfway in iron lock, turned 90 deg clockwise by Lin Mo's right hand"
+        }
+      ]
+    },
+    {
+      "prop_id": "PROP_002_REEL_07_CANISTER",
+      "name": "35mm Metal Film Canister (REEL-07)",
+      "visual_spec": "Matte black 10-inch round steel film tin with subtle brushed scuffs; blank matte white masking tape rectangle on lid (text 'REEL-07' composited via AE planar tracker in post!)",
+      "reference_image": "assets/props/PROP_002_canister_blank_tape.png",
+      "cross_shot_state_tracking": [
+        {
+          "shot_id": "S02_SH040",
+          "state": "Resting closed on illuminated light table, slid 3 inches toward screen-left by Chen Xu"
+        },
+        {
+          "shot_id": "S02_SH050",
+          "state": "Celluloid 35mm strip extracted and held backlit over light table"
+        },
+        {
+          "shot_id": "S02_SH090",
+          "state": "Closed canister clutched against Lin Mo's chest in final wide shot"
+        }
+      ]
+    },
+    {
+      "prop_id": "PROP_003_CLEAR_UMBRELLA",
+      "name": "Transparent Plastic Umbrella",
+      "visual_spec": "Clear dome umbrella with matte black curved handle, heavy rain beading on canopy",
+      "reference_image": "assets/props/PROP_003_clear_umbrella.png",
+      "cross_shot_state_tracking": [
+        {
+          "shot_id": "S01_SH020",
+          "state": "Open in Lin Mo's left hand in alley"
+        },
+        {
+          "shot_id": "S02_SH010",
+          "state": "Left outside vault door (not carried inside S02)"
+        }
+      ]
+    }
+  ]
+}

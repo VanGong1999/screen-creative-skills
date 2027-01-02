@@ -1,0 +1,73 @@
+# ==============================================================================
+# 02_flux_style_lora_aitoolkit.yaml
+# Flux.1-dev 电影画风 / 摄影影调 LoRA 训练配置（24GB 显存版）
+# 适配框架: ostris/ai-toolkit
+# 适用场景: 用 50~120 张统一电影拉片截图学习光影、胶片颗粒、配色与构图美学
+# ==============================================================================
+job: extension
+config:
+  name: "style_wongkarwai_35mm_r32"
+  process:
+    - type: sd_trainer
+      training_folder: "./output/flux_style_loras"
+      device: "cuda:0"
+      trigger_word: "cinestyle_hk90s"
+      network:
+        type: "lora"
+        linear: 32                 # 画风/材质需要比单角色更高容量：Rank 32
+        linear_alpha: 16           # Alpha = Rank/2，防止风格过强压死构图与提示词遵循度
+        network_kwargs:
+          only_if_contains:        # 仅注入核心双流/单流注意力与风格感知层，保留角色泛化能力
+            - "transformer.single_transformer_blocks."
+            - "transformer.transformer_blocks."
+      save:
+        dtype: float16
+        save_every: 400
+        max_step_saves_to_keep: 6
+        push_to_hub: false
+      datasets:
+        - folder_path: "./datasets/style_hk90s_80frames"
+          caption_ext: "txt"
+          caption_dropout_rate: 0.10   # 提高 caption dropout 强迫模型吸收全局影调而非背诵描述
+          shuffle_tokens: false
+          cache_latents_to_disk: true
+          resolution: [768, 1024]      # 画风类避免 512 低清桶，保持胶片颗粒与暗部质感
+      train:
+        batch_size: 1
+        steps: 2800
+        gradient_accumulation_steps: 4 # 更大有效 batch=4，平滑多题材截图的梯度
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "prodigy"           # 画风泛化可用 prodigy 自适应学习率（lr 固定 1.0）
+        optimizer_params:
+          decouple: true
+          weight_decay: 0.01
+          d_coef: 0.8
+          use_bias_correction: true
+          safeguard_warmup: true
+        lr: 1.0
+        timestep_type: "weighted"
+        dtype: bf16
+      model:
+        name_or_path: "black-forest-labs/FLUX.1-dev"
+        is_flux: true
+        quantize: true
+        low_vram: true
+      sample:
+        sampler: "flowmatch"
+        sample_every: 400
+        width: 1280
+        height: 720
+        prompts:
+          - "cinestyle_hk90s, moody wide shot of a late-night noodle stall in pouring rain, warm tungsten glow contrasting emerald green fluorescent lights, subtle halation, 35mm film"
+          - "cinestyle_hk90s, intimate two-shot inside a vintage taxi cab, blurred city bokeh streaking across wet glass, melancholic atmosphere"
+        neg: ""
+        seed: 108
+        walk_seed: true
+        guidance_scale: 2.8
+        sample_steps: 24
+meta:
+  name: "[name]"
+  version: "1.0"

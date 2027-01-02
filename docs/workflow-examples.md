@@ -425,7 +425,24 @@ AI：我使用 drama-evaluator 为您快速评估...
 
 ---
 
-## 九、Skills 组合速查表
+## 九、从短剧剧本做到可拍镜头
+
+```
+用户：剧本已经有了，帮我做成 75 秒竖屏短剧分镜和提示词
+
+1. directing-ai-films
+2. producing-vertical-shortdrama
+3. style-cinematic-realism
+4. prompting-ai-video
+5. selecting-video-models
+6. lint_prompt.py 检查提示词
+```
+
+这些成片技能的风格和避坑规则，整理自海外优质项目的真实 prompt。来源见 `docs/overseas-prompt-sources.md`。
+
+---
+
+## 十、Skills 组合速查表
 
 | 想要做什么 | 推荐组合 | 替代方案 |
 |-----------|---------|---------|
@@ -435,6 +452,7 @@ AI：我使用 drama-evaluator 为您快速评估...
 | 设计情节 | `plot-keypoints` → `detailed-plot-analyzer` | - |
 | 评估 IP | `ip-evaluator` → `story-outline-evaluator` → `drama-evaluator` | `drama-evaluator` 单独使用 |
 | 创作剧本 | `drama-planner` → `drama-creator` → `script-evaluator` | - |
+| 剧本转分镜提示词 | `directing-ai-films` → `producing-*` → `style-*` → `prompting-ai-video` | `searching-prompt-corpus` |
 | 学习剧集 | `series-analyzer` | - |
 | 分析长文本 | `drama-workflow` | - |
 | 网络搜索 | `web-search` | - |

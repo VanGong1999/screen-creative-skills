@@ -1,0 +1,54 @@
+# ==============================================================================
+# 05_hunyuanvideo_lora_diffusion_pipe.toml
+# Tencent HunyuanVideo (13B) 影视级视频 LoRA 训练配置
+# 适配框架: tdrussell/diffusion-pipe (https://github.com/tdrussell/diffusion-pipe)
+# 硬件需求: 开启 float8 + activation_checkpointing 后可在单卡 24GB (RTX 4090) 运行 512p/33帧；
+#           推荐 48GB+ (A6000 / L40S / A100) 跑 720p / 49~65 帧
+# ==============================================================================
+
+output_dir = "./output/hunyuanvideo_cinema_lora"
+dataset = "./configs/hunyuan_dataset.toml"
+
+epochs = 50
+micro_batch_size_per_gpu = 1
+pipeline_stages = 1
+gradient_accumulation_steps = 4
+gradient_clipping = 1.0
+warmup_steps = 80
+
+eval_every_n_epochs = 5
+eval_before_first_step = false
+eval_micro_batch_size_per_gpu = 1
+eval_gradient_accumulation_steps = 1
+save_every_n_epochs = 5
+checkpoint_every_n_minutes = 60
+activation_checkpointing = true
+partition_method = "parameters"
+save_dtype = "bfloat16"
+caching_batch_size = 1
+steps_per_print = 5
+video_clip_mode = "single_middle"
+
+[model]
+type = "hunyuan-video"
+ckpt_path = "/models/HunyuanVideo"
+transformer_path = "/models/HunyuanVideo/hunyuan-video-t2v-720p/transformers/mp_rank_00_model_states.pt"
+vae_path = "/models/HunyuanVideo/hunyuan-video-t2v-720p/vae/pytorch_model.pt"
+llm_path = "/models/HunyuanVideo/text_encoder"
+clip_path = "/models/HunyuanVideo/text_encoder_2"
+dtype = "bfloat16"
+transformer_dtype = "float8"
+timestep_sample_method = "logit_normal"
+
+[adapter]
+type = "lora"
+rank = 32
+alpha = 32
+dtype = "bfloat16"
+
+[optimizer]
+type = "adamw_optimi"
+lr = 2.0e-5                  # HunyuanVideo 13B 对学习率极为敏感，建议 2e-5 ~ 5e-5，切忌 >1e-4
+betas = [0.9, 0.99]
+weight_decay = 0.01
+eps = 1e-8

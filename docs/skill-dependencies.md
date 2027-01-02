@@ -296,7 +296,30 @@ A: IP 改编决策 → ip-evaluator
 
 ---
 
-## 七、更新日志
+## 七、成片技能怎么接上剧本技能
+
+剧本线完成后，把结果交给成片线：
+
+```
+drama-planner / drama-creator
+    └── directing-ai-films
+            ├── producing-vertical-shortdrama 或其他 producing-*
+            ├── style-* 风格家族
+            ├── prompting-ai-video
+            ├── locking-first-frames
+            ├── selecting-video-models
+            └── diagnosing-ai-video-failures
+```
+
+成片技能的风格配方来自海外优质项目真实提示词整理，检索：
+
+```bash
+python3 scripts/search_knowledge.py "王家卫" --in styles
+```
+
+---
+
+## 八、更新日志
 
 | 版本 | 日期 | 更新内容 |
 |------|------|----------|

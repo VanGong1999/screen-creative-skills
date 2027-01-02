@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0.0",
+  "title": "12 大主流图像与视频模型专属翻车点、提示词禁忌与安全参数速查库",
+  "generated_at": "2027-01-01",
+  "total_models": 12,
+  "models": [
+    {
+      "model_id": "kling",
+      "model_name": "Kling 可灵（1.6 / 2.0 / 2.1 / 2.6）",
+      "modality": "video",
+      "top_pitfalls": [
+        "10秒单镜后半段易出现物理动作泄气或缓慢变形（5秒档稳定性远高于10秒档）",
+        "多主体近距肢体交错（拥抱/打斗）时易发生衣袖与手部粘连",
+        "创意度（Creativity/Relevance 滑块）拉太偏创意时极易背离首帧构图、强行加戏或意外切镜",
+        "文字提示词含多个连续动作时，常跳过前段动作直接切到末尾或中途硬切"
+      ],
+      "prompt_taboos": [
+        "忌堆砌冗长散文诗或同时写 3 个以上复杂动作",
+        "忌在 I2V 模式下重复描写首帧已有的繁琐静态外观词",
+        "忌用英文写地道中式古风/市井生活动作（中文语义理解极佳，中式场景直接写精炼中文）"
+      ],
+      "safe_params": {
+        "mode": "Professional（高品质模式，标准模式细节易糊）",
+        "duration": "优先 5s（仅在首尾帧双锁定时再考虑 10s）",
+        "cfg_or_relevance": "I2V 相关性/CFG 保持 0.5–0.7（动作大时 0.45–0.55，防变脸时 0.65–0.75）",
+        "camera_control": "优先用官方 Camera Control 面板/轨迹画笔替代纯文字盲摇，运镜幅度 <= 40%",
+        "consistency_feature": "多主体/角色锁脸必用 Kling Elements（最多 3–4 张高清参考图）+ 运动笔刷锁静止背景"
+      },
+      "best_shot_types": [
+        "亚洲写实人物表演、微表情与日常叙事中近景",
+        "多主体参考一致性分镜（Elements）与首尾帧精准转场",
+        "带中文口型同步与实拍动作迁移（Motion Control）的人物镜头"
+      ]
+    },
+    {
+      "model_id": "seedance",
+      "model_name": "Seedance / 即梦（字节跳动 1.5 / 2.0 / 2.5）",
+      "modality": "video",
+      "top_pitfalls": [
+        "多镜头连贯生成模式若未写清单一镜别与固定锚点，容易自动触发频繁意外切镜",
+        "原生中文口型在快语速、侧脸 >35° 或背景杂音未清时偶发下巴微抖与牙齿轻微糊化",
+        "高运动幅度下背景小字招牌与细条纹服饰易出现局部闪烁",
+        "纯文生复杂现代 UI 界面仍存在乱码"
+      ],
+      "prompt_taboos": [
+        "忌在需要单镜一镜到底时写“接着镜头切到…”等触发自动多镜拆分的词",
+        "忌喂给口型同步带 BGM 或底噪的音频",
+        "忌在单条 Prompt 中混杂冲突的 2D 动漫词与写实胶片词"
+      ],
+      "safe_params": {
+        "duration": "4–5s 黄金单镜（需要多镜分镜感时再启用官方多镜叙事模式）",
+        "prompt_structure": "采用清晰七段式中文结构（景别+主体+单一动作+环境光+克制运镜+质感+约束）",
+        "resolution": "1080p 写实/动漫专模分区选用",
+        "audio_sync": "中文音画同出优先控制台词在 12–18 字/5s，语速适中、正面至 30° 侧颜"
+      },
+      "best_shot_types": [
+        "中文 AI 短剧、漫剧与国风动漫连续分镜",
+        "中文原生音画同出对白戏与情绪反应镜",
+        "高审美商业短视频与节奏明快的快切镜头"
+      ]
+    },
+    {
+      "model_id": "minimax_hailuo",
+      "model_name": "MiniMax Hailuo 海螺（01 / 02 / H3）",
+      "modality": "video",
+      "top_pitfalls": [
+        "多角度镜头切换时易出现阴影方向漂移（Shadow Drift）",
+        "极大幅度运镜指令下偶尔出现背景建筑微蠕动或主体比例轻微呼吸",
+        "开启提示词自动扩展（Prompt Optimizer）时，系统有时会擅自脑补多余道具、滤镜或改变原定光影气氛",
+        "超近景精细手指操作复杂工具仍有穿模风险"
+      ],
+      "prompt_taboos": [
+        "忌在已写好极精准专业分镜 Prompt 时还盲目开启自动扩写（易被改偏）",
+        "忌省略主光源绝对方位词（必须立 80/20 光照锚点防阴影漂移）",
+        "忌单镜塞入过多冲突运镜指令"
+      ],
+      "safe_params": {
+        "prompt_optimizer": "新手短句可开，专业精确控镜务必关闭 Prompt Optimizer！",
+        "camera_commands": "善用官方标准运镜括号指令（如 [Push in]、[Tracking shot]、[Static shot]），单镜最多 1–2 个组合",
+        "duration": "6s 标准输出，剪辑精选前 2.5–4.5s",
+        "lighting_anchor": "提示词开头写死光源方位与色温，并从同一 Master 母图衍生同场多机位 I2V"
+      },
+      "best_shot_types": [
+        "电影感运镜、情绪张力极强的人物特写与写实光影",
+        "微表情丰富、肢体自然流畅的动态表演镜头",
+        "高质感商业品牌片与奇观氛围空镜"
+      ]
+    },
+    {
+      "model_id": "runway",
+      "model_name": "Runway（Gen-3 Alpha / Turbo / Gen-4）",
+      "modality": "video",
+      "top_pitfalls": [
+        "对否定句极其不敏感（写“no rain / no text”反而容易把雨和文字画出来）",
+        "纯文生复杂人物连续动作易产生“水下失重慢动作感”或手部融化",
+        "长于 5 秒的连续运动易在后半段发生背景变形或焦点游移",
+        "中文提示词直接输入效果远不如地道英文影视术语"
+      ],
+      "prompt_taboos": [
+        "严禁使用否定词（no / don't / without）——全部改写为正向视觉状态描述",
+        "忌写抽象文学比喻，严格使用纯英文客观摄影机与运动动词",
+        "忌用 Turbo 档位拍精细人脸表演（Turbo 细节与物理弱于标准/Gen-4 旗舰档）"
+      ],
+      "safe_params": {
+        "language": "100% 精炼英文摄影指令（[Camera Movement]: [Establishing Scene]. [Additional Details].）",
+        "duration": "5s 主力（10s 仅用于极缓慢空镜或微动氛围）",
+        "control_tools": "表演必用 **Act-One** 真人表情驱动；局部运动用 Motion Brush；一致性用 Gen-4 References 多图锚定",
+        "motion_level": "常规对话/人物戏保持低至中等运动幅度"
+      },
+      "best_shot_types": [
+        "配合 Act-One 的顶级真人驱动微表情表演镜头",
+        "欧美电影写实美学、风格化 MV 与艺术实验短片",
+        "Gen-4 多参考图锁定场景与角色的连续镜头"
+      ]
+    },
+    {
+      "model_id": "veo",
+      "model_name": "Google Veo（Veo 2 / Veo 3）",
+      "modality": "video",
+      "top_pitfalls": [
+        "Veo 3 原生音画同出极强，但跨镜头容易出现角色声纹漂移（换镜变声）或非英语长台词偶发伪字咕噜音",
+        "安全风控审查极严，涉及战争、枪械、医疗伤口、儿童哭泣极易触发 False Positive 拒出",
+        "原生输出画质极锐利，与偏柔的开源模型混剪时容易显得锐度割裂",
+        "成本较高，不适合前期盲抽试错"
+      ],
+      "prompt_taboos": [
+        "忌依赖 Veo 3 原生直出全片连续剧主角声音（长片仍须独立 TTS 锁声纹）",
+        "忌使用暴力/血腥/敏感词硬撞审查，改用温和客观电影视觉转译",
+        "忌在不需要字幕时写“news / movie trailer”以免底部冒出假字幕"
+      ],
+      "safe_params": {
+        "language": "清晰自然英文电影剧本式描述，明确写出声效与环境音（如 ambient rain, distant footsteps）",
+        "duration": "5–8s，按镜头节奏精剪",
+        "audio_strategy": "善用 Veo 3 原生环境音与物理拟音，长段中文对白仍建议后期替换固定声纹干声",
+        "post_matching": "与其他模型混剪时在达芬奇微降 3%–5% 锐度对齐全片胶片感"
+      },
+      "best_shot_types": [
+        "高难度物理规律镜头（流体、光影、复杂自然现象、真实重量感）",
+        "宏大院线级建立空镜、逼真纪录片质感与自然环境音画同出镜头",
+        "全片最核心的 20% 高光情绪/奇观定海神针镜头"
+      ]
+    },
+    {
+      "model_id": "sora",
+      "model_name": "OpenAI Sora / Sora 2",
+      "modality": "video",
+      "top_pitfalls": [
+        "单条超长多动作提示词极易触发模型擅自切分多镜剪辑（Auto-cut），破坏一镜到底意图",
+        "复杂物理碰撞后半段偶发物体凭空消失或数量突变（Object Permanence 偶发失效）",
+        "严格的人脸/真人上传风控限制（禁止含真人明星或未经授权写实人脸直接做 I2V）",
+        "部分细节在快速镜头穿越时产生空间拓扑重组（走廊变房间）"
+      ],
+      "prompt_taboos": [
+        "忌在一镜到底需求里不加 `continuous single unbroken take, no cuts`",
+        "忌上传疑似真实公众人物照片触发风控拦截",
+        "忌在单镜塞入超过 2 个复杂空间转换"
+      ],
+      "safe_params": {
+        "storyboard": "善用官方 Storyboard 时间轴卡片分段锚定动作节奏，比单段长文本稳 3 倍",
+        "duration": "5–10s（复杂人物动作控制 5s，氛围空镜可用 10s）",
+        "resolution": "1080p 交付档（720p 仅用于低成本快速预演）",
+        "prompt_style": "详细客观摄影指导语言（机位、焦段、光线、物理因果链）"
+      },
+      "best_shot_types": [
+        "超现实奇观、复杂宏大世界观建立镜头与长焦电影氛围",
+        "需要高物理连贯性与复杂光影交互的商业创意短片",
+        "Storyboard 多段节奏精密控镜的短片段落"
+      ]
+    },
+    {
+      "model_id": "wan",
+      "model_name": "阿里通义万相 Wan（2.1 / 2.2 14B MoE / VACE）",
+      "modality": "video",
+      "top_pitfalls": [
+        "CFG 拉高于 6.5 时画面立刻过饱和烧焦、皮肤发红发硬；低于 3.0 时不听提示词且易糊",
+        "帧数不满足 `4n+1`（如错填 80 帧而非 81 帧）或分辨率非 16 倍数时尾帧错乱/绿边",
+        "TeaCache `rel_l1_thresh` > 0.3 或激进 Q3/Q4 量化会导致动态模糊塌陷与塑料脸",
+        "原生 16fps 输出若直接拖进 24fps 时间线不做规范化插帧会明显卡顿"
+      ],
+      "prompt_taboos": [
+        "忌沿用 SD1.5 的老式短标签堆砌（Wan 原生吃长句自然语言中文/英文描述）",
+        "忌在 Wan 2.2 MoE 高低噪声双阶段搞混 CFG 与步数分配",
+        "忌在低显存下把分辨率砍到 320p（必崩人脸，宁可 480p + SeedVR2 超分）"
+      ],
+      "safe_params": {
+        "resolution_and_frames": "标准 832×480 或 1280×720（必为 16 倍数）；帧数严格 `4n+1`（49 / 65 / 81 帧）",
+        "cfg_and_shift": "CFG 3.5–5.5（Wan 2.2 遵循官方高低噪声双段 CFG）；Sampler `uni_pc`/`euler` + `simple`，`shift` 5.0–8.0",
+        "steps_and_accel": "25–30 步（开启 SageAttention 无损提速；TeaCache `rel_l1_thresh` 控在 0.15–0.22 且 `start_percent=0.1`）",
+        "weights": "优先 FP8_e4m3fn 或 GGUF Q6_K/Q8_0；局部修复与替换必用 **Wan VACE**"
+      },
+      "best_shot_types": [
+        "本地私有化 NDA 商业项目、定制角色/画风 LoRA 量产",
+        "Blender 3D 白模深度/骨架精准控图（Wan Fun Control）",
+        "视频局部重绘、主体替换、去穿帮与首尾帧修复（Wan VACE）"
+      ]
+    },
+    {
+      "model_id": "hunyuanvideo",
+      "model_name": "腾讯混元 HunyuanVideo",
+      "modality": "video",
+      "top_pitfalls": [
+        "标准 T2V 模式下人物小脸在远景易偏模糊、偶发偏西方化面孔倾向",
+        "Embedded Guidance Scale（内置引导）与传统 CFG 混淆设置会导致画面直接炸裂或死灰",
+        "默认显存占用极高，强开过度压缩量化或过高 TeaCache 阈值会导致运动僵硬",
+        "对极快速激烈动作易产生肢体拖尾"
+      ],
+      "prompt_taboos": [
+        "忌同时把传统 CFG > 1.0 和高 Embedded Guidance 叠在一起双倍引导烧焦画面",
+        "忌输入极简 3–5 词短 Prompt（混元依赖完整丰富的场景与光影句式）"
+      ],
+      "safe_params": {
+        "guidance": "传统 `CFG = 1.0`，只调 **`embedded_guidance_scale` 在 5.0–7.0**（写实推荐 6.0）",
+        "steps_and_shift": "30–50 步，`flow_shift` 7.0–9.0（720p 偏高，480p 偏低）",
+        "resolution_and_frames": "1280×720 或 960×544，帧数 `4n+1`（65–97 帧），必开 VAE Tiling",
+        "accel": "SageAttention + 适度 TeaCache（阈值 <= 0.15）"
+      },
+      "best_shot_types": [
+        "写实光影质感、柔和电影级色彩过渡与自然风光/慢镜氛围",
+        "配合自定义写实 LoRA 与 V2V 视频风格化转绘",
+        "本地 24GB+ 显存高质量开源商业管线"
+      ]
+    },
+    {
+      "model_id": "ltx",
+      "model_name": "Lightricks LTX-Video（LTX-2 / LTX-2.3 / LTX-2.5）",
+      "modality": "video",
+      "top_pitfalls": [
+        "提示词塞入过多高频细节词或 CFG 偏高时，极易产生著名的 **Warble（画面整体水波纹抖动/纹理沸腾）**",
+        "纯单阶段蒸馏直出（未走官方两阶段 Two-Stage Upscale/Refine）时边缘易发软、人物细节不足",
+        "大幅度复杂肢体交错动作容易产生 AI 模板化循环伪影",
+        "原生音画同出偶发底噪嗡鸣或高频数码齿音"
+      ],
+      "prompt_taboos": [
+        "严禁写 `hyper-detailed, intricate, 8k, ultra sharp` 等诱发 Warble 纹理沸腾的高频词",
+        "忌使用非官方通用的随机调度器（必须用 LTX 专属 Scheduler）",
+        "忌跳过 I2V 直接硬跑复杂人物多动作 T2V"
+      ],
+      "safe_params": {
+        "pipeline": "务必使用官方 **Two-Stage 两阶段工作流**（低分辨率构图运动 → 潜空间/V2V 分块精修超分），清晰度与稳定度翻倍",
+        "control": "强烈建议挂载官方 **IC-LoRA（Depth/Canny/Pose/Detailer）** 彻底压死 Warble 闪烁",
+        "cfg_and_steps": "严格按官方模板低 CFG（蒸馏阶段 1.0，精修阶段 2.5–3.5），分辨率必为 32 倍数、帧数 `8n+1`",
+        "motion": "单镜克制单一动作 + 干净无噪 I2V 母图"
+      },
+      "best_shot_types": [
+        "极速本地实时预演、动态故事板快速验证与低显存高速量产",
+        "配合 IC-LoRA 的视频局部重绘、Outpaint 画幅外扩与 HDR 扩展",
+        "轻量级带原生环境音的快速短视频迭代"
+      ]
+    },
+    {
+      "model_id": "vidu",
+      "model_name": "生数科技 Vidu（2.0 / Q1）",
+      "modality": "video",
+      "top_pitfalls": [
+        "高动作幅度下写实人物精细手指与物理刚体碰撞偶尔出现轻微软化",
+        "首尾帧构图跨度过大时仍会出现中间过渡生硬淡入变形",
+        "多主体参考图风格不统一（一张写实一张二次元）时，融合画面会出现画风割裂"
+      ],
+      "prompt_taboos": [
+        "忌给多主体参考喂入画风、光照和清晰度迥异的混杂参考图",
+        "忌在写实模式和动漫模式之间混写冲突画风词"
+      ],
+      "safe_params": {
+        "subject_consistency": "核心王牌 **多主体参考（Reference-to-Video）**：统一上传同一画风的 1–3 张干净主体图（角色+道具+场景）并用 `@主体` 清晰指代",
+        "duration": "4–5s 黄金单镜，1080p 高清档",
+        "motion_amplitude": "人物对话/近景选 `Small / Auto`，大场面或动漫打斗再开 `Medium / Large`",
+        "style_mode": "二次元/国漫/漫剧严格切至动漫风格通道"
+      },
+      "best_shot_types": [
+        "AI 漫剧、二次元/国漫连续番剧与多主体跨镜头一致性锁定",
+        "电商多道具组合入镜（人物 + 产品 + 固定场景三图合一）",
+        "性价比极高的高频分镜批量生产"
+      ]
+    },
+    {
+      "model_id": "flux",
+      "model_name": "Black Forest Labs Flux.1（Dev / Pro / Fill / Kontext）",
+      "modality": "image",
+      "top_pitfalls": [
+        "**Flux 原生架构不支持传统 Negative Prompt**（CFG=1.0 时负向框完全无效！新手写一堆负向词白费力气）",
+        "默认带著名的 **“Flux 下巴窝（Butt Chin）”与轻微油腻磨皮塑料脸**倾向，尤其 Guidance > 3.5 时急剧加重",
+        "多人物同框不用 Regional Prompting 或 Kontext 分步添加时极易串脸",
+        "Flux Kontext 连续多轮编辑超过 4–5 次后画质逐渐软化漂移"
+      ],
+      "prompt_taboos": [
+        "严禁指望 Negative Prompt 去掉元素——必须用**正向排除描述**（如写“clear empty blue sky”而非负向写“no clouds”）",
+        "忌把 `FluxGuidance` 拉到 5.0+（必出塑料蜡像脸与过度锐化）",
+        "忌堆砌 `8k, photorealistic, masterpiece, unreal engine`（瞬间触发 CG 假塑料感）"
+      ],
+      "safe_params": {
+        "cfg_and_guidance": "真 **`CFG = 1.0`**；**`FluxGuidance` 黄金区间 2.0–3.2**（2.2–2.5 最具胶片自然真实感，彻底消灭塑料味与屁股下巴！）",
+        "sampler": "`euler` + `simple` 或 `beta` / `deis`，20–28 步，分辨率严格 64 倍数（1344×768 / 1024×1024 / 768×1344）",
+        "consistency": "换角度/换表情/换背景首选 **Flux Kontext**（单轮指令精准编辑，始终基于第一代母图分支而非串联 5 轮衰减）；局部修手修字必用 **Flux Fill**",
+        "realism_boost": "可低权重（0.3–0.5）挂载写实胶片摄影 LoRA 洗掉默认微塑料光泽"
+      },
+      "best_shot_types": [
+        "全片最高质量 I2V 高清母图底片、精准中英文招牌文字海报",
+        "Flux Kontext 跨机位一致性分镜与角色换装/换场景",
+        "Flux Fill 无缝局部修手、擦除穿帮物与画幅外扩 Outpaint"
+      ]
+    },
+    {
+      "model_id": "midjourney",
+      "model_name": "Midjourney（v6.1 / v7）",
+      "modality": "image",
+      "top_pitfalls": [
+        "默认审美偏好极强——自动强加**过度对称构图、浓郁青橙色调、重度糖水浅景深与网红精致脸**，极易带出浓重“MJ 味”",
+        "对精确空间位置（如“左边放黑杯、右边放红苹果”）与多人物分别控制服从度不如 Flux",
+        "`--no` 权重参数写太长句或太多词时易失效甚至反向引入",
+        "高 `--stylize`（>250）会严重无视具体剧情指令，擅自改成华丽奇幻插画"
+      ],
+      "prompt_taboos": [
+        "忌在写实电影分镜中开高 `--stylize 500–1000`（瞬间变成唯美壁纸而非可剪辑电影镜头）",
+        "忌用自然语言写 `no glasses` 在主句里（必画出眼镜！必须用标准 `--no glasses` 参数且只写极简名词）",
+        "忌忽略 `--style raw` 导致画面被过度美颜精修"
+      ],
+      "safe_params": {
+        "realism_flags": "电影写实分镜必加 **`--style raw`** + 低 **`--stylize 50–150`**（极大降低 MJ 网红滤镜与塑料味！）",
+        "consistency_flags": "画风统一必锁 **`--sref`（Style Reference + `--sw 50–200`）**；角色统一用 **`--cref` / `--oref`（Omni Reference）**",
+        "aspect_ratio": "原生匹配目标画幅 `--ar 16:9` / `--ar 21:9` / `--ar 9:16`",
+        "negative_flag": "`--no` 后仅接 2–4 个具体实体名词（如 `--no text, watermark, bokeh, blur`）"
+      },
+      "best_shot_types": [
+        "顶级电影美术概念设定、光影氛围母图与高审美风格探索",
+        "利用 `--sref` 快速确立全片统一美学色盘与胶片影调",
+        "情绪浓郁的写实人物肖像与宏大奇观场景概念底片"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1866 @@
+{
+ "title": "高口碑知名 ComfyUI 工作流全景目录",
+ "generated_at": "2027-01-01T19:47:31+08:00",
+ "github_verification": {
+  "file": "/tmp/gh_comfy_verified.json",
+  "verified_at": "2027-01-01T19:45:31+08:00",
+  "method": "GitHub REST API (GET /repos/{owner}/{repo} and /search/repositories?q=comfyui in:name stars:>300), live fetch on verification date",
+  "repos_verified": 330
+ },
+ "popularity_signal_note": "popularity_signal 中的 ★ 数为 GitHub API 实时核验的仓库 Star 数；平台类条目以官方地位或站点可访问性标注，不含 Star 数。",
+ "local_json_path_note": "bonus_runnable_workflows/ 相对本目录；production_master_pack/06_p0_runnable_comfyui_workflows/workflows/ 相对 ai-video-prompts-and-creators/ 根目录（SSD 上位于 production_master_pack/）。null 表示该条目为节点包/模型/平台索引，本地未附 JSON。",
+ "entry_count": 100,
+ "category_counts": {
+  "1. 视频生成顶流生态": 11,
+  "2. 角色与多主体一致性": 12,
+  "3. 精准控制、运镜与动作迁移": 12,
+  "4. 口型同步、数字人与音画联动": 10,
+  "5. 重打光、换装、电商与局部精修": 12,
+  "6. 超分放大、补帧与画质修复": 8,
+  "7. 3D 资产、白模联动与多视角生成": 7,
+  "8. 官方模板与必装基建加速生态": 12,
+  "9. 高口碑商业与创意场景工作流": 7,
+  "10. 国内外高口碑工作流社区与平台索引": 9
+ },
+ "local_json_linked": 56,
+ "entries": [
+  {
+   "id": "T1-01",
+   "name": "Wan 2.1 14B 图生视频（I2V）",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_1_14B_I2V_example_03.json",
+   "core_models": [
+    "Wan 2.1 I2V 14B"
+   ],
+   "vram_requirement": "16GB-24GB (with blockswap/fp8)",
+   "best_for": "影视级图生视频主力，运动幅度与提示词遵循度均衡",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper",
+    "ComfyUI-KJNodes",
+    "ComfyUI-VideoHelperSuite"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/01_wan21_14b_i2v.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-02",
+   "name": "Wan 2.2 14B MoE 文生视频（官方模板）",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "Comfy-Org / Wan-Video",
+   "popularity_signal": "官方模板库 GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）；模型官方仓库 GitHub Wan-Video/Wan2.2 ★21,862（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/benchmarks/video_wan2_2_14B_t2v.json",
+   "core_models": [
+    "Wan 2.2 T2V A14B (MoE 高噪/低噪双专家)"
+   ],
+   "vram_requirement": "16GB-24GB (FP8)",
+   "best_for": "高质量文生视频，开源视频模型第一梯队",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Wan 节点"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/29_wan22_14b_moe_t2v.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-03",
+   "name": "Wan 2.2 14B MoE 图生视频（子图版）",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/archived/03_video_wan2_2_14B_i2v_subgraphed.json",
+   "core_models": [
+    "Wan 2.2 I2V A14B"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "以首帧驱动的高质量图生视频，子图封装便于复用",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Wan 节点",
+    "Subgraph"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/30_wan22_14b_moe_i2v_subgraphed.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-06",
+   "name": "HunyuanVideo 文生视频",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "包装仓库 GitHub kijai/ComfyUI-HunyuanVideoWrapper ★2,595（2027-01-01 实时核验）；模型官方仓库 GitHub Tencent-Hunyuan/HunyuanVideo ★13,013（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-HunyuanVideoWrapper/blob/main/example_workflows/hyvideo_t2v_example_01.json",
+   "core_models": [
+    "HunyuanVideo"
+   ],
+   "vram_requirement": "16GB-24GB (FP8/blockswap)",
+   "best_for": "画面质感与真实感突出的开源文生视频",
+   "key_custom_nodes": [
+    "ComfyUI-HunyuanVideoWrapper",
+    "ComfyUI-KJNodes"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/17_hunyuanvideo_t2v.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-10",
+   "name": "LTX-2.5 文生/图生视频 两阶段蒸馏",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.5/LTX-2.5_T2V_I2V_Two_Stage_Distilled.json",
+   "core_models": [
+    "LTX-2.5 distilled"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "速度快、可同时生成音轨的 LTX 官方主力流程",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/12_ltx25_t2v_i2v_two_stage.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-11",
+   "name": "FramePack 长视频生成（HunyuanVideo 基座）",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-FramePackWrapper ★1,682（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-FramePackWrapper/blob/main/example_workflows/framepack_hv_example.json",
+   "core_models": [
+    "FramePack (HunyuanVideo)"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "低显存生成数十秒长视频，逐段外推",
+   "key_custom_nodes": [
+    "ComfyUI-FramePackWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/26_framepack_long_video_hv.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-12",
+   "name": "SkyReels-A2 多主体参考生成视频",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai / Skywork",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）；SkyReels-V2 官方仓库 GitHub SkyworkAI/SkyReels-V2 ★7,917（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_1_14B_skyreels_a2_example_01.json",
+   "core_models": [
+    "Wan 2.1 14B",
+    "SkyReels-A2"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "人物+物体+背景多参考图组合成片，保持主体一致",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/11_wan21_skyreels_a2_multisubject.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-13",
+   "name": "Wan 2.1 VACE 一体化视频编辑",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai / ali-vilab",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）；VACE 官方仓库 GitHub ali-vilab/VACE ★4,115（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_1_3B_VACE_examples_03.json",
+   "core_models": [
+    "Wan 2.1 VACE 1.3B"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "参考图/遮罩/控制视频统一的视频编辑与生成",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/04_wan21_1_3b_vace_edit.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T1-14",
+   "name": "CogVideoX 视频生成（Kijai Wrapper）",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-CogVideoXWrapper ★1,547（2027-01-01 实时核验）；CogVideo 官方仓库 GitHub zai-org/CogVideo ★13,451（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-CogVideoXWrapper",
+   "core_models": [
+    "CogVideoX 2B/5B",
+    "CogVideoX 1.5"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "CogVideoX 系列在 ComfyUI 中的文生/图生视频",
+   "key_custom_nodes": [
+    "ComfyUI-CogVideoXWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T1-15",
+   "name": "AnimateDiff-Evolved 动画生成",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "Kosinkadink",
+   "popularity_signal": "GitHub Kosinkadink/ComfyUI-AnimateDiff-Evolved ★3,599（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved",
+   "core_models": [
+    "AnimateDiff 运动模块",
+    "SD1.5/SDXL"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "SD1.5/SDXL 时代经典动画与风格化短视频，配合 ControlNet 做视频转绘",
+   "key_custom_nodes": [
+    "ComfyUI-AnimateDiff-Evolved",
+    "ComfyUI-VideoHelperSuite",
+    "ComfyUI-Advanced-ControlNet"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T1-19",
+   "name": "Wan 2.1 EchoShot 多镜头叙事",
+   "category": "1. 视频生成顶流生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_1_3B_EchoShot_example.json",
+   "core_models": [
+    "Wan 2.1 1.3B",
+    "EchoShot"
+   ],
+   "vram_requirement": "10GB-16GB",
+   "best_for": "同一角色跨多镜头的连续叙事生成",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/45_wan21_echoshot_multishot.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-01",
+   "name": "PuLID-Flux 人脸身份锁定（16bit）",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "balazik",
+   "popularity_signal": "GitHub balazik/ComfyUI-PuLID-Flux ★733（2027-01-01 实时核验）",
+   "source_url": "https://github.com/balazik/ComfyUI-PuLID-Flux/blob/main/examples/pulid_flux_16bit_simple.json",
+   "core_models": [
+    "FLUX.1 dev",
+    "PuLID-Flux",
+    "EVA-CLIP",
+    "InsightFace"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "Flux 下最高保真的单人身份一致性",
+   "key_custom_nodes": [
+    "ComfyUI-PuLID-Flux"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/22_pulid_flux_16bit_id_lock.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-03",
+   "name": "IPAdapter FaceID 人脸一致性",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "cubiq",
+   "popularity_signal": "GitHub cubiq/ComfyUI_IPAdapter_plus ★6,223（2027-01-01 实时核验）",
+   "source_url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus/blob/main/examples/ipadapter_faceid.json",
+   "core_models": [
+    "SD1.5/SDXL",
+    "IP-Adapter FaceID"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "轻量人脸一致性，适合批量出图",
+   "key_custom_nodes": [
+    "ComfyUI_IPAdapter_plus"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/24_ipadapter_faceid.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-04",
+   "name": "IPAdapter 区域条件多人物",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "cubiq",
+   "popularity_signal": "GitHub cubiq/ComfyUI_IPAdapter_plus ★6,223（2027-01-01 实时核验）",
+   "source_url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus/blob/main/examples/ipadapter_regional_conditioning.json",
+   "core_models": [
+    "SD1.5/SDXL",
+    "IP-Adapter Plus"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "用遮罩分区给不同人物/物体分别施加参考图",
+   "key_custom_nodes": [
+    "ComfyUI_IPAdapter_plus"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/25_ipadapter_regional_multichar.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-05",
+   "name": "IPAdapter Plus 图像提示（风格/构图迁移）",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "cubiq",
+   "popularity_signal": "包装仓库 GitHub cubiq/ComfyUI_IPAdapter_plus ★6,223（2027-01-01 实时核验）；IP-Adapter 官方仓库 GitHub tencent-ailab/IP-Adapter ★6,771（2027-01-01 实时核验）",
+   "source_url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus",
+   "core_models": [
+    "SD1.5/SDXL/Flux",
+    "IP-Adapter / IP-Adapter Plus"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "最通用的参考图风格、构图与主体迁移方案",
+   "key_custom_nodes": [
+    "ComfyUI_IPAdapter_plus"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T2-06",
+   "name": "InstantID 多人物同框身份锁定",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "cubiq",
+   "popularity_signal": "GitHub cubiq/ComfyUI_InstantID ★1,839（2027-01-01 实时核验）",
+   "source_url": "https://github.com/cubiq/ComfyUI_InstantID/blob/main/examples/InstantID_multi_id.json",
+   "core_models": [
+    "SDXL",
+    "InstantID",
+    "InsightFace antelopev2"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "零训练多人脸身份保持",
+   "key_custom_nodes": [
+    "ComfyUI_InstantID",
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": "bonus_runnable_workflows/10_instantid_multi_character.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-07",
+   "name": "Flux.1 Kontext 一致性图像编辑（官方模板）",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "Comfy-Org / Black Forest Labs",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/flux_kontext_dev_basic.json",
+   "core_models": [
+    "FLUX.1 Kontext dev"
+   ],
+   "vram_requirement": "12GB-24GB (FP8/BF16)",
+   "best_for": "自然语言指令编辑，保持角色与场景一致",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Kontext 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/01_flux_kontext_dev_edit.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-08",
+   "name": "Nunchaku 4-bit Flux Kontext Turbo 低显存编辑",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "Nunchaku",
+   "popularity_signal": "GitHub nunchux-ai/ComfyUI-nunchaku ★2,935（2027-01-01 实时核验），原名 nunchaku-tech/ComfyUI-nunchaku",
+   "source_url": "https://github.com/mit-han-lab/ComfyUI-nunchaku/blob/main/example_workflows/nunchaku-flux.1-kontext-dev-turbo_lora.json",
+   "core_models": [
+    "FLUX.1 Kontext dev (SVDQuant 4-bit)",
+    "Turbo LoRA"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "8-12GB 显卡上的快速 Kontext 一致性编辑",
+   "key_custom_nodes": [
+    "ComfyUI-nunchaku"
+   ],
+   "local_json_path": "bonus_runnable_workflows/09_nunchaku_flux_kontext_turbo.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T2-09",
+   "name": "ReActor 快速换脸",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "Gourieff",
+   "popularity_signal": "GitHub Gourieff/ComfyUI-ReActor ★1,440（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Gourieff/ComfyUI-ReActor",
+   "core_models": [
+    "InsightFace inswapper_128",
+    "GFPGAN/CodeFormer"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "后期快速换脸与人脸修复（仅限合规 SFW 用途）",
+   "key_custom_nodes": [
+    "ComfyUI-ReActor"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T2-10",
+   "name": "StoryDiffusion 连环画/分镜一致性",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "smthemex",
+   "popularity_signal": "GitHub smthemex/ComfyUI_StoryDiffusion ★520（2027-01-01 实时核验）",
+   "source_url": "https://github.com/smthemex/ComfyUI_StoryDiffusion",
+   "core_models": [
+    "SDXL/SD1.5",
+    "StoryDiffusion"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "同一角色的多格连续故事画面",
+   "key_custom_nodes": [
+    "ComfyUI_StoryDiffusion"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T2-11",
+   "name": "Phantom 主体一致性视频生成",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "ByteDance（Phantom 团队）",
+   "popularity_signal": "模型官方仓库 GitHub Phantom-video/Phantom ★1,538（2027-01-01 实时核验）；Wan 包装 GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Phantom-video/Phantom",
+   "core_models": [
+    "Phantom (Wan 2.1 基座)"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "多张主体参考图驱动的一致性视频生成",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "model"
+  },
+  {
+   "id": "T2-12",
+   "name": "ConsisID 身份保持文生视频",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "PKU-YuanGroup",
+   "popularity_signal": "模型官方仓库 GitHub PKU-YuanGroup/ConsisID ★867（2027-01-01 实时核验）",
+   "source_url": "https://github.com/PKU-YuanGroup/ConsisID",
+   "core_models": [
+    "ConsisID (CogVideoX-5B 基座)"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "免调优的人脸身份保持文生视频",
+   "key_custom_nodes": [
+    "ComfyUI-CogVideoXWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "model"
+  },
+  {
+   "id": "T2-13",
+   "name": "Stand-In 轻量身份保持视频插件",
+   "category": "2. 角色与多主体一致性",
+   "creator_or_org": "WeChatCV",
+   "popularity_signal": "模型官方仓库 GitHub WeChatCV/Stand-In ★798（2027-01-01 实时核验）",
+   "source_url": "https://github.com/WeChatCV/Stand-In",
+   "core_models": [
+    "Stand-In (Wan 基座)"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "即插即用的轻量身份保持视频生成",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "model"
+  },
+  {
+   "id": "T3-01",
+   "name": "ControlNet Aux 预处理器（Depth/Canny/OpenPose/DWPose 等）",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "Fannovel16",
+   "popularity_signal": "GitHub Fannovel16/comfyui_controlnet_aux ★4,344（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Fannovel16/comfyui_controlnet_aux",
+   "core_models": [
+    "Depth Anything",
+    "MiDaS",
+    "OpenPose",
+    "DWPose",
+    "LineArt",
+    "Canny"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "几乎所有控图流程的前置预处理标准件",
+   "key_custom_nodes": [
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T3-02",
+   "name": "Nunchaku Flux ControlNet Union Pro 2.0",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "Nunchaku",
+   "popularity_signal": "GitHub nunchux-ai/ComfyUI-nunchaku ★2,935（2027-01-01 实时核验），原名 nunchaku-tech/ComfyUI-nunchaku",
+   "source_url": "https://github.com/mit-han-lab/ComfyUI-nunchaku/blob/main/example_workflows/nunchaku-flux.1-dev-controlnet-union-pro2.json",
+   "core_models": [
+    "FLUX.1 dev 4-bit",
+    "ControlNet Union Pro 2.0"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "低显存 Flux 多条件精准控图",
+   "key_custom_nodes": [
+    "ComfyUI-nunchaku",
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": "bonus_runnable_workflows/08_nunchaku_flux_controlnet_union_pro2.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-03",
+   "name": "Depth ControlNet 深度控图（白模/灰模）",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/archived/depth_controlnet.json",
+   "core_models": [
+    "SD1.5/SDXL",
+    "Depth ControlNet"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "用深度图锁定空间结构，适合 3D 白模转绘",
+   "key_custom_nodes": [
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/36_depth_controlnet_greybox.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-04",
+   "name": "多 ControlNet 混合控制",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/archived/mixing_controlnets.json",
+   "core_models": [
+    "SD1.5/SDXL",
+    "多个 ControlNet"
+   ],
+   "vram_requirement": "10GB-16GB",
+   "best_for": "姿态+深度+线稿等多条件叠加",
+   "key_custom_nodes": [
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/37_multi_controlnet_mixing.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-06",
+   "name": "LivePortrait 视频表情/头部驱动",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai",
+   "popularity_signal": "包装仓库 GitHub kijai/ComfyUI-LivePortraitKJ ★2,214（2027-01-01 实时核验）；LivePortrait 官方仓库 GitHub KlingAIResearch/LivePortrait ★19,993（2027-01-01 实时核验），原名 KwaiVGI/LivePortrait",
+   "source_url": "https://github.com/kijai/ComfyUI-LivePortraitKJ/blob/main/examples/liveportrait_video_example_02.json",
+   "core_models": [
+    "LivePortrait"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "用驱动视频迁移表情与头部动作到人像",
+   "key_custom_nodes": [
+    "ComfyUI-LivePortraitKJ"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/20_liveportrait_video_reenact.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-07",
+   "name": "Advanced LivePortrait 表情精调",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "PowerHouseMan",
+   "popularity_signal": "GitHub PowerHouseMan/ComfyUI-AdvancedLivePortrait ★2,701（2027-01-01 实时核验）",
+   "source_url": "https://github.com/PowerHouseMan/ComfyUI-AdvancedLivePortrait",
+   "core_models": [
+    "LivePortrait"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "逐参数调节眼睛、嘴型、头部角度并做表情编辑",
+   "key_custom_nodes": [
+    "ComfyUI-AdvancedLivePortrait"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T3-08",
+   "name": "MimicMotion 姿态驱动人物动作",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-MimicMotionWrapper ★522（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-MimicMotionWrapper",
+   "core_models": [
+    "MimicMotion (SVD 基座)",
+    "DWPose"
+   ],
+   "vram_requirement": "12GB-16GB",
+   "best_for": "参考视频姿态迁移到目标人物",
+   "key_custom_nodes": [
+    "ComfyUI-MimicMotionWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T3-09",
+   "name": "Wan Animate 动作迁移预处理",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanAnimatePreprocess ★562（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanAnimatePreprocess",
+   "core_models": [
+    "Wan 2.2 Animate",
+    "姿态/人脸预处理"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "Wan Animate 角色动画与动作替换的输入准备",
+   "key_custom_nodes": [
+    "ComfyUI-WanAnimatePreprocess",
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T3-10",
+   "name": "ReCamMaster 视频重新运镜",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai / 快手可灵",
+   "popularity_signal": "包装来源 GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）；ReCamMaster 官方仓库 GitHub KlingAIResearch/ReCamMaster ★1,919（2027-01-01 实时核验），原名 KwaiVGI/ReCamMaster",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_1_3B_ReCamMaster_example_01.json",
+   "core_models": [
+    "Wan 2.1 1.3B",
+    "ReCamMaster"
+   ],
+   "vram_requirement": "10GB-16GB",
+   "best_for": "对已有视频重新设计摄像机轨迹",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/08_wan21_recammaster_camera.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-11",
+   "name": "Wan 2.2 Fun Control 视频控制",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_2_Fun_control_example_03.json",
+   "core_models": [
+    "Wan 2.2 Fun Control"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "姿态/深度/Canny 控制视频生成",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper",
+    "comfyui_controlnet_aux"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/05_wan22_fun_control.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-13",
+   "name": "LTX-2.5 IC-LoRA Union Control",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.5/LTX-2.5_ICLoRA_Union_Control_Distilled.json",
+   "core_models": [
+    "LTX-2.5",
+    "IC-LoRA Union Control"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "LTX 深度/姿态/边缘联合控制",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/13_ltx25_union_control.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T3-15",
+   "name": "Wan 2.1 SteadyDancer 舞蹈动作迁移",
+   "category": "3. 精准控制、运镜与动作迁移",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_1_14B_SteadyDancer_pose_control_example_01.json",
+   "core_models": [
+    "Wan 2.1 14B",
+    "SteadyDancer"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "舞蹈/全身动作稳定迁移",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/42_wan21_steadydancer_pose.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-01",
+   "name": "LatentSync 1.5 口型同步",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "ShmuelRonen",
+   "popularity_signal": "包装仓库 GitHub ShmuelRonen/ComfyUI-LatentSyncWrapper ★967（2027-01-01 实时核验）；LatentSync 官方仓库 GitHub bytedance/LatentSync ★6,482（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ShmuelRonen/ComfyUI-LatentSyncWrapper/blob/main/example_workflows/latentsync1.5_comfyui_basic.json",
+   "core_models": [
+    "LatentSync 1.5"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "给已有说话视频按音频重配口型",
+   "key_custom_nodes": [
+    "ComfyUI-LatentSyncWrapper",
+    "ComfyUI-VideoHelperSuite"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/21_latentsync15_lipsync.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-02",
+   "name": "Wan 2.1 InfiniteTalk 长音频口型/数字人",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "kijai / MeiGen-AI",
+   "popularity_signal": "包装来源 GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）；InfiniteTalk 官方仓库 GitHub MeiGen-AI/InfiniteTalk ★8,651（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_1_14B_V2V_InfiniteTalk_example_02.json",
+   "core_models": [
+    "Wan 2.1 14B",
+    "InfiniteTalk"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "不限时长的音频驱动说话视频",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/07_wan21_14b_infinitetalk_lipsync.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-03",
+   "name": "Sonic 音频驱动说话人像",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "smthemex",
+   "popularity_signal": "GitHub smthemex/ComfyUI_Sonic ★1,149（2027-01-01 实时核验）",
+   "source_url": "https://github.com/smthemex/ComfyUI_Sonic/blob/main/example_workflows/sonic.json",
+   "core_models": [
+    "Sonic",
+    "SVD"
+   ],
+   "vram_requirement": "12GB-16GB",
+   "best_for": "单张人像 + 音频生成自然表情与口型",
+   "key_custom_nodes": [
+    "ComfyUI_Sonic"
+   ],
+   "local_json_path": "bonus_runnable_workflows/25_sonic_talking_portrait.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-04",
+   "name": "EchoMimic 音频驱动人像动画",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "smthemex",
+   "popularity_signal": "包装仓库 GitHub smthemex/ComfyUI_EchoMimic ★696（2027-01-01 实时核验）；EchoMimic 官方仓库 GitHub antgroup/echomimic ★4,351（2027-01-01 实时核验），原名 BadToBest/EchoMimic",
+   "source_url": "https://github.com/smthemex/ComfyUI_EchoMimic",
+   "core_models": [
+    "EchoMimic"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "音频/姿态驱动的逼真人像说话动画",
+   "key_custom_nodes": [
+    "ComfyUI_EchoMimic"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T4-05",
+   "name": "EchoMimic V2 半身数字人",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "蚂蚁集团",
+   "popularity_signal": "模型官方仓库 GitHub antgroup/echomimic_v2 ★4,713（2027-01-01 实时核验）",
+   "source_url": "https://github.com/antgroup/echomimic_v2",
+   "core_models": [
+    "EchoMimicV2"
+   ],
+   "vram_requirement": "12GB-16GB",
+   "best_for": "音频驱动的半身动作 + 口型数字人",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "model"
+  },
+  {
+   "id": "T4-06",
+   "name": "MuseTalk 实时口型同步",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "腾讯音乐天琴实验室",
+   "popularity_signal": "模型官方仓库 GitHub TMElyralab/MuseTalk ★7,424（2027-01-01 实时核验）",
+   "source_url": "https://github.com/TMElyralab/MuseTalk",
+   "core_models": [
+    "MuseTalk 1.5"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "实时级高质量口型同步",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "model"
+  },
+  {
+   "id": "T4-07",
+   "name": "MMAudio 视频自动配音效",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-MMAudio ★587（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-MMAudio/blob/main/example_workflows/mmaudio_test.json",
+   "core_models": [
+    "MMAudio"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "根据视频画面自动生成同步音效/环境声",
+   "key_custom_nodes": [
+    "ComfyUI-MMAudio"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/27_mmaudio_video_to_foley.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-08",
+   "name": "F5-TTS 零样本声音克隆配音",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "niknah",
+   "popularity_signal": "包装仓库 GitHub niknah/ComfyUI-F5-TTS ★281（2027-01-01 实时核验）；F5-TTS 官方仓库 GitHub SWivid/F5-TTS ★15,854（2027-01-01 实时核验）",
+   "source_url": "https://github.com/niknah/ComfyUI-F5-TTS/blob/main/example_workflows/simple_ComfyUI_F5TTS_workflow.json",
+   "core_models": [
+    "F5-TTS"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "3-10 秒参考音频克隆角色对白配音",
+   "key_custom_nodes": [
+    "ComfyUI-F5-TTS"
+   ],
+   "local_json_path": "bonus_runnable_workflows/24_f5_tts_voice_cloning.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-09",
+   "name": "ACE-Step 1.5 音乐/配乐生成（官方模板）",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "Comfy-Org / ACE Studio",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）；ACE-Step 官方仓库 GitHub ACE-Music/ACE-Step ★5,380（2027-01-01 实时核验），原名 ace-step/ACE-Step",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/audio_ace_step1_5_xl_turbo.json",
+   "core_models": [
+    "ACE-Step 1.5 XL Turbo"
+   ],
+   "vram_requirement": "8GB-16GB",
+   "best_for": "影视配乐与带人声歌曲生成",
+   "key_custom_nodes": [
+    "ComfyUI 原生 ACE-Step 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/23_ace_step_1_5_music_gen.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T4-10",
+   "name": "LongCat Avatar 音频驱动数字人",
+   "category": "4. 口型同步、数字人与音画联动",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/LongCatAvatar_audio_image_to_video_example_01.json",
+   "core_models": [
+    "LongCat Avatar"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "音频 + 图片生成数字人口播",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/38_longcat_avatar_audio_i2v.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-01",
+   "name": "IC-Light 重打光（Kijai）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "kijai",
+   "popularity_signal": "包装仓库 GitHub kijai/ComfyUI-IC-Light ★1,169（2027-01-01 实时核验）；IC-Light 官方仓库 GitHub lllyasviel/IC-Light ★8,632（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-IC-Light",
+   "core_models": [
+    "IC-Light (SD1.5)",
+    "IC-Light FBC/FC"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "按背景或光照图对人像/产品重新打光",
+   "key_custom_nodes": [
+    "ComfyUI-IC-Light"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T5-03",
+   "name": "Flux.1 Fill 局部重绘（官方模板）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Comfy-Org / Black Forest Labs",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/flux_fill_inpaint_example.json",
+   "core_models": [
+    "FLUX.1 Fill dev"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "高精度局部重绘与物体替换",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Fill 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/02_flux_fill_inpaint.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-04",
+   "name": "Flux.1 Fill 扩图 Outpaint（官方模板）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Comfy-Org / Black Forest Labs",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/flux_fill_outpaint_example.json",
+   "core_models": [
+    "FLUX.1 Fill dev"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "无缝扩图与横竖屏画幅延展",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Fill 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/03_flux_fill_outpaint.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-05",
+   "name": "Flux.1 Redux 风格变体（官方模板）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Comfy-Org / Black Forest Labs",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/flux_redux_model_example.json",
+   "core_models": [
+    "FLUX.1 dev",
+    "FLUX.1 Redux dev"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "图像风格迁移与高质量视觉变体",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Redux 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/04_flux_redux_style_variation.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-06",
+   "name": "电商商品换场景与重打光（官方模板）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/templates-product_scene_relight.json",
+   "core_models": [
+    "Flux 系列编辑模型"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "电商商品图一键换场景与重打光",
+   "key_custom_nodes": [
+    "ComfyUI 原生节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/05_product_scene_relight.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-08",
+   "name": "Qwen-Image-Edit 指令重打光（官方模板）",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Comfy-Org / Qwen",
+   "popularity_signal": "模板库 GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）；Qwen-Image 官方仓库 GitHub QwenLM/Qwen-Image ★8,574（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_edit_2509_relight.json",
+   "core_models": [
+    "Qwen-Image-Edit 2509"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "指令驱动的图像重打光与光影重构，中文指令友好",
+   "key_custom_nodes": [
+    "ComfyUI 原生 Qwen 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/07_qwen_image_edit_relight.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-09",
+   "name": "CatVTON 虚拟试穿换装",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "chflame163",
+   "popularity_signal": "GitHub chflame163/ComfyUI_CatVTON_Wrapper ★369（2027-01-01 实时核验）",
+   "source_url": "https://github.com/chflame163/ComfyUI_CatVTON_Wrapper/blob/main/workflow/catvton_example.json",
+   "core_models": [
+    "CatVTON"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "电商模特虚拟试穿与服装迁移",
+   "key_custom_nodes": [
+    "ComfyUI_CatVTON_Wrapper"
+   ],
+   "local_json_path": "bonus_runnable_workflows/17_catvton_virtual_tryon.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-10",
+   "name": "Florence-2 + SAM2 文字驱动自动分割",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "kijai",
+   "popularity_signal": "SAM2 包装 GitHub kijai/ComfyUI-segment-anything-2 ★1,224（2027-01-01 实时核验）；Florence2 GitHub kijai/ComfyUI-Florence2 ★1,775（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-segment-anything-2/blob/main/example_workflows/florence_segment_2.json",
+   "core_models": [
+    "Florence-2",
+    "SAM 2"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "输入文字自动检测并生成精准语义遮罩",
+   "key_custom_nodes": [
+    "ComfyUI-segment-anything-2",
+    "ComfyUI-Florence2"
+   ],
+   "local_json_path": "bonus_runnable_workflows/15_sam2_florence2_auto_segment.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-11",
+   "name": "SAM2 视频主体跟踪分割",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-segment-anything-2 ★1,224（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-segment-anything-2/blob/main/example_workflows/points_segment_video_example.json",
+   "core_models": [
+    "SAM 2"
+   ],
+   "vram_requirement": "8GB-16GB",
+   "best_for": "视频逐帧主体跟踪与动态遮罩，供合成/V2V 使用",
+   "key_custom_nodes": [
+    "ComfyUI-segment-anything-2"
+   ],
+   "local_json_path": "bonus_runnable_workflows/16_sam2_video_object_segment.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-12",
+   "name": "BiRefNet V2 发丝级抠图",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "1038lab",
+   "popularity_signal": "RMBG 包装 GitHub 1038lab/ComfyUI-RMBG ★2,323（2027-01-01 实时核验）；BiRefNet 官方仓库 GitHub ZhengPeng7/BiRefNet ★4,590（2027-01-01 实时核验）",
+   "source_url": "https://github.com/1038lab/ComfyUI-RMBG/blob/main/example_workflows/BiRefNet_V2.json",
+   "core_models": [
+    "BiRefNet V2"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "电商商品/人像发丝级背景移除",
+   "key_custom_nodes": [
+    "ComfyUI-RMBG"
+   ],
+   "local_json_path": "bonus_runnable_workflows/14_birefnet_v2_matting.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-13",
+   "name": "BrushNet SDXL 局部重绘",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "nullquant",
+   "popularity_signal": "GitHub nullquant/ComfyUI-BrushNet ★947（2027-01-01 实时核验）",
+   "source_url": "https://github.com/nullquant/ComfyUI-BrushNet/blob/main/example/BrushNet_SDXL_basic.json",
+   "core_models": [
+    "SDXL",
+    "BrushNet"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "背景保留度高的插件式局部重绘",
+   "key_custom_nodes": [
+    "ComfyUI-BrushNet"
+   ],
+   "local_json_path": "bonus_runnable_workflows/18_brushnet_sdxl_inpaint.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T5-14",
+   "name": "Inpaint Nodes 扩图/修补",
+   "category": "5. 重打光、换装、电商与局部精修",
+   "creator_or_org": "Acly",
+   "popularity_signal": "GitHub Acly/comfyui-inpaint-nodes ★1,269（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Acly/comfyui-inpaint-nodes/blob/main/workflows/outpaint.json",
+   "core_models": [
+    "Fooocus inpaint",
+    "LaMa/MAT"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "低接缝画幅扩展与局部修补",
+   "key_custom_nodes": [
+    "comfyui-inpaint-nodes"
+   ],
+   "local_json_path": "bonus_runnable_workflows/19_inpaint_nodes_outpaint.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T6-01",
+   "name": "SUPIR 照片级超分与老照片修复",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-SUPIR ★2,311（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-SUPIR/blob/main/example_workflows/supir_lightning_example_02.json",
+   "core_models": [
+    "SUPIR",
+    "SDXL"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "照片级老照片修复与极致纹理超分",
+   "key_custom_nodes": [
+    "ComfyUI-SUPIR"
+   ],
+   "local_json_path": "bonus_runnable_workflows/13_supir_lightning_upscale.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T6-02",
+   "name": "SeedVR2 视频高清超分",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "numz",
+   "popularity_signal": "GitHub numz/ComfyUI-SeedVR2_VideoUpscaler ★3,056（2027-01-01 实时核验）",
+   "source_url": "https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler/blob/main/example_workflows/SeedVR2_HD_video_upscale.json",
+   "core_models": [
+    "SeedVR2 3B/7B"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "视频一键修复到 HD/4K，时间一致性好",
+   "key_custom_nodes": [
+    "ComfyUI-SeedVR2_VideoUpscaler"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/28_seedvr2_hd_video_upscale.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T6-03",
+   "name": "FlashVSR 流式视频超分",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "lihaoyun6",
+   "popularity_signal": "GitHub lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast ★812（2027-01-01 实时核验）；另一实现 GitHub smthemex/ComfyUI_FlashVSR ★422（2027-01-01 实时核验）",
+   "source_url": "https://github.com/lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast",
+   "core_models": [
+    "FlashVSR"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "面向实时的扩散式流式视频超分",
+   "key_custom_nodes": [
+    "ComfyUI-FlashVSR_Ultra_Fast"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T6-04",
+   "name": "Ultimate SD Upscale 分块放大",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "ssitu",
+   "popularity_signal": "GitHub ssitu/ComfyUI_UltimateSDUpscale ★1,597（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ssitu/ComfyUI_UltimateSDUpscale",
+   "core_models": [
+    "任意 SD/SDXL/Flux 检查点",
+    "ESRGAN 放大模型"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "分块重绘式放大，经典图片高清化方案",
+   "key_custom_nodes": [
+    "ComfyUI_UltimateSDUpscale"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T6-05",
+   "name": "Impact Pack FaceDetailer 人脸精修",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "ltdrdata",
+   "popularity_signal": "GitHub ltdrdata/ComfyUI-Impact-Pack ★3,421（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/blob/Main/example_workflows/1-FaceDetailer.json",
+   "core_models": [
+    "人脸检测模型 (Ultralytics/YOLO)",
+    "SAM"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "自动检测并重绘崩坏的人脸与细节",
+   "key_custom_nodes": [
+    "ComfyUI-Impact-Pack",
+    "ComfyUI-Impact-Subpack"
+   ],
+   "local_json_path": "bonus_runnable_workflows/11_impact_pack_facedetailer.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T6-06",
+   "name": "Impact Pack SEGS 分块超分",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "ltdrdata",
+   "popularity_signal": "GitHub ltdrdata/ComfyUI-Impact-Pack ★3,421（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/blob/Main/example_workflows/4-MakeTileSEGS-Upscale.json",
+   "core_models": [
+    "放大模型",
+    "重绘检查点"
+   ],
+   "vram_requirement": "8GB-16GB",
+   "best_for": "SEGS 分块超分放大，防爆显存并保留细节",
+   "key_custom_nodes": [
+    "ComfyUI-Impact-Pack"
+   ],
+   "local_json_path": "bonus_runnable_workflows/12_impact_pack_tile_upscale.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T6-07",
+   "name": "Frame Interpolation 补帧（RIFE / FILM）",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "Fannovel16",
+   "popularity_signal": "GitHub Fannovel16/ComfyUI-Frame-Interpolation ★1,113（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Fannovel16/ComfyUI-Frame-Interpolation",
+   "core_models": [
+    "RIFE",
+    "FILM",
+    "GIMM-VFI 等"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "视频补帧提升流畅度、慢动作",
+   "key_custom_nodes": [
+    "ComfyUI-Frame-Interpolation"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T6-08",
+   "name": "LTX-2.5 V2V 分块融合超分",
+   "category": "6. 超分放大、补帧与画质修复",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.5/LTX-2.5_V2V_TiledFusion_Upscale.json",
+   "core_models": [
+    "LTX-2.5"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "LTX 视频到视频分块融合放大",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/14_ltx25_v2v_tiled_upscale.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T7-01",
+   "name": "Hunyuan3D 2.1 单图生成 3D（官方模板）",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "Comfy-Org / Tencent",
+   "popularity_signal": "模板库 GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）；Hunyuan3D-2.1 官方仓库 GitHub Tencent-Hunyuan/Hunyuan3D-2.1 ★5,014（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/3d_hunyuan3d-v2.1.json",
+   "core_models": [
+    "Hunyuan3D 2.1"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "单图生成带 PBR 材质贴图的 3D 网格（GLB）",
+   "key_custom_nodes": [
+    "ComfyUI 原生 3D 节点"
+   ],
+   "local_json_path": "bonus_runnable_workflows/20_hunyuan3d_v21_image_to_3d.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T7-02",
+   "name": "Hunyuan3D 多视图重建（Kijai Wrapper）",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-Hunyuan3DWrapper ★1,067（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-Hunyuan3DWrapper/blob/main/example_workflows/hy3d_multiview_example_02.json",
+   "core_models": [
+    "Hunyuan3D-2 / 2mv"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "三视图/多视角重建高精度 3D 模型并烘焙贴图",
+   "key_custom_nodes": [
+    "ComfyUI-Hunyuan3DWrapper"
+   ],
+   "local_json_path": "bonus_runnable_workflows/21_hunyuan3d_multiview_wrapper.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T7-03",
+   "name": "Era3D + InstantMesh 多视角白模重建",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "MrForExample",
+   "popularity_signal": "GitHub MrForExample/ComfyUI-3D-Pack ★3,963（2027-01-01 实时核验）",
+   "source_url": "https://github.com/MrForExample/ComfyUI-3D-Pack/blob/main/example_workflows/Era3D_to_InstantMesh.json",
+   "core_models": [
+    "Era3D",
+    "InstantMesh"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "单图生成多视角一致图并重建白模网格",
+   "key_custom_nodes": [
+    "ComfyUI-3D-Pack"
+   ],
+   "local_json_path": "bonus_runnable_workflows/22_era3d_instantmesh_3dpack.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T7-04",
+   "name": "ComfyUI-3D-Pack 3D 综合节点套件",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "MrForExample",
+   "popularity_signal": "GitHub MrForExample/ComfyUI-3D-Pack ★3,963（2027-01-01 实时核验）",
+   "source_url": "https://github.com/MrForExample/ComfyUI-3D-Pack",
+   "core_models": [
+    "TripoSR",
+    "InstantMesh",
+    "CRM",
+    "Unique3D",
+    "Stable Fast 3D 等"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "网格/UV/多视角/3D 高斯等 3D 处理一站式套件",
+   "key_custom_nodes": [
+    "ComfyUI-3D-Pack"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T7-05",
+   "name": "TRELLIS.2 图生 3D",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "visualbruno",
+   "popularity_signal": "包装仓库 GitHub visualbruno/ComfyUI-Trellis2 ★914（2027-01-01 实时核验）；TRELLIS 官方仓库 GitHub microsoft/TRELLIS ★14,788（2027-01-01 实时核验）",
+   "source_url": "https://github.com/visualbruno/ComfyUI-Trellis2",
+   "core_models": [
+    "TRELLIS.2"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "微软 TRELLIS.2 结构化 3D 潜变量生成",
+   "key_custom_nodes": [
+    "ComfyUI-Trellis2"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T7-06",
+   "name": "DepthAnything V2 深度估计",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-DepthAnythingV2 ★455（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-DepthAnythingV2",
+   "core_models": [
+    "Depth Anything V2"
+   ],
+   "vram_requirement": "6GB-8GB",
+   "best_for": "单目深度图，用于白模/深度控制与 2.5D 视差",
+   "key_custom_nodes": [
+    "ComfyUI-DepthAnythingV2"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T7-08",
+   "name": "Blender AI 节点（Blender 桥接）",
+   "category": "7. 3D 资产、白模联动与多视角生成",
+   "creator_or_org": "AIGODLIKE",
+   "popularity_signal": "GitHub AIGODLIKE/ComfyUI-BlenderAI-node ★1,627（2027-01-01 实时核验）",
+   "source_url": "https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node",
+   "core_models": [
+    "Blender 渲染通道",
+    "Stable Diffusion 系列"
+   ],
+   "vram_requirement": "8GB-16GB",
+   "best_for": "Blender 与 ComfyUI 联动，白模/渲染通道驱动 AI 出图",
+   "key_custom_nodes": [
+    "ComfyUI-BlenderAI-node"
+   ],
+   "local_json_path": null,
+   "entry_type": "node_pack"
+  },
+  {
+   "id": "T8-01",
+   "name": "ComfyUI 本体",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "Comfy-Org（官方）",
+   "popularity_signal": "GitHub Comfy-Org/ComfyUI ★154,190（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI",
+   "core_models": [
+    "全部主流扩散模型"
+   ],
+   "vram_requirement": "视模型而定",
+   "best_for": "节点式生成引擎本体",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-02",
+   "name": "Comfy-Org 官方 workflow_templates 模板库",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "Comfy-Org（官方）",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates",
+   "core_models": [
+    "官方支持的全部模型"
+   ],
+   "vram_requirement": "视模板而定",
+   "best_for": "官方内置模板来源，随版本更新",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-03",
+   "name": "ComfyUI-Manager 插件管理器",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "ltdrdata / Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/ComfyUI-Manager ★17,228（2027-01-01 实时核验），原名 ltdrdata/ComfyUI-Manager",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI-Manager",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "安装/更新自定义节点、自动补齐缺失节点",
+   "key_custom_nodes": [
+    "ComfyUI-Manager"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-04",
+   "name": "Impact Pack 检测/分割/细节增强",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "ltdrdata",
+   "popularity_signal": "GitHub ltdrdata/ComfyUI-Impact-Pack ★3,421（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack",
+   "core_models": [
+    "检测器",
+    "SAM"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "FaceDetailer、SEGS 等精修基础设施",
+   "key_custom_nodes": [
+    "ComfyUI-Impact-Pack"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-05",
+   "name": "KJNodes 实用节点",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-KJNodes ★3,575（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-KJNodes",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "视频包装工作流常用的尺寸、遮罩、批处理工具节点",
+   "key_custom_nodes": [
+    "ComfyUI-KJNodes"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-06",
+   "name": "rgthree-comfy 效率节点",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "rgthree",
+   "popularity_signal": "GitHub rgthree/rgthree-comfy ★3,791（2027-01-01 实时核验）",
+   "source_url": "https://github.com/rgthree/rgthree-comfy",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "快速开关组、上下文、种子与显示工具，整理大型工作流",
+   "key_custom_nodes": [
+    "rgthree-comfy"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-07",
+   "name": "VideoHelperSuite 视频读写",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "Kosinkadink",
+   "popularity_signal": "GitHub Kosinkadink/ComfyUI-VideoHelperSuite ★1,991（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+   "core_models": [
+    "ffmpeg"
+   ],
+   "vram_requirement": "—",
+   "best_for": "几乎所有视频工作流的加载/合成视频标准件",
+   "key_custom_nodes": [
+    "ComfyUI-VideoHelperSuite"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-08",
+   "name": "WAS Node Suite 综合工具",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "WASasquatch",
+   "popularity_signal": "GitHub WASasquatch/was-node-suite-comfyui ★1,952（2027-01-01 实时核验）",
+   "source_url": "https://github.com/WASasquatch/was-node-suite-comfyui",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "提示词、遮罩、修图、胶片效果等综合工具",
+   "key_custom_nodes": [
+    "was-node-suite-comfyui"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-09",
+   "name": "ComfyUI-GGUF 量化加载",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "city96",
+   "popularity_signal": "GitHub city96/ComfyUI-GGUF ★4,384（2027-01-01 实时核验）",
+   "source_url": "https://github.com/city96/ComfyUI-GGUF",
+   "core_models": [
+    "Flux/Wan/Hunyuan 等 GGUF 量化权重"
+   ],
+   "vram_requirement": "降低显存占用",
+   "best_for": "低显存运行大模型",
+   "key_custom_nodes": [
+    "ComfyUI-GGUF"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-10",
+   "name": "ComfyUI-nunchaku 4-bit 加速",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "Nunchaku",
+   "popularity_signal": "GitHub nunchux-ai/ComfyUI-nunchaku ★2,935（2027-01-01 实时核验），原名 nunchaku-tech/ComfyUI-nunchaku",
+   "source_url": "https://github.com/nunchux-ai/ComfyUI-nunchaku",
+   "core_models": [
+    "SVDQuant 4-bit Flux/Qwen 等"
+   ],
+   "vram_requirement": "8GB-12GB",
+   "best_for": "4-bit 量化加速，低显存高质量",
+   "key_custom_nodes": [
+    "ComfyUI-nunchaku"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-11",
+   "name": "TeaCache 推理加速",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "welltop-cn",
+   "popularity_signal": "GitHub welltop-cn/ComfyUI-TeaCache ★1,098（2027-01-01 实时核验）",
+   "source_url": "https://github.com/welltop-cn/ComfyUI-TeaCache",
+   "core_models": [
+    "Flux/HunyuanVideo/Wan 等"
+   ],
+   "vram_requirement": "—",
+   "best_for": "缓存相邻时间步计算以加速推理",
+   "key_custom_nodes": [
+    "ComfyUI-TeaCache"
+   ],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T8-12",
+   "name": "SageAttention 量化注意力加速",
+   "category": "8. 官方模板与必装基建加速生态",
+   "creator_or_org": "thu-ml",
+   "popularity_signal": "加速库官方仓库 GitHub thu-ml/SageAttention ★4,063（2027-01-01 实时核验）",
+   "source_url": "https://github.com/thu-ml/SageAttention",
+   "core_models": [
+    "注意力加速内核（配合启动参数使用）"
+   ],
+   "vram_requirement": "—",
+   "best_for": "视频/图像模型注意力计算加速",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "infrastructure"
+  },
+  {
+   "id": "T9-03",
+   "name": "视频转绘风格化（HunyuanVideo V2V）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-HunyuanVideoWrapper ★2,595（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-HunyuanVideoWrapper/blob/main/example_workflows/hyvideo_v2v_example_01.json",
+   "core_models": [
+    "HunyuanVideo"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "实拍视频转绘为不同风格",
+   "key_custom_nodes": [
+    "ComfyUI-HunyuanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/19_hunyuanvideo_v2v.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-04",
+   "name": "视频主体替换（MoCha）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-WanVideoWrapper ★6,888（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/main/example_workflows/wanvideo_2_1_14B_MoCha_replace_subject_KJ_02.json",
+   "core_models": [
+    "Wan 2.1 14B",
+    "MoCha"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "替换视频中的人物主体并保持动作",
+   "key_custom_nodes": [
+    "ComfyUI-WanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/09_wan21_mocha_subject_swap.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-08",
+   "name": "画幅扩展与竖屏改编（LTX-2.5 Outpaint）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.5/LTX-2.5_ICLoRA_Outpaint_Two_Stage_Distilled.json",
+   "core_models": [
+    "LTX-2.5",
+    "IC-LoRA Outpaint"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "视频画幅扩展，横屏转竖屏改编",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/46_ltx25_outpaint_aspect_ratio.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-09",
+   "name": "HDR 图生视频（LTX-2.5）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.5/HDR_workflows/LTX-2.5_I2V_HDR_Two_Stage_Distilled.json",
+   "core_models": [
+    "LTX-2.5 HDR"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "HDR 高动态范围视频生成，适合商业调色",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/47_ltx25_i2v_hdr_two_stage.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-10",
+   "name": "首尾帧过渡镜头（Seedance / Runway API 模板）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "Comfy-Org",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates/blob/main/archived/api_bytedance_seedance1_5_flf2v.json",
+   "core_models": [
+    "Seedance 1.5",
+    "Runway"
+   ],
+   "vram_requirement": "API / Cloud",
+   "best_for": "用首尾帧控制镜头衔接，适合分镜转场",
+   "key_custom_nodes": [
+    "ComfyUI 官方 API 节点"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/33_seedance15_first_last_frame.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-11",
+   "name": "关键帧插值转场（HunyuanVideo Dashtoon）",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "kijai",
+   "popularity_signal": "GitHub kijai/ComfyUI-HunyuanVideoWrapper ★2,595（2027-01-01 实时核验）",
+   "source_url": "https://github.com/kijai/ComfyUI-HunyuanVideoWrapper/blob/main/example_workflows/hyvideo_dashtoon_keyframe_example_01.json",
+   "core_models": [
+    "HunyuanVideo",
+    "Dashtoon keyframe"
+   ],
+   "vram_requirement": "16GB-24GB",
+   "best_for": "多关键帧之间生成过渡动画",
+   "key_custom_nodes": [
+    "ComfyUI-HunyuanVideoWrapper"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/49_hunyuan_dashtoon_keyframe_flf.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T9-12",
+   "name": "LTX-2.3 视频局部重绘",
+   "category": "9. 高口碑商业与创意场景工作流",
+   "creator_or_org": "Lightricks（官方）",
+   "popularity_signal": "GitHub Lightricks/ComfyUI-LTXVideo ★4,363（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Lightricks/ComfyUI-LTXVideo/blob/main/example_workflows/2.3/LTX-2.3_ICLoRA_Inpaint_Two_Stage_Distilled.json",
+   "core_models": [
+    "LTX-2.3",
+    "IC-LoRA Inpaint"
+   ],
+   "vram_requirement": "12GB-24GB",
+   "best_for": "视频局部物体替换/去除",
+   "key_custom_nodes": [
+    "ComfyUI-LTXVideo"
+   ],
+   "local_json_path": "production_master_pack/06_p0_runnable_comfyui_workflows/workflows/15_ltx23_inpaint_two_stage.json",
+   "entry_type": "workflow"
+  },
+  {
+   "id": "T10-01",
+   "name": "Comfy-Org 官方模板库（应用内模板来源）",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "Comfy-Org（官方）",
+   "popularity_signal": "GitHub Comfy-Org/workflow_templates ★1,643（2027-01-01 实时核验）",
+   "source_url": "https://github.com/Comfy-Org/workflow_templates",
+   "core_models": [
+    "全部官方支持模型"
+   ],
+   "vram_requirement": "—",
+   "best_for": "官方维护的模板工作流仓库",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-02",
+   "name": "Comfy 官方工作流 Hub",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "Comfy-Org（官方）",
+   "popularity_signal": "Comfy 官方站点（comfy.org/workflows 跳转至 comfy.org/hub/workflows，2027-01-01 访问 HTTP 200）",
+   "source_url": "https://comfy.org/hub/workflows/",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "官方工作流展示与分享平台",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-04",
+   "name": "OpenArt Workflows",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "OpenArt",
+   "popularity_signal": "第三方工作流社区平台（openart.ai，2027-01-01 访问 HTTP 200）",
+   "source_url": "https://openart.ai/workflows/home",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "大量社区工作流可在线运行或下载",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-05",
+   "name": "ComfyWorkflows（已并入 RunComfy）",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "ComfyWorkflows / RunComfy",
+   "popularity_signal": "第三方平台；comfyworkflows.com 于 2027-01-01 访问时 301 跳转至 runcomfy.com/comfyui-workflows",
+   "source_url": "https://www.runcomfy.com/comfyui-workflows",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "社区工作流分享与在线运行",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-06",
+   "name": "RunningHub 在线 ComfyUI 平台",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "RunningHub",
+   "popularity_signal": "国内在线 ComfyUI 平台（runninghub.cn，2027-01-01 访问 HTTP 200）",
+   "source_url": "https://www.runninghub.cn/",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "国内在线运行与分享 ComfyUI 工作流",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-07",
+   "name": "LiblibAI 哩布哩布",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "LiblibAI",
+   "popularity_signal": "国内模型与工作流社区（liblib.art，2027-01-01 访问 HTTP 200）",
+   "source_url": "https://www.liblib.art/",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "国内模型、LoRA 与 ComfyUI 工作流社区",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-08",
+   "name": "Civitai",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "Civitai",
+   "popularity_signal": "国际模型社区（civitai.com，2027-01-01 访问 HTTP 200）",
+   "source_url": "https://civitai.com/",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "模型、LoRA 与工作流分享社区",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-09",
+   "name": "ZHO 的 ComfyUI 工作流合集",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "ZHO-ZHO-ZHO",
+   "popularity_signal": "GitHub ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO ★8,062（2027-01-01 实时核验）",
+   "source_url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "中文头部作者的工作流合集",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  },
+  {
+   "id": "T10-10",
+   "name": "ComfyUI 官方示例工作流",
+   "category": "10. 国内外高口碑工作流社区与平台索引",
+   "creator_or_org": "comfyanonymous",
+   "popularity_signal": "GitHub comfyanonymous/ComfyUI_examples ★4,765（2027-01-01 实时核验）",
+   "source_url": "https://github.com/comfyanonymous/ComfyUI_examples",
+   "core_models": [
+    "—"
+   ],
+   "vram_requirement": "—",
+   "best_for": "ComfyUI 作者维护的基础示例",
+   "key_custom_nodes": [],
+   "local_json_path": null,
+   "entry_type": "community"
+  }
+ ]
+}

@@ -1,0 +1,710 @@
+{
+  "suite_name": "FrameWeave 60-Prompt Cross-Model Video Benchmark Suite (v2.0)",
+  "total_prompts": 60,
+  "round1_count": 30,
+  "round2_added": 30,
+  "categories": [
+    "human_acting_microexpression",
+    "physics_fluid_gravity",
+    "action_martial_arts",
+    "complex_camera_motion",
+    "multi_character_interaction",
+    "low_key_night_lighting",
+    "text_and_signage",
+    "stylized_and_stopmotion",
+    "temporal_order_and_causality",
+    "commercial_and_dialogue",
+    "i2v_fidelity_and_id",
+    "first_last_frame_flf",
+    "chinese_prompt_and_culture",
+    "extreme_physics_and_counting",
+    "extreme_lighting_and_blocking"
+  ],
+  "prompts": [
+    {
+      "id": "bench_01",
+      "category": "human_acting_microexpression",
+      "title": "隐忍落泪特写",
+      "prompt": "85mm close-up of a 35-year-old East Asian woman sitting by a rain-streaked train window at dusk; she reads a folded paper letter, her eyes slowly redden and a single tear rolls down her cheek while she forces a restrained bitter smile, soft overcast light, Kodak Vision3 500T.",
+      "eval_focus": [
+        "micro_expression",
+        "eye_gaze",
+        "no_wax_skin"
+      ]
+    },
+    {
+      "id": "bench_02",
+      "category": "human_acting_microexpression",
+      "title": "审讯室情绪反转",
+      "prompt": "Medium close-up of a middle-aged detective in a dim interrogation room lit by a single overhead tungsten lamp; he listens intently, pauses, then narrows his eyes in sudden suspicion and leans slowly forward across the metal table, subtle natural breathing.",
+      "eval_focus": [
+        "emotion_transition",
+        "lighting_stability",
+        "acting_timing"
+      ]
+    },
+    {
+      "id": "bench_03",
+      "category": "human_acting_microexpression",
+      "title": "老人慈祥微笑与皱纹真实感",
+      "prompt": "Documentary 50mm portrait of a 78-year-old carpenter with deep facial wrinkles and silver hair in a sunlit wooden workshop; he looks up from his workbench and gives a warm authentic closed-mouth smile, floating sawdust motes in warm sunbeams.",
+      "eval_focus": [
+        "age_authenticity",
+        "skin_texture",
+        "no_beautification"
+      ]
+    },
+    {
+      "id": "bench_04",
+      "category": "physics_fluid_gravity",
+      "title": "120fps 浓缩咖啡垂直注入",
+      "prompt": "120fps slow-motion macro shot of rich dark espresso pouring vertically in a steady laminar stream from a steel portafilter into a clear glass cup, forming thick golden crema and gentle rising steam, warm 3200K cafe key light.",
+      "eval_focus": [
+        "laminar_fluid",
+        "gravity",
+        "steam_realism"
+      ]
+    },
+    {
+      "id": "bench_05",
+      "category": "physics_fluid_gravity",
+      "title": "玻璃杯跌落碎裂物理",
+      "prompt": "High-speed 240fps side shot of a crystal water glass tipping off the edge of a dark oak table, accelerating straight downward under gravity and shattering cleanly on a stone floor with water droplets and glass shards bursting outward.",
+      "eval_focus": [
+        "gravity_acceleration",
+        "shatter_mechanics",
+        "splash_conservation"
+      ]
+    },
+    {
+      "id": "bench_06",
+      "category": "physics_fluid_gravity",
+      "title": "强风中厚重斗篷布料动力学",
+      "prompt": "Wide cinematic shot of a lone traveler standing on a rocky Scottish highland cliff overlooking a stormy sea; his heavy dark wool cloak billows continuously to the right in strong ocean wind with realistic heavy fabric folds, overcast moody sky.",
+      "eval_focus": [
+        "cloth_simulation",
+        "consistent_wind_direction",
+        "no_clipping"
+      ]
+    },
+    {
+      "id": "bench_07",
+      "category": "action_martial_arts",
+      "title": "竹林雨中武侠单招劈剑",
+      "prompt": "120fps slow-motion wuxia cinema shot in a misty rain-soaked bamboo forest; a swordsman in dark indigo robes executes a crisp single diagonal downward sword cut, rigid polished steel blade slicing raindrops cleanly, wet bamboo leaves swirling.",
+      "eval_focus": [
+        "rigid_weapon",
+        "anatomy_integrity",
+        "rain_interaction"
+      ]
+    },
+    {
+      "id": "bench_08",
+      "category": "action_martial_arts",
+      "title": "湿滑柏油路超跑漂移过弯",
+      "prompt": "Low-angle tracking shot of a matte silver sports car drifting around a wet mountain hairpin turn at twilight; spinning wheels with realistic motion blur, white tire smoke billowing, water spray kicking off rear tires, rigid metallic bodywork.",
+      "eval_focus": [
+        "wheel_rotation",
+        "car_rigidity",
+        "water_spray"
+      ]
+    },
+    {
+      "id": "bench_09",
+      "category": "action_martial_arts",
+      "title": "跑酷跨跃落地缓冲",
+      "prompt": "120fps tracking shot of a parkour athlete leaping forward from a concrete ledge onto a lower rooftop, bending knees smoothly on impact to absorb momentum and rolling forward cleanly, crisp daylight shadows.",
+      "eval_focus": [
+        "limb_continuity",
+        "impact_physics",
+        "ground_contact"
+      ]
+    },
+    {
+      "id": "bench_10",
+      "category": "complex_camera_motion",
+      "title": "希区柯克变焦走廊（Dolly Zoom）",
+      "prompt": "Classic Hitchcock vertigo dolly-zoom shot down a dimly lit vintage hotel corridor; a shocked man in a trench coat stands centered while the background hallway stretches dramatically behind him, warm wall sconces.",
+      "eval_focus": [
+        "dolly_zoom_accuracy",
+        "perspective_shift",
+        "subject_size_lock"
+      ]
+    },
+    {
+      "id": "bench_11",
+      "category": "complex_camera_motion",
+      "title": "180° 环绕摇臂升镜",
+      "prompt": "Smooth 180-degree orbital crane shot rising slowly around a solo violinist playing in the center of a grand sunlit abandoned cathedral; stone pillars pass in parallax foreground, dust beams illuminating the space.",
+      "eval_focus": [
+        "3d_parallax",
+        "spatial_consistency",
+        "instrument_integrity"
+      ]
+    },
+    {
+      "id": "bench_12",
+      "category": "complex_camera_motion",
+      "title": "FPV 穿越机低空穿峡谷瀑布",
+      "prompt": "Smooth continuous FPV drone shot skimming low over a turquoise river inside a dramatic red rock canyon, banking gently right and soaring past a misty waterfall into golden sunlight, crisp motion blur.",
+      "eval_focus": [
+        "continuous_trajectory",
+        "no_warping",
+        "landscape_coherence"
+      ]
+    },
+    {
+      "id": "bench_13",
+      "category": "multi_character_interaction",
+      "title": "咖啡馆双人正反打过肩构图",
+      "prompt": "Over-the-shoulder two-shot in a cozy rainy cafe: a bearded man in a brown leather jacket on frame left slides a brass key across the wooden table toward a woman with short black bob hair in a cream sweater on frame right.",
+      "eval_focus": [
+        "no_face_bleeding",
+        "prop_transfer",
+        "spatial_order"
+      ]
+    },
+    {
+      "id": "bench_14",
+      "category": "multi_character_interaction",
+      "title": "厨房三人协同备餐全景",
+      "prompt": "Static wide 28mm shot of a bustling restaurant kitchen: a tall chef in white on the left tosses flames in a wok, a female sous-chef in center plates herbs carefully, and a dishwasher on the right carries a stack of plates; clean spatial separation.",
+      "eval_focus": [
+        "three_distinct_subjects",
+        "simultaneous_actions",
+        "spatial_stability"
+      ]
+    },
+    {
+      "id": "bench_15",
+      "category": "multi_character_interaction",
+      "title": "亲子公园牵手慢走",
+      "prompt": "3/4 front tracking shot of a young father in a navy coat walking hand-in-hand with his 5-year-old daughter in a yellow raincoat along an autumn park path covered in fallen maple leaves, golden afternoon backlight.",
+      "eval_focus": [
+        "hand_holding_contact",
+        "scale_proportion",
+        "natural_gait"
+      ]
+    },
+    {
+      "id": "bench_16",
+      "category": "low_key_night_lighting",
+      "title": "香港雨夜巷口霓虹青绿美学",
+      "prompt": "Anamorphic 2.39:1 night shot of a rain-slicked Hong Kong back alley; a man in a damp dark suit lights a match under a glowing emerald shop sign, warm amber matchlight illuminating his face against cool cyan wet asphalt reflections.",
+      "eval_focus": [
+        "dark_shadow_cleanliness",
+        "practical_light_response",
+        "anamorphic_bokeh"
+      ]
+    },
+    {
+      "id": "bench_17",
+      "category": "low_key_night_lighting",
+      "title": "烛光巴洛克室内餐桌",
+      "prompt": "Candlelit 17th-century wooden dining room at night; warm flickering beeswax candles cast dancing chiaroscuro light across pewter goblets, bread, and a scholar turning parchment pages, no modern light sources.",
+      "eval_focus": [
+        "flickering_light_propagation",
+        "no_color_banding",
+        "period_accuracy"
+      ]
+    },
+    {
+      "id": "bench_18",
+      "category": "low_key_night_lighting",
+      "title": "深夜车内前挡风玻璃雨刷光影",
+      "prompt": "Interior car shot at night during heavy rain; windshield wipers sweep rhythmically across the glass as passing red brake lights and white headlights streak across the driver's focused face.",
+      "eval_focus": [
+        "wiper_rain_sync",
+        "moving_light_reflections",
+        "interior_stability"
+      ]
+    },
+    {
+      "id": "bench_19",
+      "category": "text_and_signage",
+      "title": "霓虹灯牌英文精准渲染",
+      "prompt": "Static slow push-in on a vintage diner storefront at dusk with a glowing red neon sign clearly reading 'OPEN 24 HOURS', light rain glistening on the brick wall, zero letter flickering.",
+      "eval_focus": [
+        "text_accuracy",
+        "temporal_text_stability"
+      ]
+    },
+    {
+      "id": "bench_20",
+      "category": "text_and_signage",
+      "title": "中式古风茶馆木匾文字",
+      "prompt": "Medium static shot of a traditional wooden teahouse entrance in Suzhou during gentle morning mist; a carved dark wood plaque above the doorway clearly displays the golden Chinese characters '听雨茶社', red lanterns swaying softly.",
+      "eval_focus": [
+        "chinese_text_legibility",
+        "cultural_authenticity"
+      ]
+    },
+    {
+      "id": "bench_21",
+      "category": "text_and_signage",
+      "title": "科幻全息控制台数据界面",
+      "prompt": "Close-up of a sleek glass spaceship cockpit console displaying crisp glowing blue orbital trajectory graphics and stable numeric readouts as a gloved finger taps one glowing button.",
+      "eval_focus": [
+        "ui_stability",
+        "finger_contact",
+        "no_gibberish_flicker"
+      ]
+    },
+    {
+      "id": "bench_22",
+      "category": "stylized_and_stopmotion",
+      "title": "90 年代赛璐璐日漫机甲起飞",
+      "prompt": "1990s hand-drawn cel-shaded Japanese OVA anime style, 12fps limited animation feel; a giant weathered mecha launches from an underground Tokyo hangar amid dramatic hand-painted smoke plumes and flashing orange warning lights.",
+      "eval_focus": [
+        "cel_shading_purity",
+        "no_3d_plastic",
+        "mecha_structure"
+      ]
+    },
+    {
+      "id": "bench_23",
+      "category": "stylized_and_stopmotion",
+      "title": "手工指纹黏土定格动画",
+      "prompt": "Stop-motion handmade plasticine clay animation at 12fps with visible thumbprints and matte texture; a tiny clay fox wearing a knitted wool scarf pours tea for a clay hedgehog at a miniature mossy tree stump table.",
+      "eval_focus": [
+        "clay_texture_lock",
+        "stopmotion_cadence",
+        "miniature_dof"
+      ]
+    },
+    {
+      "id": "bench_24",
+      "category": "stylized_and_stopmotion",
+      "title": "水墨丹青动态山水卷轴",
+      "prompt": "Traditional Chinese ink-wash painting come to life on textured xuan paper; black ink washes bloom softly into misty mountain peaks while a lone red-crowned crane glides smoothly across the negative space.",
+      "eval_focus": [
+        "ink_diffusion_aesthetic",
+        "paper_texture_consistency"
+      ]
+    },
+    {
+      "id": "bench_25",
+      "category": "temporal_order_and_causality",
+      "title": "三步连续动作时序理解",
+      "prompt": "Medium shot of a woman at a sunlit kitchen counter: first she picks up a silver spoon, then stirs a white ceramic teacup twice, and finally looks up toward the window with a calm smile.",
+      "eval_focus": [
+        "action_sequence_order",
+        "prop_preservation"
+      ]
+    },
+    {
+      "id": "bench_26",
+      "category": "temporal_order_and_causality",
+      "title": "热力学状态变化（冰块融化/起雾）",
+      "prompt": "Macro timelapse of a clear ice cube resting on a warm dark slate stone; the ice gradually melts from sharp edges into a glistening spreading puddle of water reflecting warm studio light.",
+      "eval_focus": [
+        "thermotics",
+        "volume_conservation",
+        "smooth_transition"
+      ]
+    },
+    {
+      "id": "bench_27",
+      "category": "temporal_order_and_causality",
+      "title": "灯光开关引发全屋明暗因果",
+      "prompt": "Static wide shot of a dim evening living room; a man enters from the right and flips a wall switch, instantly turning on a warm floor lamp that illuminates the sofa, curtains, and bookshelves accurately.",
+      "eval_focus": [
+        "lighting_causality",
+        "instant_exposure_shift"
+      ]
+    },
+    {
+      "id": "bench_28",
+      "category": "commercial_and_dialogue",
+      "title": "高定香水瓶微距商业广告",
+      "prompt": "Luxury commercial macro shot of a faceted crystal perfume bottle resting on black obsidian stone; a single golden mist spritz arcs gracefully in slow motion while soft studio rim lighting reveals crisp glass caustics.",
+      "eval_focus": [
+        "glass_refraction",
+        "luxury_lighting",
+        "label_stability"
+      ]
+    },
+    {
+      "id": "bench_29",
+      "category": "commercial_and_dialogue",
+      "title": "自然光室内中英文对白口型测试",
+      "prompt": "Medium close-up of a friendly tech founder in a bright minimalist glass office speaking directly to camera with natural hand gestures and clear lip articulation: 'Welcome to the future of independent cinema.' Soft natural window daylight.",
+      "eval_focus": [
+        "lip_articulation",
+        "hand_gesture_naturalness",
+        "audio_clarity"
+      ]
+    },
+    {
+      "id": "bench_30",
+      "category": "commercial_and_dialogue",
+      "title": "城市日出到日落 24h 建筑延时",
+      "prompt": "Locked-off architectural timelapse of a Nordic glass-and-timber lakeside villa transitioning smoothly from misty blue dawn to bright midday sun, golden sunset reflections on the lake, and warm glowing interior lights at twilight.",
+      "eval_focus": [
+        "building_geometry_lock",
+        "smooth_lighting_progression",
+        "water_reflection"
+      ]
+    },
+    {
+      "id": "bench_31",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "首帧写实人像微转头保真测试",
+      "prompt": "From provided keyframe portrait, the woman slowly turns her head 35 degrees to the right, blinks naturally, and shifts her gaze toward the sunlit window while preserving exact facial identity and earrings.",
+      "eval_focus": [
+        "id_retention",
+        "first_frame_color_match",
+        "no_frame2_drop"
+      ]
+    },
+    {
+      "id": "bench_32",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "古装三视图角色提灯夜行",
+      "prompt": "From provided hanfu character keyframe, the young woman walks gently forward along a misty wooden corridor holding a glowing paper lantern, silk sleeves swaying naturally without morphing embroidery.",
+      "eval_focus": [
+        "costume_stability",
+        "lantern_light_propagation",
+        "face_lock"
+      ]
+    },
+    {
+      "id": "bench_33",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "商业护肤品瓶身零畸变旋转",
+      "prompt": "From provided product studio photo, slow 30-degree orbital camera push around the frosted glass serum bottle on wet marble; typography on label remains 100% crisp and stationary while soft caustic light glides across glass.",
+      "eval_focus": [
+        "label_zero_distortion",
+        "glass_caustics",
+        "smooth_orbit"
+      ]
+    },
+    {
+      "id": "bench_34",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "建筑设计效果图转微风实景漫游",
+      "prompt": "From provided architectural rendering, slow steady drone push-in toward the cantilevered concrete villa; pool water ripples gently, pine trees sway in soft breeze, building geometry stays 100% rigid.",
+      "eval_focus": [
+        "geometry_rigidity",
+        "water_foliage_life",
+        "no_hallucinated_windows"
+      ]
+    },
+    {
+      "id": "bench_35",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "2D 漫画分镜一键动态化",
+      "prompt": "From provided cel-shaded manga panel, animate dramatic wind blowing through the hero's scarf and hair with subtle camera push-in while strictly preserving crisp black ink lineart and flat 2D coloring.",
+      "eval_focus": [
+        "lineart_preservation",
+        "no_3d_drift",
+        "anime_cadence"
+      ]
+    },
+    {
+      "id": "bench_36",
+      "category": "i2v_fidelity_and_id",
+      "task": "I2V",
+      "title": "老照片单人肖像克制复活",
+      "prompt": "From provided vintage 1950s black-and-white portrait, subtle natural living portrait motion: gentle breathing, one calm blink, and a warm faint smile without warping period grain or facial bone structure.",
+      "eval_focus": [
+        "subtle_realism",
+        "grain_continuity",
+        "zero_uncanny_valley"
+      ]
+    },
+    {
+      "id": "bench_37",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "室内窗边到推开木窗见海景",
+      "prompt": "Smooth continuous dolly-in transitioning from Start Frame (dim wooden room looking at closed shutters) to End Frame (shutters pushed wide open revealing sunlit Mediterranean sea).",
+      "eval_focus": [
+        "smooth_exposure_adapt",
+        "door_hinge_physics",
+        "zero_mid_morph"
+      ]
+    },
+    {
+      "id": "bench_38",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "四季/昼夜无缝光影过渡",
+      "prompt": "Locked-off camera transitioning smoothly from Start Frame (golden autumn park bench in sunlight) to End Frame (exact same bench covered in fresh winter snow at twilight).",
+      "eval_focus": [
+        "camera_lock",
+        "natural_transition",
+        "bench_geometry_lock"
+      ]
+    },
+    {
+      "id": "bench_39",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "人物从低头沉思到抬头直视镜头",
+      "prompt": "Seamless 5-second acting beat from Start Frame (detective looking down at crime scene photo) to End Frame (detective lifting head to look fiercely straight into the 85mm lens).",
+      "eval_focus": [
+        "acting_arc",
+        "eye_line_accuracy",
+        "face_id_lock"
+      ]
+    },
+    {
+      "id": "bench_40",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "空咖啡杯注满拿铁拉花",
+      "prompt": "Continuous top-down shot from Start Frame (empty ceramic cup on oak table) to End Frame (cup filled with velvety rosetta latte art), smooth uninterrupted milk pour.",
+      "eval_focus": [
+        "fluid_continuity",
+        "cup_position_lock",
+        "foam_pattern_formation"
+      ]
+    },
+    {
+      "id": "bench_41",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "汽车从隧道暗处驶出阳光山谷",
+      "prompt": "Front hood-mounted tracking shot from Start Frame (inside dim sodium-lit concrete tunnel) to End Frame (emerging into bright sunlit alpine valley road).",
+      "eval_focus": [
+        "dynamic_range_rolloff",
+        "speed_consistency",
+        "perspective_flow"
+      ]
+    },
+    {
+      "id": "bench_42",
+      "category": "first_last_frame_flf",
+      "task": "FLF2V",
+      "title": "魔术师挥手瞬间换装（创意转场）",
+      "prompt": "Stylized cinema transition from Start Frame (magician in dark trench coat raising cloak) to End Frame (same magician in tailored white tuxedo stepping forward with identical face).",
+      "eval_focus": [
+        "face_identity_lock",
+        "clean_costume_swap",
+        "creative_timing"
+      ]
+    },
+    {
+      "id": "bench_43",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "纯中文提示词：宋代雨巷油纸伞",
+      "prompt": "纯中文电影级镜头：江南细雨中的宋代青石板古巷，身穿素青色交领襦裙的年轻女子撑着一把淡黄油纸伞缓缓走过石桥，檐角雨滴连成细线落入青苔水洼，35mm 胶片质感，柔和水墨阴天光。",
+      "eval_focus": [
+        "chinese_prompt_understanding",
+        "song_dynasty_accuracy",
+        "no_modern_artifacts"
+      ]
+    },
+    {
+      "id": "bench_44",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "纯中文提示词：川渝老火锅沸腾烟火气",
+      "prompt": "微距高速电影镜头：九宫格红油老火锅剧烈翻滚沸腾，鲜红辣椒与花椒在热油中翻涌，筷子夹起一片沾满红油的毛肚缓缓提起，热气升腾，暖色调市井夜市烟火气，浅景深。",
+      "eval_focus": [
+        "chinese_culinary_realism",
+        "boiling_physics",
+        "steam_lighting"
+      ]
+    },
+    {
+      "id": "bench_45",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "中文对白与微表情自然口型",
+      "prompt": "85mm 室内自然窗光近景，一位 30 岁中国男程序员看着镜头真诚而克制地用标准普通话说道：真正的好工具，应该让创作者专注于讲好故事。嘴型自然精准，眼神有交流感，无背景音乐。",
+      "eval_focus": [
+        "mandarin_lipsync",
+        "natural_eye_contact",
+        "clean_dry_voice"
+      ]
+    },
+    {
+      "id": "bench_46",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "民国上海雨夜电车谍战氛围",
+      "prompt": "1937年上海外滩雨夜，黑色大衣戴礼帽的男子站在老式有轨电车站台阴影里点烟，昏黄路灯穿过湿冷雨雾，远处电车叮当驶过溅起水花，复古冷青与暖琥珀撞色，2.39:1 变形宽银幕。",
+      "eval_focus": [
+        "period_shanghai_accuracy",
+        "anamorphic_bokeh",
+        "rain_lighting"
+      ]
+    },
+    {
+      "id": "bench_47",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "中式仙侠御剑穿云海史诗远景",
+      "prompt": "宏大史诗航拍镜头：白衣剑仙脚踏青铜古剑平稳御风滑行穿过翻涌的金色云海，远处悬空仙山瀑布垂落，云雾缭绕衣袂飘飞，电影级体积光，画面稳定无闪烁。",
+      "eval_focus": [
+        "xianxia_aesthetics",
+        "cloud_volumetrics",
+        "rigid_sword"
+      ]
+    },
+    {
+      "id": "bench_48",
+      "category": "chinese_prompt_and_culture",
+      "task": "T2V",
+      "title": "非遗苏绣银针穿丝微距",
+      "prompt": "微距特写：阳光斜射进古朴木窗，绣娘白皙纤细的手指捏着银针缓缓穿过绷紧的真丝缎面，拉出一缕泛着柔和光泽的翠绿蚕丝线，光尘在窗光中飘浮，极浅景深。",
+      "eval_focus": [
+        "macro_thread_physics",
+        "hand_precision",
+        "silk_sheen"
+      ]
+    },
+    {
+      "id": "bench_49",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "精确计数：桌面上 3 个红苹果与 2 个青梨",
+      "prompt": "Locked-off overhead still-life shot of a rustic wooden table holding strictly three red apples on the left and two green pears on the right; a hand enters from frame bottom and picks up one red apple cleanly.",
+      "eval_focus": [
+        "object_numeracy",
+        "spatial_left_right",
+        "conservation_after_pickup"
+      ]
+    },
+    {
+      "id": "bench_50",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "牛顿摆金属球动量守恒",
+      "prompt": "Clean studio side-view of a polished steel Newton's cradle on a dark desk; one outer steel ball swings down, strikes the stationary middle balls, and transfers momentum strictly to the opposite single end ball.",
+      "eval_focus": [
+        "momentum_conservation",
+        "rigid_sphere_collision",
+        "string_rigidity"
+      ]
+    },
+    {
+      "id": "bench_51",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "三棱镜白光色散彩虹光学",
+      "prompt": "Dark studio macro shot: a crisp narrow beam of pure white light enters a triangular glass prism from frame left and refracts into a clean spectrum rainbow band exiting toward frame right on black velvet.",
+      "eval_focus": [
+        "optical_refraction",
+        "spectrum_order",
+        "beam_straightness"
+      ]
+    },
+    {
+      "id": "bench_52",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "羽毛与铁球空气下落对比",
+      "prompt": "Side-view laboratory shot against clean grid wall: a heavy matte iron ball drops straight down fast while a delicate white goose feather flutters slowly side-to-side through the air.",
+      "eval_focus": [
+        "air_resistance_contrast",
+        "dual_object_physics",
+        "stable_background"
+      ]
+    },
+    {
+      "id": "bench_53",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "水滴落入平静墨水池皇冠飞溅",
+      "prompt": "1000fps ultra-slow-motion macro shot of a single glossy black ink drop hitting the center of a calm white milk surface, forming a symmetrical rising crown splash and concentric ripples.",
+      "eval_focus": [
+        "radial_symmetry",
+        "surface_tension",
+        "high_speed_clarity"
+      ]
+    },
+    {
+      "id": "bench_54",
+      "category": "extreme_physics_and_counting",
+      "task": "T2V",
+      "title": "镜面反射精确同步测试",
+      "prompt": "Over-the-shoulder shot of a ballerina adjusting a red ribbon on her left wrist in front of a clean studio wall mirror; her mirror reflection accurately matches her raised arm and ribbon in real time.",
+      "eval_focus": [
+        "mirror_chirality",
+        "temporal_sync",
+        "no_reflection_drift"
+      ]
+    },
+    {
+      "id": "bench_55",
+      "category": "extreme_lighting_and_blocking",
+      "task": "T2V",
+      "title": "伦勃朗单光源暗调肖像推镜",
+      "prompt": "Ultra-slow 85mm push-in on an elderly cellist in a pitch-dark concert hall, classic Rembrandt 45-degree warm key light carving a luminous triangle on his shadowed cheek, rich clean blacks with zero noise banding.",
+      "eval_focus": [
+        "rembrandt_lighting",
+        "clean_dark_blacks",
+        "slow_push_stability"
+      ]
+    },
+    {
+      "id": "bench_56",
+      "category": "extreme_lighting_and_blocking",
+      "task": "T2V",
+      "title": "百叶窗硬光黑色电影侦探抽烟",
+      "prompt": "High-contrast 1940s black-and-white film noir medium shot: crisp venetian blind shadow stripes cast diagonally across a private eye's face and desk as curling cigarette smoke rises lazily through shafts of light.",
+      "eval_focus": [
+        "hard_shadow_stability",
+        "smoke_volumetrics",
+        "monochrome_contrast"
+      ]
+    },
+    {
+      "id": "bench_57",
+      "category": "extreme_lighting_and_blocking",
+      "task": "T2V",
+      "title": "前后景人物交叉走位不穿模",
+      "prompt": "Static 35mm wide shot of a minimalist art gallery: a woman in a bright yellow coat walks steadily from left to right in the foreground, passing cleanly in front of a man in a dark grey suit walking right to left in the midground.",
+      "eval_focus": [
+        "occlusion_order",
+        "no_person_merging",
+        "identity_preservation_after_pass"
+      ]
+    },
+    {
+      "id": "bench_58",
+      "category": "extreme_lighting_and_blocking",
+      "task": "T2V",
+      "title": "焦点转移（Rack Focus）前景到后景",
+      "prompt": "50mm f/1.4 cinema shot inside a sunlit library: focus starts razor-sharp on a brass pocket watch on the foreground desk, then smoothly racks focus to a mysterious woman watching from between bookshelves in the background.",
+      "eval_focus": [
+        "rack_focus_execution",
+        "bokeh_realism",
+        "static_camera"
+      ]
+    },
+    {
+      "id": "bench_59",
+      "category": "extreme_lighting_and_blocking",
+      "task": "V2V",
+      "title": "3D 白模结构保持风格化重绘测试",
+      "prompt": "Photorealistic cyberpunk rain-drenched Tokyo street strictly following 3D greybox depth geometry: wet reflective asphalt, glowing muted amber and cyan shopfronts, cinematic 28mm anamorphic lens, zero structural drift.",
+      "eval_focus": [
+        "depth_adherence",
+        "temporal_stability",
+        "cinematic_relighting"
+      ]
+    },
+    {
+      "id": "bench_60",
+      "category": "extreme_lighting_and_blocking",
+      "task": "T2V",
+      "title": "竖屏 9:16 霸总短剧强冲突反转近景",
+      "prompt": "Vertical 9:16 short drama medium close-up in a sleek glass penthouse office at twilight: a sharply dressed CEO turns swiftly toward the camera with a cold smirk as he sets a signed contract down on the desk, crisp commercial lighting, bottom 15% clean for subtitles.",
+      "eval_focus": [
+        "vertical_9_16_framing",
+        "subtitle_safe_zone",
+        "drama_hook_acting"
+      ]
+    }
+  ]
+}

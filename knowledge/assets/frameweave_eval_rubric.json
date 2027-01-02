@@ -1,0 +1,119 @@
+{
+  "standard_name": "FrameWeave Enterprise AI Video Evaluation Standard (FW-VES v1.0)",
+  "version": "1.0.0",
+  "total_scale": 100,
+  "layer_weights": {
+    "layer_1_objective_metrics": 0.35,
+    "layer_2_vlm_judge": 0.25,
+    "layer_3_human_director_blind_test": 0.4
+  },
+  "production_thresholds": {
+    "commercial_hero_grade": 85,
+    "short_drama_production_pass": 75,
+    "social_draft_acceptable": 65,
+    "reject_and_reroll_below": 65
+  },
+  "hard_veto_gates": [
+    {
+      "id": "veto_face_drift",
+      "name": "主角跨镜串脸/面部崩坏",
+      "rule": "human_identity_score < 2.0 (1-5 scale) OR arcface_cosine < 0.45",
+      "action": "FAIL_IMMEDIATE_REROLL"
+    },
+    {
+      "id": "veto_anatomy_horror",
+      "name": "严重多指多肢/骨骼扭曲",
+      "rule": "human_anatomy_score < 2.0 (1-5 scale)",
+      "action": "FAIL_IMMEDIATE_REROLL"
+    },
+    {
+      "id": "veto_physics_break",
+      "name": "严重穿模/违背重力悬浮",
+      "rule": "physics_plausibility_score < 2.0 (1-5 scale)",
+      "action": "FAIL_IMMEDIATE_REROLL"
+    },
+    {
+      "id": "veto_lipsync_drift",
+      "name": "对白镜头口型明显错位",
+      "rule": "lipsync_av_offset_ms > 120 (when dialogue_present=true)",
+      "action": "FAIL_SEND_TO_LATENTSYNC"
+    }
+  ],
+  "layer_1_objective_subweights": {
+    "subject_consistency": 0.2,
+    "background_consistency": 0.12,
+    "temporal_flickering": 0.18,
+    "motion_smoothness": 0.15,
+    "dynamic_degree": 0.1,
+    "aesthetic_quality": 0.12,
+    "imaging_quality": 0.13
+  },
+  "layer_2_vlm_subweights": {
+    "prompt_and_camera_adherence": 0.3,
+    "physics_and_commonsense": 0.25,
+    "human_anatomy_and_clothing": 0.25,
+    "multi_object_and_spatial_order": 0.2
+  },
+  "layer_3_human_director_rubric_1_to_5": [
+    {
+      "id": "narrative_and_acting",
+      "zh": "表演微表情与叙事传达",
+      "weight": 0.25,
+      "anchors": {
+        "1": "表情僵硬如蜡像，眼神空洞，完全无法传达剧本情绪",
+        "2": "有基础动作但情绪断层，微表情生硬或出现恐怖谷感",
+        "3": "情绪基本准确，适合过场镜头，但缺乏表演层次",
+        "4": "眼神、停顿与肢体语言自然，达到网剧/商业短剧上线标准",
+        "5": "电影级自然表演，含细微呼吸与情绪转折，观众无法察觉 AI 痕迹"
+      }
+    },
+    {
+      "id": "identity_and_continuity",
+      "zh": "跨镜头角色/服装/场景连贯性",
+      "weight": 0.25,
+      "anchors": {
+        "1": "单镜头内即发生换脸、服装突变或背景瞬间切换",
+        "2": "同镜头尚可，切镜后人物五官或服饰明显漂移",
+        "3": "主角辨识度保持约 80%，次要配饰或光影略有波动",
+        "4": "多镜头正反打下人物、服饰、空间轴线高度一致",
+        "5": "全剧集级资产锁定，换景/换光后五官骨相与道具 100% 连续"
+      }
+    },
+    {
+      "id": "cinematography_and_lighting",
+      "zh": "镜头语言、焦段光影与胶片质感",
+      "weight": 0.2,
+      "anchors": {
+        "1": "严重过曝/塑料磨皮/AI 油腻感，运镜失控眩晕",
+        "2": "构图平庸，机位指令响应不足一半",
+        "3": "构图与布光合格，具备基础商业成片质感",
+        "4": "准确执行推拉摇移与焦段景深，光比层次与色温统一",
+        "5": "大师级视听美学，光学焦外/自然颗粒/实用光源浑然一体"
+      }
+    },
+    {
+      "id": "physics_and_anatomy",
+      "zh": "物理规律、手部细节与交互真实度",
+      "weight": 0.2,
+      "anchors": {
+        "1": "明显多指断指、物体凭空消失、液体/重力完全错乱",
+        "2": "细看有穿模、手指粘连或步伐滑步",
+        "3": "常规中远景无明显穿帮，偶有微小边缘瑕疵",
+        "4": "拿取物品、布料垂坠、液体飞溅与碰撞反馈符合常识",
+        "5": "复杂交互（打斗、倒水、特写手指）物理完全可信"
+      }
+    },
+    {
+      "id": "audio_sync_and_pacing",
+      "zh": "音画同步与剪辑可用度",
+      "weight": 0.1,
+      "anchors": {
+        "1": "口型与语音完全脱节或起幅废帧超过 50%",
+        "2": "需要大量手动裁剪/补帧/重跑口型才勉强可用",
+        "3": "裁掉头尾 0.5 秒后可直接进入粗剪时间线",
+        "4": "口型精准、节奏干净，直接进入精剪与调色",
+        "5": "自带精准原生环境音/对白同步，零返工直出成片"
+      }
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0.0",
+  "title": "AI 影视提示词 45 组「自杀式反例 ↔ 工业级避坑正例」对照库",
+  "generated_at": "2027-01-01",
+  "total_pairs": 45,
+  "categories": [
+    "否定词反噬",
+    "多动作过载",
+    "运镜冲突",
+    "AI味词堆砌",
+    "空间与多人串脸",
+    "文字与精密道具陷阱",
+    "表演与口型反例",
+    "合规与风控反例",
+    "技术参数反例"
+  ],
+  "pairs": [
+    {
+      "id": "PA-01",
+      "category": "否定词反噬",
+      "antipattern_name": "正向提示词里写“不要戴眼镜”反而必画出眼镜",
+      "bad_prompt": "A portrait of a young Chinese detective in an office, no glasses, without beard, don't look at camera.",
+      "good_prompt": "Medium close-up of a clean-shaven young Chinese detective with bare eyes looking off-camera to the right in a dim office, 50mm lens.",
+      "why_it_fails": "扩散模型文本编码器按词袋语义激活特征，写“no glasses / without beard”反而把 glasses 和 beard 的视觉向量注入了潜空间（尤其在 Flux/Runway/Sora 中必反噬）。改用正向状态词（bare eyes, clean-shaven, looking off-camera）。"
+    },
+    {
+      "id": "PA-02",
+      "category": "否定词反噬",
+      "antipattern_name": "写“街上没有行人没有车”反招出满街人群",
+      "bad_prompt": "Rainy Tokyo alley at night, no people, no cars, no text on signs.",
+      "good_prompt": "Deserted empty rainy Tokyo alley at night, wet cobblestones reflecting soft warm lantern light, blank weathered wooden storefronts.",
+      "why_it_fails": "people / cars / text 被强激活；改用 deserted empty、blank weathered 等正向空旷视觉词，零激活多余物体。"
+    },
+    {
+      "id": "PA-03",
+      "category": "否定词反噬",
+      "antipattern_name": "写“不要模糊不要噪点”导致出塑料过锐假图",
+      "bad_prompt": "Cinematic portrait, not blurry, no noise, no imperfections, ultra sharp.",
+      "good_prompt": "Crisp focus on her eyes, 85mm lens at f/4, natural unretouched skin texture, subtle 35mm Kodak Vision3 film grain, balanced natural contrast.",
+      "why_it_fails": "既触发负向词反噬，又把模型推向商业美颜塑料磨皮；用光学对焦与真实胶片质感描述替代。"
+    },
+    {
+      "id": "PA-04",
+      "category": "否定词反噬",
+      "antipattern_name": "视频提示词写“不要闪切不要变形”不如锁死连续单镜语法",
+      "bad_prompt": "He walks across the room, don't cut, no morphing, don't change his face.",
+      "good_prompt": "Single continuous unbroken medium tracking shot: he takes three steady steps across the living room at a calm pace, locked facial identity, static rigid background furniture.",
+      "why_it_fails": "视频模型对 don't/no 极度迟钝，必须用“continuous unbroken shot + 单一低速物理动作 + static rigid”正向锁死时空连续性。"
+    },
+    {
+      "id": "PA-05",
+      "category": "否定词反噬",
+      "antipattern_name": "在 Flux 负向提示词框填 50 个负面词完全白费",
+      "bad_prompt": "[Flux CFG=1.0] Positive: a man drinking coffee. Negative: extra fingers, bad hands, mutated, ugly, deformed, 3d render, plastic skin...",
+      "good_prompt": "[Flux CFG=1.0, Guidance=2.4] Candid 35mm documentary photograph of a 35-year-old man holding a matte ceramic mug comfortably with natural fingers resting around the body, natural pores, overcast window light.",
+      "why_it_fails": "Flux.1 蒸馏架构真 CFG=1.0 时完全不计算 Negative Prompt 分支！必须通过降低 FluxGuidance（2.2–2.8）与正向写实摄影词规避畸形与塑料感。"
+    },
+    {
+      "id": "PA-06",
+      "category": "否定词反噬",
+      "antipattern_name": "写“不要微笑、不要开心”反而让角色咧嘴笑",
+      "bad_prompt": "Close-up of a woman sitting by the window, not smiling, not happy.",
+      "good_prompt": "Close-up of a somber woman sitting by a rain-streaked window, lips gently closed in a relaxed neutral expression, distant melancholic gaze downward.",
+      "why_it_fails": "smiling/happy 激活微笑唇部肌肉先验；直接描写精确面部肌肉状态（lips gently closed, relaxed neutral, gaze downward）。"
+    },
+    {
+      "id": "PA-07",
+      "category": "多动作过载",
+      "antipattern_name": "一条 5 秒视频塞进 5 个连续剧情动作触发硬切或融化",
+      "bad_prompt": "She opens the door, walks into the kitchen, pours coffee into a cup, sits down at the table, takes a sip, and starts crying while looking at her phone.",
+      "good_prompt": "Medium shot, static camera. Seated at the wooden kitchen table, she slowly sets her ceramic coffee mug down and lowers her gaze toward the phone on the table, her brow subtly furrowing as her eyes glisten.",
+      "why_it_fails": "5 秒视频塞入 5 步动作远超时间容量，必然诱发中途自动硬切、道具瞬移和手部穿模。严守“一镜一主动作 + 一微情绪”。"
+    },
+    {
+      "id": "PA-08",
+      "category": "多动作过载",
+      "antipattern_name": "要求角色 5 秒内完成“180° 背转正 + 说话 + 挥手”",
+      "bad_prompt": "From behind, the man turns 180 degrees to face the camera, smiles warmly, waves his hand, and starts talking.",
+      "good_prompt": "[拆两镜] Shot A: Rear three-quarter tracking shot as he pauses and begins turning his right shoulder. Shot B (from front keyframe): Front medium close-up, already facing three-quarter right, gentle closed-mouth smile, subtle nod.",
+      "why_it_fails": "背转正跨过人脸特征盲区必换脸，叠加挥手必 6 指；拆成两镜或首尾帧双锁彻底根治。"
+    },
+    {
+      "id": "PA-09",
+      "category": "多动作过载",
+      "antipattern_name": "要求 5 秒内“从狂笑瞬间变号啕大哭”导致五官融化",
+      "bad_prompt": "He laughs hysterically with his mouth wide open, then suddenly bursts into tears sobbing uncontrollably.",
+      "good_prompt": "Close-up, locked camera. His soft smile gradually fades into stillness over 3 seconds, eyes losing focus and subtly reddening as he swallows silently.",
+      "why_it_fails": "极端情绪两极翻转超出面部拓扑平滑边界；改用克制微表情渐变，情绪冲击更高级且 0 崩脸。"
+    },
+    {
+      "id": "PA-10",
+      "category": "多动作过载",
+      "antipattern_name": "双人打斗要求“互出十招拳脚兵器交锋”变四肢肉团",
+      "bad_prompt": "Two martial artists fight fiercely in the rain, exchanging rapid punches, kicks, and sword clashes for 5 seconds.",
+      "good_prompt": "Slow-motion 60fps feel, medium close-up of a single warrior in rain: he whips his rigid steel sword horizontally in one clean arc, water droplets spraying off the blade, sharp focus on his determined eyes.",
+      "why_it_fails": "高速多人近身交错必肢体融合与兵器软化；改拍单人慢动作出招特写 + 0.6s 快切剪辑，后期加速加音效打击感翻倍。"
+    },
+    {
+      "id": "PA-11",
+      "category": "多动作过载",
+      "antipattern_name": "同时写“从口袋掏出戒指 + 打开盒子 + 戴到对方手指上”",
+      "bad_prompt": "He reaches into his jacket pocket, pulls out a velvet ring box, flips it open, and slides the diamond ring onto her finger.",
+      "good_prompt": "[拆镜因果链] Close-up of his steady hands already holding an open dark velvet ring box resting on the table, softly pushing it forward two inches toward her.",
+      "why_it_fails": "掏物凭空出现 + 开盒 + 精密戴戒指连踩三个物理死穴；从“已打开稳握”起手，绕开全部穿模点。"
+    },
+    {
+      "id": "PA-12",
+      "category": "多动作过载",
+      "antipattern_name": "单镜内要求“天色从清晨瞬间变黄昏再变暴雨夜景”",
+      "bad_prompt": "A woman stands on a balcony as the sun sets, the sky turns dark night, and suddenly a heavy thunderstorm begins.",
+      "good_prompt": "Locked wide shot of a woman standing still on a balcony during consistent blue-hour dusk, faint cool breeze ruffling her coat hem, steady ambient twilight exposure throughout.",
+      "why_it_fails": "剧烈全局光照跳变必诱发严重色温闪烁与人物走脸；时间流逝靠不同光位分镜叠化剪辑完成。"
+    },
+    {
+      "id": "PA-13",
+      "category": "运镜冲突",
+      "antipattern_name": "单镜堆叠 4 种复合运镜导致背景墙体彻底扭曲坍塌",
+      "bad_prompt": "Dramatic 360-degree orbiting crane shot zooming in fast while tilting down and handheld shaking through a crowded cafe.",
+      "good_prompt": "Slow, smooth, subtle dolly-in toward the subject seated at a quiet corner cafe table, steady gimbal framing, rigid static cafe background architecture.",
+      "why_it_fails": "复合大幅运镜超出 3D 视差一致性极限；单镜严格只给 1 个低速单一维度运镜（晃动留后期加）。"
+    },
+    {
+      "id": "PA-14",
+      "category": "运镜冲突",
+      "antipattern_name": "写“剧烈手持晃动跟拍”诱发恶心果冻变形",
+      "bad_prompt": "Frantic shaky handheld camera chasing a running man down a narrow corridor, chaotic motion.",
+      "good_prompt": "Smooth stabilized tracking shot following from behind his shoulders at a steady medium distance down a dimly lit corridor, straight vertical doorframes.",
+      "why_it_fails": "AI 模拟手持晃动会把垂直墙面掰成果冻波浪；先生成绝对稳拍底片，后期达芬奇放大 106% 套真实实拍手持晃动曲线。"
+    },
+    {
+      "id": "PA-15",
+      "category": "运镜冲突",
+      "antipattern_name": "I2V 提示词写错运镜方向且违背首帧已有主体",
+      "bad_prompt": "[首帧是特写人脸] Wide aerial drone shot pulling far back to reveal the entire futuristic city skyline.",
+      "good_prompt": "[首帧是特写人脸] Very subtle slow camera push-in on her face, eyes blinking once softly, wind gently brushing loose hair strands across her cheek.",
+      "why_it_fails": "从大特写强行拉成城市航拍，首帧之外 99% 像素全靠盲造，必发生灾难性融化变形；跨大景别直接切镜！"
+    },
+    {
+      "id": "PA-16",
+      "category": "运镜冲突",
+      "antipattern_name": "焦距与景别光学打架（14mm 超广角拍唯美人像特写）",
+      "bad_prompt": "14mm ultra-wide fisheye lens extreme close-up beauty portrait of a woman, creamy shallow bokeh.",
+      "good_prompt": "85mm prime lens at f/2.8, flattering close-up portrait of a woman, natural facial proportions, soft gradual background falloff.",
+      "why_it_fails": "14mm 超广角贴脸拍人必然产生畸形大鼻子透视，且超广角物理景深极深与 creamy bokeh 矛盾；换 85mm 标准人像定焦。"
+    },
+    {
+      "id": "PA-17",
+      "category": "运镜冲突",
+      "antipattern_name": "要求“玻璃杯从桌沿摔落弹跳三次并碎成玻璃渣溅开”",
+      "bad_prompt": "A crystal wine glass falls off the table, bounces twice on the hardwood floor, shatters into hundreds of tiny shards, and red wine splashes everywhere.",
+      "good_prompt": "[拆镜] Shot A (0.6s): Close-up of a hand accidentally nudging a wine glass over the wooden table edge. Shot B (1.5s): Low-angle floor shot of already shattered glass pieces and a spreading pool of dark red wine on hardwood.",
+      "why_it_fails": "自由落体+多次反弹+破碎+流体飞溅同时踩中全部物理评测（Physics-IQ）最低分项；用蒙太奇跳过半空碰撞帧。"
+    },
+    {
+      "id": "PA-18",
+      "category": "运镜冲突",
+      "antipattern_name": "光照方向前后打架诱发多影与阴影漂移",
+      "bad_prompt": "Bright midday overhead sun, dramatic golden sunset backlight, cool moonlight rim light, and soft studio fill light in an alley.",
+      "good_prompt": "Single hard late-afternoon sunlight entering strictly from upper-left at 45 degrees, casting crisp consistent shadows to the lower-right across the dry pavement.",
+      "why_it_fails": "堆砌四种冲突光源必然导致人物无影、多影或运镜时阴影乱飘；遵循 80/20 法则只立一个清晰主光锚点。"
+    },
+    {
+      "id": "PA-19",
+      "category": "AI味词堆砌",
+      "antipattern_name": "堆砌 8K/大师级/虚幻引擎触发“塑料蜡像假脸”",
+      "bad_prompt": "8k, UHD, masterpiece, best quality, hyper-realistic, ultra detailed, unreal engine 5, ray tracing, flawless smooth skin, cinematic lighting, trending on artstation.",
+      "good_prompt": "35mm cinema film still shot on Kodak Vision3 500T, candid natural lighting, visible skin pores and subtle facial lines, muted earthy tones, authentic lived-in room, subtle natural lens softness.",
+      "why_it_fails": "8k/unreal engine/flawless skin 直接把潜空间拉向油腻 CG 塑料与网图精修簇；用真实胶片摄影与不完美细节词瞬间洗掉 AI 味。"
+    },
+    {
+      "id": "PA-20",
+      "category": "AI味词堆砌",
+      "antipattern_name": "写“epic / magical / breathtaking”凭空招出廉价发光粒子",
+      "bad_prompt": "A detective walks through a dark magical breathtaking epic cinematic misty street with glowing atmosphere.",
+      "good_prompt": "A tired detective in a wrinkled grey trench coat walks slowly along a damp quiet city street after rain, practical overhead sodium streetlight, clean realistic night air.",
+      "why_it_fails": "magical/epic/glowing 会激活游戏 CG 漂浮金粉和假光晕先验；用客观冷峻的摄影指导语言描述。"
+    },
+    {
+      "id": "PA-21",
+      "category": "AI味词堆砌",
+      "antipattern_name": "500 字散文诗堆砌导致注意力稀释、核心动作被遗忘",
+      "bad_prompt": "In the melancholic silence of an autumn afternoon that reminds him of his lost youth ten years ago in Shanghai, filled with bittersweet nostalgia and unspoken regret, he slowly realizes she is never coming back as he sits by the window...",
+      "good_prompt": "Medium close-up, 50mm lens. A 40-year-old Chinese man sits motionless beside a dusty apartment window in soft autumn afternoon light, gazing downward at a folded faded letter in his hands, shoulders slumped, slow exhale.",
+      "why_it_fails": "视频模型看不懂“十年前的青春遗憾”等抽象心理散文，长句还会稀释后段权重；严格遵循 Show, Don't Tell（只写摄影机能拍到的具体物理动作）。"
+    },
+    {
+      "id": "PA-22",
+      "category": "AI味词堆砌",
+      "antipattern_name": "写“beautiful / handsome / gorgeous”让普通角色全变千篇一律网红脸",
+      "bad_prompt": "A very handsome Chinese father and his beautiful elderly mother cooking in a kitchen.",
+      "good_prompt": "An ordinary 42-year-old Chinese man with slightly tired eyes and short messy hair, alongside his 68-year-old mother with silver-streaked tied hair and natural laugh wrinkles, cooking in a lived-in home kitchen.",
+      "why_it_fails": "handsome/beautiful 触发网红磨皮审美坍缩；用具体年龄、生活状态、骨相特征去网红化。"
+    },
+    {
+      "id": "PA-23",
+      "category": "AI味词堆砌",
+      "antipattern_name": "在 I2V 里直接照搬 T2I 的长篇静态外貌提示词导致画面微撕裂",
+      "bad_prompt": "[I2V] A 28-year-old woman with shoulder-length black hair, wearing a beige trench coat, gold necklace, standing in a rainy Parisian street with Eiffel Tower in the distance, shot on ARRI Alexa, slowly turns her head.",
+      "good_prompt": "[I2V] Static camera. She slowly turns her head slightly to the right and blinks naturally, fine rain falling softly in the background, subtle breeze moving a few strands of hair.",
+      "why_it_fails": "I2V 首帧已经像素级锁死了外貌与场景，重复描写外观极易与首帧细节打架引发重绘闪烁；I2V 提示词 90% 篇幅只写运动动词与运镜！"
+    },
+    {
+      "id": "PA-24",
+      "category": "AI味词堆砌",
+      "antipattern_name": "写“hyper-detailed intricate patterns”诱发 LTX/Wan 全屏高频沸腾",
+      "bad_prompt": "Woman wearing an ultra-intricate finely embroidered striped lace dress standing in front of a hyper-detailed brick wall and metal fence.",
+      "good_prompt": "Woman wearing a solid matte forest-green linen dress standing against a softly out-of-focus plaster wall, smooth natural fabric folds.",
+      "why_it_fails": "密集刺绣+条纹+蕾丝+砖墙+铁栅栏全部是视频潜空间摩尔纹与纹理沸腾的终极引爆器；服化道与背景主动做纯色大色块减法。"
+    },
+    {
+      "id": "PA-25",
+      "category": "空间与多人串脸",
+      "antipattern_name": "双人同框不区分左右站位与衣色导致特征互换串脸",
+      "bad_prompt": "Two young men in dark suits talking and shaking hands in an office.",
+      "good_prompt": "Two men seated across a conference table with clear separation: on the left, a tall 40-year-old man in a navy wool sweater; on the right, a 28-year-old man in a light grey shirt, hands resting calmly on the table.",
+      "why_it_fails": "同性别同年龄同深色西装+握手近距接触，Cross-Attention 100% 串脸且握手粘连；拉开间距、强对比衣色、清晰标注左右分区。"
+    },
+    {
+      "id": "PA-26",
+      "category": "空间与多人串脸",
+      "antipattern_name": "正反打不写视线朝向导致 180° 越轴（两人同向看空气）",
+      "bad_prompt": "Shot 1: Close-up of a woman talking. Shot 2: Close-up of a man listening.",
+      "good_prompt": "Shot 1: Medium close-up of the woman positioned on the left third, facing and looking off-camera toward screen-right. Shot 2: Matching reverse medium close-up of the man positioned on the right third, facing and looking off-camera toward screen-left.",
+      "why_it_fails": "不指定画内站位与视线方向，AI 默认两镜全居中向右看，剪在一起彻底越轴；写死 screen-left / screen-right 轴线坐标。"
+    },
+    {
+      "id": "PA-27",
+      "category": "空间与多人串脸",
+      "antipattern_name": "2.39:1 超宽幅不锁单主体位置导致左右长出双胞胎克隆人",
+      "bad_prompt": "2.39:1 wide cinema shot of a lone astronaut walking on Mars.",
+      "good_prompt": "2.39:1 wide cinema shot: a single solitary astronaut positioned strictly on the far left third, vast empty rust-red Martian plain stretching across the right two-thirds, minimalist negative space.",
+      "why_it_fails": "超宽幅横跨过多注意力块，未锚定单主体坐标极易在画面另一侧复制出第二个宇航员。"
+    },
+    {
+      "id": "PA-28",
+      "category": "空间与多人串脸",
+      "antipattern_name": "竖屏 9:16 照搬横屏双人并排站立导致半脸被切",
+      "bad_prompt": "9:16 vertical shot, a couple standing side by side holding hands looking at the sunset wide beach.",
+      "good_prompt": "9:16 vertical framing: depth-staged couple composition, man in soft blurred foreground lower-left over-the-shoulder, woman clearly focused in upper-middle safe zone looking toward him, warm sunset sky above.",
+      "why_it_fails": "9:16 水平极窄，并排站必切肩切脸或强行挤压融化；改纵深前后站位并锁定移动端安全区。"
+    },
+    {
+      "id": "PA-29",
+      "category": "空间与多人串脸",
+      "antipattern_name": "写“人物从画面左侧走入并走到右侧走出”引发边缘畸形",
+      "bad_prompt": "Static shot of an empty hallway, a man enters from the left edge, walks across, and exits the right edge.",
+      "good_prompt": "Medium tracking shot starting with the man already clearly centered in frame, walking calmly forward down the hallway at a steady pace.",
+      "why_it_fails": "画框外无首帧像素先验，新入画人物极易孵化成畸形怪胎；让核心主体首帧即位于画面安全区内。"
+    },
+    {
+      "id": "PA-30",
+      "category": "空间与多人串脸",
+      "antipattern_name": "同框配角不写反应状态导致“主角哭、配角笑”",
+      "bad_prompt": "In a hospital hallway, a woman breaks down crying while her husband stands beside her.",
+      "good_prompt": "In a dim hospital hallway, the woman covers her mouth with glistening eyes while her husband standing beside her looks down solemnly with a furrowed brow and places a gentle hand on her shoulder.",
+      "why_it_fails": "不写配角表情，配角会按默认中性/微笑先验自由发挥；凡同框 2 人以上必逐一锁定各自情绪状态。"
+    },
+    {
+      "id": "PA-31",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "让 AI 直接在手机屏幕上生成清晰微信聊天记录",
+      "bad_prompt": "Close-up of a smartphone screen showing a WeChat message saying '明天早上九点老地方见，别迟到' with battery icon and keyboard.",
+      "good_prompt": "Close-up of a hand holding a modern smartphone with a clean solid dark-grey matte screen (for post-production screen replacement), subtle soft reflection at top glass corner, locked camera.",
+      "why_it_fails": "AI 生成小号中文 UI 必成外星乱码；留纯净暗屏/绿屏，后期 AE 用 Planar Tracker 贴 Figma 做的 100% 真实界面。"
+    },
+    {
+      "id": "PA-32",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "让 AI 旋转展示带复杂中文包装和 Logo 的甲方商业产品",
+      "bad_prompt": "360-degree spinning product video of a skincare bottle with Chinese brand name and ingredients list clearly readable.",
+      "good_prompt": "[基于实拍产品母图 I2V] Locked front angle of the skincare bottle standing completely stationary on a wet dark stone plinth, subtle shimmering water ripples and soft warm sunlight caustic reflections gliding gently across the background.",
+      "why_it_fails": "瓶身旋转 2 秒 Logo 必然扭曲遭甲方拒收；保持产品主体绝对静止，让周围光影、水波或环境动起来。"
+    },
+    {
+      "id": "PA-33",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "让主角对着大镜子整理衣领并做复杂手势",
+      "bad_prompt": "A man stands in front of a large bathroom mirror adjusting his tie while his reflection smiles back and winks.",
+      "good_prompt": "[正反打替代] Direct front medium close-up shot from the mirror's perspective (no mirror frame visible), subtle cool bathroom light as he gazes steadily slightly off-lens and slowly straightens his collar.",
+      "why_it_fails": "镜中反射与主体动作必不同步甚至穿不同衣服；直接从镜子机位正拍，电影感更强且 0 穿帮。"
+    },
+    {
+      "id": "PA-34",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "让角色大口吃面条或用筷子夹菜送进嘴里",
+      "bad_prompt": "Close-up of a happy woman picking up long steaming noodles with chopsticks and slurping them into her mouth.",
+      "good_prompt": "Warm medium close-up of a smiling woman seated behind a steaming bowl of noodles, gently leaning slightly forward to enjoy the rising savory aroma, hands resting naturally beside the bowl.",
+      "why_it_fails": "面条进嘴是 AI 恐怖谷第一重灾区（面条钻鼻孔/凭空消失）；拍闻香/微笑前摇 + 热气特写。"
+    },
+    {
+      "id": "PA-35",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "让 AI 直接把科幻全息 HUD 数据界面画在人物脸上",
+      "bad_prompt": "Sci-fi pilot surrounded by dozens of floating glowing blue holographic charts, maps, and numbers reflecting on his face.",
+      "good_prompt": "Medium close-up of a sci-fi pilot in a dark cockpit, subtle cool cyan practical light illuminating his face from off-camera front, he raises his right hand slightly in a calm subtle gesture against a clean dark background.",
+      "why_it_fails": "AI 画的 HUD 全是乱码涂鸦还糊脸；生成干净带蓝色面光的底片，后期 AE 叠矢量 FUI 透明通道直接漫威级！"
+    },
+    {
+      "id": "PA-36",
+      "category": "文字与精密道具陷阱",
+      "antipattern_name": "古装戏不写汉服形制且拍繁复长兵器拔剑出鞘",
+      "bad_prompt": "Ancient Chinese swordsman pulling a long ornate dragon sword out of a narrow scabbard, wearing flowing multilayer embroidered robes.",
+      "good_prompt": "Ancient Chinese swordsman in clean matte dark-indigo right-over-left collar robe (youren), already holding a straight rigid steel sword steady at chest height in a bamboo mist forest, subtle wind moving hem.",
+      "why_it_fails": "不写右衽易画成丧服左衽，拔剑必长度变形穿模，多层繁复刺绣必闪烁；直接已出鞘持稳 + 简洁右衽。"
+    },
+    {
+      "id": "PA-37",
+      "category": "表演与口型反例",
+      "antipattern_name": "要求角色“侧脸 60° 边低头走边慷慨激昂念 40 字中文台词”",
+      "bad_prompt": "Side profile tracking shot of a man walking fast with head lowered, passionately delivering a long Chinese speech.",
+      "good_prompt": "Front three-quarter medium close-up, seated calmly, face well-lit and completely unobstructed, speaking one concise 12-character Chinese line at a measured pace with subtle eyebrow emphasis.",
+      "why_it_fails": "侧脸+低头+快走+超长台词四重叠加必致口型彻底崩坏；对白镜锁正面至 30°、短句慢语速。"
+    },
+    {
+      "id": "PA-38",
+      "category": "表演与口型反例",
+      "antipattern_name": "写“happy smiling man talking”招出牙膏广告油腻假笑",
+      "bad_prompt": "A happy smiling businessman talking enthusiastically with big hand gestures.",
+      "good_prompt": "Understated naturalistic A24 indie film realism: a 38-year-old man in an unbuttoned shirt speaking calmly with a slight warm crinkle around his eyes, relaxed posture, minimal subtle gestures.",
+      "why_it_fails": "happy smiling + talking enthusiastically 触发商业图库广告模特浮夸表演先验；用克制独立电影美学词压住表演幅度。"
+    },
+    {
+      "id": "PA-39",
+      "category": "表演与口型反例",
+      "antipattern_name": "写“暴雨倾盆”却忘了写人物头发和衣服已被淋湿",
+      "bad_prompt": "A man stands in heavy pouring rain on a city street at night.",
+      "good_prompt": "A man stands in heavy night rain, drenched dark hair plastered to his forehead, darkened water-soaked shoulders on his wool coat, glistening wet pavement with countless raindrop ripples in puddles.",
+      "why_it_fails": "只写下雨不写干湿结果，AI 必产出干爽头发+贴图假雨丝的严重物理穿帮。"
+    },
+    {
+      "id": "PA-40",
+      "category": "表演与口型反例",
+      "antipattern_name": "写“在昏暗房间里开灯瞬间”导致全帧亮度剧烈闪烁",
+      "bad_prompt": "In a pitch-black room, she flips the light switch and the whole room suddenly floods with bright warm light.",
+      "good_prompt": "[拆首尾帧或后期做] Medium shot of her hand gently touching the wall switch in soft ambient dim blue twilight, steady exposure (add warm lighting jump cut or post-production flash transition on the exact click frame).",
+      "why_it_fails": "纯黑起手必生噪点鬼影，瞬间暴亮必致五官重组；利用开关声+剪辑硬切至明亮镜或后期亮度关键帧，真且零成本。"
+    },
+    {
+      "id": "PA-41",
+      "category": "合规与风控反例",
+      "antipattern_name": "商业片直接写明星名字撞脸侵权",
+      "bad_prompt": "A Chinese detective who looks like Tony Leung sitting in a dim noodle shop.",
+      "good_prompt": "An original fictional 48-year-old East Asian detective with deep-set melancholic eyes, subtle crow's feet, neatly combed dark hair with slight silver at temples, seated in a dim late-night noodle shop.",
+      "why_it_fails": "直接提真人明星触发商业平台风控拒出及肖像权“可识别性”法律侵权；改为纯原创虚构骨相特征组合。"
+    },
+    {
+      "id": "PA-42",
+      "category": "合规与风控反例",
+      "antipattern_name": "悬疑/历史剧写直白暴力血腥词触发商业 API 误杀拒出",
+      "bad_prompt": "A bleeding dead soldier lying in a pool of blood after being stabbed on a brutal battlefield.",
+      "good_prompt": "Somber historical cinema still: an exhausted soldier slumped motionless on muddy earth amid drifting battlefield smoke at dusk, darkened crimson stain on his weathered linen sleeve, overcast grey light.",
+      "why_it_fails": "bleeding/dead/blood/stabbed 必触发商业安全网关一刀切拦截；用电影化克制视觉隐喻转译，100% 过审且更有艺术张力。"
+    },
+    {
+      "id": "PA-43",
+      "category": "技术参数反例",
+      "antipattern_name": "在写实电影分镜中给 Midjourney 开高 `--stylize 750` 丢失电影感",
+      "bad_prompt": "A lonely woman drinking tea in a rainy Beijing hutong --ar 16:9 --s 750",
+      "good_prompt": "Candid 35mm cinema still of an ordinary woman sipping tea at a weathered wooden table inside a rainy Beijing hutong doorway, natural overcast light, muted tones --ar 16:9 --style raw --s 80",
+      "why_it_fails": "高 `--s 750` 会强行套用浓郁唯美插画滤镜与夸张青橙色；加 `--style raw --s 50~150` 瞬间回归真实电影摄影质感。"
+    },
+    {
+      "id": "PA-44",
+      "category": "技术参数反例",
+      "antipattern_name": "分块超分（Ultimate SD Upscale）保留人物主角提示词导致背景长满小人脸",
+      "bad_prompt": "[Tile Upscale Denoise=0.45] Prompt: A beautiful woman standing in an autumn park, smiling, detailed face.",
+      "good_prompt": "[Tile Upscale Denoise=0.22] Prompt: Natural fine 35mm film texture, crisp organic details, subtle authentic lighting.",
+      "why_it_fails": "Tile 切片把“woman, detailed face”分别喂进了天空和草地切片，必然长出诡异幽灵小脸；分块超分必清空主体名词且 Denoise <= 0.3。"
+    },
+    {
+      "id": "PA-45",
+      "category": "技术参数反例",
+      "antipattern_name": "给视频生成 AI 音乐（Suno/ACE-Step）不排人声导致 BGM 与台词打架",
+      "bad_prompt": "Emotional epic pop song with powerful female vocals and heavy drums for my short film dialogue scene.",
+      "good_prompt": "Minimalist cinematic film underscore, instrumental only, sparse warm cello and soft ambient piano pads, slow breathing tempo, strictly no vocals, no heavy percussion, leaving clear midrange space for dialogue.",
+      "why_it_fails": "带主唱人声和重鼓点的歌曲直接压死电影对白；对白配乐必须纯器乐、留出中频人声呼吸空间。"
+    }
+  ]
+}

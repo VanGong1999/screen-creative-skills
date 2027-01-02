@@ -1,0 +1,70 @@
+# ==============================================================================
+# 01_flux_character_lora_aitoolkit.yaml
+# Flux.1-dev 角色一致性 LoRA 训练配置（单卡 24GB RTX 4090 / 3090 实战版）
+# 适配框架: ostris/ai-toolkit (https://github.com/ostris/ai-toolkit)
+# 适用场景: 影视主角三视图 + 20~35 张多角度/多光影剧照微调，严格锁定骨相与五官
+# 使用方式: python run.py /path/to/01_flux_character_lora_aitoolkit.yaml
+# ==============================================================================
+job: extension
+config:
+  name: "char_linmo_flux_dev_r16"
+  process:
+    - type: sd_trainer
+      training_folder: "./output/flux_character_loras"
+      device: "cuda:0"
+      trigger_word: "ohwx_linmo"   # 稀有触发词（避免与常见英文词语义冲突）
+      network:
+        type: "lora"
+        linear: 16                 # 角色一致性黄金 Rank: 16（单人写实足够且不易过拟合背景）
+        linear_alpha: 16           # Alpha = Rank (1:1)，推理权重建议 0.75 ~ 0.90
+      save:
+        dtype: float16
+        save_every: 250            # 每 250 步保存一次，便于挑选最佳甜点步数（通常 1000~1500 步）
+        max_step_saves_to_keep: 6
+        push_to_hub: false
+      datasets:
+        - folder_path: "./datasets/char_linmo_25imgs"
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05
+          shuffle_tokens: false
+          cache_latents_to_disk: true   # 预缓存潜变量，24GB 显存必开
+          resolution: [512, 768, 1024]  # 多分辨率分桶，兼顾近景特写与全身构图
+      train:
+        batch_size: 1
+        steps: 1500                # 25~30 张图约 50~60 epoch；切忌超过 2500 步防皮肤油腻过拟合
+        gradient_accumulation_steps: 2
+        train_unet: true
+        train_text_encoder: false  # Flux 角色 LoRA 务必关闭文本编码器微调，避免破坏构图理解
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "adamw8bit"
+        lr: 1.0e-4                 # Flux + adamw8bit 角色甜点学习率
+        lr_scheduler: "cosine_with_restarts"
+        lr_warmup_steps: 100
+        timestep_type: "sigmoid"
+        dtype: bf16
+        ema_config:
+          use_ema: true
+          ema_decay: 0.99
+      model:
+        name_or_path: "black-forest-labs/FLUX.1-dev"
+        is_flux: true
+        quantize: true             # 8-bit 量化主干网络，24GB 显存必备
+        low_vram: true
+      sample:
+        sampler: "flowmatch"
+        sample_every: 250
+        width: 1024
+        height: 1024
+        prompts:
+          - "ohwx_linmo, medium close-up portrait of a 28-year-old East Asian woman standing under neon rain on a Shanghai street at night, 85mm anamorphic lens, shallow depth of field, Kodak Vision3 500T film grain"
+          - "ohwx_linmo, side profile shot sitting inside a dimly lit cafe, soft window key light, natural skin texture, candid cinema still"
+          - "ohwx_linmo, full body shot walking away down a narrow concrete alley in overcast daylight, wearing dark trench coat, 35mm lens"
+        neg: ""                    # Flux 原生 CFG=1 不走负向词
+        seed: 42
+        walk_seed: true
+        guidance_scale: 3.0
+        sample_steps: 24
+meta:
+  name: "[name]"
+  version: "1.0"

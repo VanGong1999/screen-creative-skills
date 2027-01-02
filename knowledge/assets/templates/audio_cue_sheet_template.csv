@@ -1,0 +1,18 @@
+cue_id,track_type,shot_id,tc_in,tc_out,duration_sec,description,asset_source_or_model,target_lufs,mix_notes
+AMB_001,AMBIENCE_ROOM_TONE,S01_SH010-SH030,00:00:00:00,00:00:08:12,8.5,Heavy Shanghai alley rain on cobblestones,Freesound CC0 / Sonniss GDC,-26.0,Crossfade 1.0s into vault muffled rain at S02_SH010
+SFX_001,SFX,S01_SH010,00:00:01:06,00:00:03:00,1.75,Distant metallic tram bell in fog,BBC Sound Effects / Foley,-28.0,Low-pass filter at 2.2kHz + 40% cathedral reverb for distance
+FOL_001,FOLEY,S01_SH020,00:00:03:00,00:00:06:12,3.5,Wet leather boots stepping on wet stone,MMAudio + Manual Sync,-22.0,Sync footsteps to visual heel strikes
+FOL_002,FOLEY,S01_SH020,00:00:03:00,00:00:06:12,3.5,Close rain pattering on plastic umbrella,Sonniss GDC Foley,-24.0,High-shelf slight cut above 8kHz to avoid harsh hiss
+FOL_003,FOLEY,S01_SH030,00:00:06:18,00:00:08:06,1.5,Brass key turn and heavy iron latch click,Freesound CC0,-18.0,Crisp transient peak aligned exact frame of 90-deg turn
+AMB_002,AMBIENCE_ROOM_TONE,S02_SH010-SH090,00:00:08:12,00:00:38:00,29.5,Continuous basement archive room tone + 50Hz hum,Custom Clean Room Tone,-32.0,NEVER cut between dialogue shots; bridges all edits seamlessly
+FOL_004,FOLEY,S02_SH010,00:00:09:00,00:00:10:18,1.75,Heavy steel vault door thud closing,Sonniss GDC Foley,-19.0,Short room reverb tail (0.8s) matching concrete vault
+DIA_001,DIALOGUE,S02_SH020,00:00:12:06,00:00:15:12,3.25,CHENXU: 你迟到了十二年，林默。,F5-TTS (voice_chenxu_v1),-16.0,"48kHz/24-bit WAV, HPF 80Hz, subtle concrete room reverb 12%"
+DIA_002,DIALOGUE,S02_SH030,00:00:15:18,00:00:19:00,3.25,LINMO: 胶片还在吗？那卷标号零七的。,F5-TTS (voice_linmo_v2),-16.0,"De-ess 6.5kHz, sidechain-duck BGM & Ambience by 4dB"
+FOL_006,FOLEY,S02_SH040,00:00:19:12,00:00:21:12,2.0,Metal film canister sliding across glass light table,MMAudio + Foley Layer,-20.0,Add subtle low metallic resonance
+DIA_003,DIALOGUE_VO,S02_SH050,00:00:22:00,00:00:24:12,2.5,CHENXU (V.O.): 看了之后，就再也不能回头了。,F5-TTS (voice_chenxu_v1),-16.0,L-cut starting 6 frames before SH050 visual cut
+SFX_002,SFX,S02_SH050,00:00:22:12,00:00:25:12,3.0,Subtle 55Hz sub-bass tension swell,Synthesized Drone,-26.0,"Smooth fade-in 1.5s, supports emotional reveal"
+MUS_001,BGM,S02_SH060-SH090,00:00:24:12,00:00:37:06,12.75,Minimalist solo cello noir motif (no drums),ACE-Step 1.5 + Demucs Stem,-24.0,Notch EQ -3dB at 1.8-3.2kHz during dialogue; sidechain duck 5dB
+DIA_004,DIALOGUE_OS,S02_SH070,00:00:28:12,00:00:31:06,2.75,LINMO (O.S.): 当年按下销毁键的人，是你。,F5-TTS (voice_linmo_v2),-16.0,Matched room mic perspective
+FOL_007,FOLEY,S02_SH070,00:00:29:00,00:00:30:12,1.5,Wooden chair scraping slightly on concrete floor,Freesound CC0,-23.0,Pan 20% screen-right matching Chenxu position
+DIA_005,DIALOGUE,S02_SH080,00:00:31:18,00:00:34:12,2.75,CHENXU: 为了让你活到今晚。,F5-TTS (voice_chenxu_v1),-16.0,"Intimate close-mic clarity, final breath preserved"
+SFX_003,SFX,S02_SH090,00:00:37:05,00:00:37:12,0.3,Mechanical brass pull-chain desk lamp click off,Freesound CC0,-17.0,Cut to black on exact click frame; rain tail fades 0.8s; Master -14 LUFS / -1.0 dBTP

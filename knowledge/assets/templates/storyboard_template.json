@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0.0",
+  "project_meta": {
+    "project_id": "FW_DEMO_001",
+    "title_zh": "雨夜归档",
+    "title_en": "Rainy Night Archive",
+    "genre": "Cyber-Noir Thriller Micro-Short",
+    "aspect_ratio": "2.39:1",
+    "resolution": "2560x1072",
+    "fps": 24,
+    "total_shots": 12,
+    "estimated_duration_sec": 38,
+    "color_pipeline": "ACEScct / Rec.709-A Output",
+    "compatible_with": [
+      "FrameWeave Backend",
+      "DaVinci Resolve 19",
+      "OpenTimelineIO (OTIO)"
+    ]
+  },
+  "field_definitions": {
+    "shot_id": "Unique shot code: S{scene}_SH{shot} (e.g., S01_SH010)",
+    "scene": "Scene ID and slugline (INT/EXT. LOCATION - TIME)",
+    "shot_size": "ELS | LS | MLS | MS | MCU | CU | ECU | OTS | INSERT",
+    "lens_mm": "Focal length in mm (e.g., 24, 35, 50, 85, 100)",
+    "camera_movement": "Single-axis controlled motion (Static, Slow Dolly-In, Pan, Tilt, Track)",
+    "lighting_setup": "Key light anchor, color temperature (K), fill ratio, practical lights",
+    "character_refs": "Array of Character Bible IDs + wardrobe state IDs",
+    "first_frame_prompt": "T2I / Mother-frame prompt (Flux.1-dev / Midjourney) focusing on composition, light, textures",
+    "i2v_motion_prompt": "I2V prompt (90% verbs, physics & single camera trajectory, no static bloat)",
+    "model_target": "Target generation model + mode (e.g., Kling-2.6-Pro I2V, Wan2.2-14B I2V, Veo3)",
+    "duration_sec": "Target edit duration in seconds (2.0 - 4.5s golden range)",
+    "dialogue": "Spoken line or [SILENT], with character ID and delivery note",
+    "sfx_cue": "Synced Foley & ambient SFX cue IDs mapped to audio_cue_sheet_template.csv",
+    "eval_score": "FrameWeave / VBench 100-point QC score (null before generation)",
+    "status": "DRAFT | MOTHER_FRAME_APPROVED | I2V_GENERATED | QC_PASSED | LOCKED"
+  },
+  "shots": [
+    {
+      "shot_id": "S01_SH010",
+      "scene": "S01 - EXT. OLD SHANGHAI ARCHIVE ALLEY - NIGHT (RAIN)",
+      "shot_size": "ELS",
+      "lens_mm": 24,
+      "camera_movement": "Slow Crane Down (10% speed)",
+      "lighting_setup": "Single tungsten streetlamp 2800K back-rim + cyan neon spill 6500K on wet cobblestones, contrast 8:1",
+      "character_refs": [],
+      "first_frame_prompt": "cinestyle_hk90s, establishing wide shot of a narrow rain-soaked Shanghai stone alley at midnight, mist rising from drainage grates, warm 2800K vintage streetlamp reflecting off dark wet asphalt, weathered brick archive building at the far end, 24mm anamorphic lens, Kodak Vision3 500T film grain, muted shadows",
+      "i2v_motion_prompt": "Steady heavy rain falls diagonally across the warm streetlamp beam, tiny ripples expand across puddles on the wet cobblestones, faint steam drifts upward from the grate, camera slowly cranes downward smoothly",
+      "model_target": "Wan2.2-14B-MoE I2V",
+      "duration_sec": 3,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "AMB_001 (Heavy Alley Rain) + SFX_001 (Distant Tram Bell)",
+      "eval_score": 91.5,
+      "status": "LOCKED"
+    },
+    {
+      "shot_id": "S01_SH020",
+      "scene": "S01 - EXT. OLD SHANGHAI ARCHIVE ALLEY - NIGHT (RAIN)",
+      "shot_size": "MLS",
+      "lens_mm": 35,
+      "camera_movement": "Slow Lateral Track Left-to-Right",
+      "lighting_setup": "Back-left streetlamp rim light 2800K, soft cyan bounce from wet ground, 6:1 ratio",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "ohwx_linmo, medium long shot from screen-left, East Asian woman in wet dark charcoal trench coat holding a clear umbrella, walking toward the archive iron gate, left-third framing with breathing room on screen-right, rain droplets on coat shoulders, 35mm lens, shallow depth of field, natural film grain",
+      "i2v_motion_prompt": "She walks steadily forward two steps toward screen-right holding the clear umbrella, raindrops roll off the plastic canopy, coat hem sways gently, camera tracks smoothly parallel to her pace",
+      "model_target": "Kling-2.6-Pro I2V",
+      "duration_sec": 3.5,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "FOL_001 (Wet Leather Boots on Cobblestone) + FOL_002 (Rain on Plastic Umbrella)",
+      "eval_score": 88,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S01_SH030",
+      "scene": "S01 - EXT. OLD SHANGHAI ARCHIVE ALLEY - NIGHT (RAIN)",
+      "shot_size": "INSERT",
+      "lens_mm": 85,
+      "camera_movement": "Static (Post 2% Digital Push-In)",
+      "lighting_setup": "Overhead porch bulb 3000K top-down specular highlight on brass key",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "Macro insert close-up of a weathered brass archive key already inserted halfway into a rusted iron lock cylinder, raindrops beading on dark metal, female fingers gripping the bow of the key naturally, 85mm macro lens, crisp metallic texture, dark background",
+      "i2v_motion_prompt": "Her fingers gently turn the brass key ninety degrees clockwise until the lock clicks open, a single raindrop falls from the iron plate, camera stays rock-steady",
+      "model_target": "Kling-2.6-Pro I2V",
+      "duration_sec": 2,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "FOL_003 (Heavy Brass Key Turn & Iron Latch Click)",
+      "eval_score": 93,
+      "status": "LOCKED"
+    },
+    {
+      "shot_id": "S02_SH010",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "LS",
+      "lens_mm": 28,
+      "camera_movement": "Slow Dolly-In",
+      "lighting_setup": "Single flickering overhead fluorescent tube 5600K + warm green banker lamp 3200K on far desk",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH",
+        "CHAR_CHENXU@WARD_01_CARDIGAN"
+      ],
+      "first_frame_prompt": "Wide symmetrical corridor of a dusty underground film archive lined with towering steel shelving units and metal film canisters, warm green desk lamp glowing at the end of the aisle where a man sits hunched over a light table, ohwx_linmo entering from foreground silhouette, 28mm anamorphic lens, subtle volumetric dust",
+      "i2v_motion_prompt": "Fine dust motes drift slowly through the green lamp beam, the distant fluorescent tube gives one faint flicker, the foreground silhouette steps slowly into the aisle, slow steady dolly-in",
+      "model_target": "Wan2.2-14B-MoE I2V",
+      "duration_sec": 3.5,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "AMB_002 (Vault Room Tone & Fluorescent Hum) + FOL_004 (Heavy Steel Door Closing)",
+      "eval_score": 90,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S02_SH020",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "MCU",
+      "lens_mm": 85,
+      "camera_movement": "Static",
+      "lighting_setup": "Rembrandt 45-deg key from green banker lamp 3200K on screen-left, cool blue ambient fill 6000K on shadow cheek",
+      "character_refs": [
+        "CHAR_CHENXU@WARD_01_CARDIGAN"
+      ],
+      "first_frame_prompt": "ohwx_chenxu, medium close-up, 52-year-old East Asian male archivist wearing dark brown knit cardigan and thin wire-rimmed glasses, positioned on screen-right looking toward screen-left off-camera, warm desk lamp key light carving cheekbones, natural pores and gray streaks at temples, 85mm lens, shallow depth of field",
+      "i2v_motion_prompt": "He slowly lifts his gaze from the desk toward screen-left, pauses with a calm steady breath, eyes narrow slightly in quiet recognition, minimal natural blinking, static camera",
+      "model_target": "Seedance-Pro I2V + LatentSync1.5",
+      "duration_sec": 3.5,
+      "dialogue": "CHAR_CHENXU: 你迟到了十二年，林默。 (Calm, low raspy voice, 12 chars/3.5s)",
+      "sfx_cue": "DIA_001 (Chenxu Line 1) + AMB_002 (Vault Room Tone)",
+      "eval_score": 89.5,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S02_SH030",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "MCU",
+      "lens_mm": 85,
+      "camera_movement": "Slow Dolly-In (5% subtle push)",
+      "lighting_setup": "Matched 180-deg reverse key from screen-right 3200K, rain-damp collar sheen, 5:1 ratio",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "ohwx_linmo, medium close-up matching 180-degree eyeline, positioned on screen-left looking toward screen-right off-camera, rain-damp hair strands along jawline, wearing wet dark charcoal trench coat, warm key light on right cheek, restrained tense expression, 85mm lens, 35mm film grain",
+      "i2v_motion_prompt": "She exhales softly, blinks once without breaking eye contact toward screen-right, subtle tension tightens along her jaw as she speaks, ultra-slow dolly-in",
+      "model_target": "Seedance-Pro I2V + LatentSync1.5",
+      "duration_sec": 3.5,
+      "dialogue": "CHAR_LINMO: 胶片还在吗？那卷标号零七的。 (Controlled, slightly breathless)",
+      "sfx_cue": "DIA_002 (Linmo Line 1) + FOL_005 (Wet Coat Cloth Rustle)",
+      "eval_score": 91,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S02_SH040",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "CU",
+      "lens_mm": 50,
+      "camera_movement": "Static",
+      "lighting_setup": "Under-lit white light-table 5000K + warm green lamp spill 3200K",
+      "character_refs": [
+        "CHAR_CHENXU@WARD_01_CARDIGAN"
+      ],
+      "first_frame_prompt": "High-angle close-up of a matte black metal 35mm film canister resting on an illuminated archival light table, clean blank white adhesive tape strip on the lid (left blank for AE planar-tracked label 'REEL-07'), weathered male hand resting beside it, 50mm lens",
+      "i2v_motion_prompt": "The archivist's hand smoothly slides the black metal film canister three inches across the illuminated glass surface toward screen-left and stops, steady static camera",
+      "model_target": "Kling-2.6-Pro I2V",
+      "duration_sec": 2.5,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "FOL_006 (Metal Film Canister Sliding on Glass Table)",
+      "eval_score": 94,
+      "status": "LOCKED"
+    },
+    {
+      "shot_id": "S02_SH050",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "ECU",
+      "lens_mm": 100,
+      "camera_movement": "Static",
+      "lighting_setup": "Backlit 5000K light table shining through translucent 35mm celluloid strip",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "Extreme close-up of a strip of vintage 35mm film negative held up against a glowing light table, sprocket holes crisp and uniform, soft silhouetted frames visible on celluloid, shallow macro depth of field, 100mm macro lens",
+      "i2v_motion_prompt": "The film strip tilts gently by five degrees catching a soft gleam across the celluloid surface while light table glow stays steady, micro-focus breathing",
+      "model_target": "Wan2.2-14B-MoE I2V",
+      "duration_sec": 2.5,
+      "dialogue": "CHAR_CHENXU (V.O.): 看了之后，就再也不能回头了。",
+      "sfx_cue": "DIA_003 (Chenxu V.O. Line 2) + SFX_002 (Subtle Low Sub-Bass Drone Swell)",
+      "eval_score": 92,
+      "status": "LOCKED"
+    },
+    {
+      "shot_id": "S02_SH060",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "CU",
+      "lens_mm": 85,
+      "camera_movement": "Static",
+      "lighting_setup": "Bright 5000K bounce light from light table illuminating eyes from below, symmetric twin catchlights",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "ohwx_linmo, tight close-up of eyes and upper face illuminated by cool white light-table bounce from below, crisp symmetric catchlights in both pupils, subtle tremor of shock held back behind calm eyes, 85mm anamorphic lens, visible natural skin texture",
+      "i2v_motion_prompt": "Her pupils dart slightly as she scans the backlit film strip, her eyelids lower fractionally in quiet realization, chest rises with a slow deep inhale, static camera",
+      "model_target": "Runway-Gen4 Act-One",
+      "duration_sec": 3.5,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "MUS_001 (Minimalist Cello Swell Entry) + AMB_002 (Vault Room Tone)",
+      "eval_score": 90.5,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S02_SH070",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "OTS",
+      "lens_mm": 50,
+      "camera_movement": "Slow Pan Right (10 deg)",
+      "lighting_setup": "Overhead fluorescent flickers off, leaving only warm 3200K desk lamp silhouette",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH",
+        "CHAR_CHENXU@WARD_01_CARDIGAN"
+      ],
+      "first_frame_prompt": "Over-the-shoulder shot from behind ohwx_linmo's dark charcoal trench coat shoulder on screen-left, looking across the desk toward ohwx_chenxu standing up slowly on screen-right, warm green banker lamp casting dramatic long shadows across the metal archive shelves, 50mm lens",
+      "i2v_motion_prompt": "Chenxu gently pushes his chair back and steps half a pace into the shadows on screen-right while Linmo remains motionless in foreground, camera pans smoothly right",
+      "model_target": "Kling-2.6-Pro I2V",
+      "duration_sec": 3.5,
+      "dialogue": "CHAR_LINMO (O.S.): 当年按下销毁键的人，是你。",
+      "sfx_cue": "DIA_004 (Linmo O.S. Line 2) + FOL_007 (Wooden Chair Scrape on Concrete)",
+      "eval_score": 86.5,
+      "status": "I2V_GENERATED"
+    },
+    {
+      "shot_id": "S02_SH080",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "CU",
+      "lens_mm": 85,
+      "camera_movement": "Static",
+      "lighting_setup": "Half-face split lighting 3200K warm rim vs deep 10:1 shadow on half of face",
+      "character_refs": [
+        "CHAR_CHENXU@WARD_01_CARDIGAN"
+      ],
+      "first_frame_prompt": "ohwx_chenxu, tight close-up in dramatic split lighting, half of his face bathed in warm 3200K lamp glow and half falling into deep shadow, glasses catching a single faint amber glint, solemn weary expression, looking toward screen-left, 85mm lens",
+      "i2v_motion_prompt": "He gives a barely perceptible nod, lowers his eyes for a beat, and exhales calmly into the dim air, static camera",
+      "model_target": "Seedance-Pro I2V + LatentSync1.5",
+      "duration_sec": 3.5,
+      "dialogue": "CHAR_CHENXU: 为了让你活到今晚。",
+      "sfx_cue": "DIA_005 (Chenxu Line 3) + MUS_002 (Cello Sustained Low Note)",
+      "eval_score": 91.5,
+      "status": "QC_PASSED"
+    },
+    {
+      "shot_id": "S02_SH090",
+      "scene": "S02 - INT. BASEMENT ARCHIVE VAULT - NIGHT",
+      "shot_size": "LS",
+      "lens_mm": 35,
+      "camera_movement": "Slow Dolly-Out",
+      "lighting_setup": "Single warm green banker lamp 3200K at center desk, surrounding archive collapsing into deep shadow",
+      "character_refs": [
+        "CHAR_LINMO@WARD_01_TRENCH"
+      ],
+      "first_frame_prompt": "Wide symmetrical closing shot of the basement archive vault, ohwx_linmo standing alone beside the glowing green desk lamp holding the black film canister against her chest, towering dark metal shelves framing her on both sides, 35mm anamorphic lens, rich Kodak 500T grain",
+      "i2v_motion_prompt": "She stands completely still holding the canister as dust particles drift lazily through the lamp cone, camera slowly dollies backward down the dark aisle until the room swallows the frame",
+      "model_target": "Wan2.2-14B-MoE I2V",
+      "duration_sec": 3.5,
+      "dialogue": "[SILENT]",
+      "sfx_cue": "SFX_003 (Desk Lamp Click Off at 00:37.2) + AMB_001 (Rain Bleed-In to Black)",
+      "eval_score": 93.5,
+      "status": "LOCKED"
+    }
+  ]
+}

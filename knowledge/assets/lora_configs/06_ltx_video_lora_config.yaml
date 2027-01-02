@@ -1,0 +1,68 @@
+# ==============================================================================
+# 06_ltx_video_lora_config.yaml
+# Lightricks LTX-Video / LTX-2 LoRA & IC-LoRA（镜头控制/深度/风格）训练配置
+# 适配框架: Lightricks/LTX-Video-Trainer (https://github.com/Lightricks/LTX-Video-Trainer)
+# 核心特性:
+#   - training_mode: "lora"（普通角色/动作/画风 LoRA）或 "ic-lora"（条件控制 LoRA，如深度/边缘/关键帧）
+#   - 分辨率必须为 32 的倍数，帧数严格满足 8n+1（如 49, 65, 81, 97, 121 帧）
+# ==============================================================================
+
+model:
+  model_source: "LTXV_13B_097_DEV"      # 可选 LTXV_2B_098_DISTILLED / LTXV_13B_097_DEV 或本地 LTX-2 权重路径
+  training_mode: "lora"                 # 切为 "ic-lora" 可训练控制网级 IC-LoRA
+  load_checkpoint: null
+
+lora:
+  rank: 32                              # LTX 风格/运镜建议 32~64；单角色建议 16~32
+  alpha: 32
+  dropout: 0.0
+  target_modules:
+    - "to_k"
+    - "to_q"
+    - "to_v"
+    - "to_out.0"
+
+optimization:
+  learning_rate: 2.0e-4
+  steps: 2000
+  batch_size: 1
+  gradient_accumulation_steps: 2
+  max_grad_norm: 1.0
+  optimizer_type: "adamw8bit"
+  scheduler_type: "cosine"
+  scheduler_params: {}
+  enable_gradient_checkpointing: true
+  first_frame_conditioning_p: 0.35      # 35% 概率启用首帧条件训练，使 LoRA 同时兼容 T2V 与 I2V！
+
+acceleration:
+  mixed_precision_mode: "bf16"
+  quantization: "int8-quanto"           # 24GB 显存建议开启 int8-quanto 或 fp8-quanto
+  load_text_encoder_in_8bit: true
+  compile_with_inductor: false
+
+data:
+  preprocessed_data_root: "./datasets/ltx_preprocessed_latents"
+  num_dataloader_workers: 2
+
+validation:
+  prompts:
+    - "sks_noir_cam, slow dolly-in shot of a detective standing under a flickering streetlamp in heavy rain, wet asphalt reflections, 35mm cinema lens"
+    - "sks_noir_cam, smooth tracking shot following a vintage car through fog-filled mountain roads at dusk, moody rim lighting"
+  negative_prompt: "worst quality, inconsistent motion, blurry, jittery, distorted, warble artifacts"
+  video_dims: [768, 512, 81]            # 宽/高为 32 倍数，帧数 8n+1 (81 = 8*10 + 1)
+  seed: 42
+  inference_steps: 30
+  interval: 250
+  videos_per_prompt: 1
+  guidance_scale: 3.5
+
+checkpoints:
+  interval: 250
+  keep_last_n: 5
+
+flow_matching:
+  timestep_sampling_mode: "shifted_logit_normal"
+  timestep_sampling_params: {}
+
+seed: 42
+output_dir: "./output/ltx_video_lora_run01"

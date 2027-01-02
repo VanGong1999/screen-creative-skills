@@ -1,0 +1,175 @@
+{
+  "version": "2.0.0",
+  "currency_note": "All figures grounded in 2025-2026 public industry reports and real vendor pricing captured in cost_efficiency_sources.jsonl",
+  "source_urls": [
+    "https://developer.aliyun.com/article/1768078",
+    "https://www.huxiu.com/article/4899765.html",
+    "https://juejin.cn/post/7708953614858092578",
+    "https://marktis.com/blog/ai-video-generator-cost-per-second/",
+    "https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost",
+    "https://www.screenweaver.ai/tools/ai-video-cost-calculator",
+    "https://uniqai.app/video/ai-video-cost-per-second",
+    "https://invideo.io/faq/how-much-does-it-cost-to-make-an-ai-short-film-real/"
+  ],
+  "model_per_second_api_pricing_usd_2026": [
+    {
+      "model": "Seedance 1.0 Pro Fast (480p)",
+      "usd_per_sec_raw": 0.01,
+      "raw_1min_usd": 0.6,
+      "usable_3x_1min_usd": 1.8,
+      "source": "https://uniqai.app/video/ai-video-cost-per-second"
+    },
+    {
+      "model": "Veo 3.1 Fast (Flow Ultra)",
+      "usd_per_sec_raw": 0.013,
+      "raw_1min_usd": 0.78,
+      "usable_3x_1min_usd": 2.34,
+      "source": "https://marktis.com/blog/ai-video-generator-cost-per-second/"
+    },
+    {
+      "model": "Magi-2 (1080p)",
+      "usd_per_sec_raw": 0.076,
+      "raw_1min_usd": 4.55,
+      "usable_3x_1min_usd": 13.65,
+      "source": "https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost"
+    },
+    {
+      "model": "Veo 3.1 Standard (1080p)",
+      "usd_per_sec_raw": 0.105,
+      "raw_1min_usd": 6.3,
+      "usable_3x_1min_usd": 18.9,
+      "source": "https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost"
+    },
+    {
+      "model": "Runway Gen-4 Turbo",
+      "usd_per_sec_raw": 0.25,
+      "raw_1min_usd": 15,
+      "usable_3x_1min_usd": 45,
+      "source": "https://www.screenweaver.ai/tools/ai-video-cost-calculator"
+    },
+    {
+      "model": "Kling 2.6 Pro",
+      "usd_per_sec_raw": 0.35,
+      "raw_1min_usd": 21,
+      "usable_3x_1min_usd": 63,
+      "source": "https://www.screenweaver.ai/tools/ai-video-cost-calculator"
+    },
+    {
+      "model": "Flagship High-Tier (1080p-4K peak)",
+      "usd_per_sec_raw": 0.4,
+      "raw_1min_usd": 24.01,
+      "usable_3x_1min_usd": 72.03,
+      "source": "https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost"
+    },
+    {
+      "model": "Seedance 2.0 4K Premium Tier",
+      "usd_per_sec_raw": 1.5,
+      "raw_1min_usd": 90,
+      "usable_3x_1min_usd": 270,
+      "source": "https://uniqai.app/video/ai-video-cost-per-second"
+    }
+  ],
+  "production_tier_benchmarks": [
+    {
+      "tier": "T1_Batch_AI_Comic_Drama",
+      "label_zh": "批量 AI 漫剧 / 动态漫（抖音/红果走量）",
+      "cost_per_finished_min_cny": "400 - 1,000 RMB",
+      "compute_cost_per_episode_cny": "17 - 100 RMB (rising toward 80-100 RMB as quality arms race escalates)",
+      "gacha_ratio": "2.5x - 5.0x (extreme unguided shots up to 18:1 waste reported)",
+      "waste_rate_pct": "60% - 80%",
+      "human_labor_share_pct": "30% - 40% (down from 60% in traditional 2D animation)",
+      "single_shot_turnaround_min": "3 - 8 min",
+      "full_project_turnaround": "60-ep series: 7 - 14 days (3-5 person team)",
+      "source": "https://www.huxiu.com/article/4899765.html"
+    },
+    {
+      "tier": "T2_Boutique_AI_LiveAction_ShortDrama",
+      "label_zh": "精品 AI 真人/中剧（爱奇艺/红果/腾讯分账）",
+      "cost_per_finished_min_cny": "1,500 - 4,000 RMB",
+      "compute_cost_per_episode_cny": "150 - 500 RMB",
+      "gacha_ratio": "3.0x - 6.0x (dialogue lip-sync & multi-person fights higher)",
+      "waste_rate_pct": "67% - 83%",
+      "human_labor_share_pct": "45% - 55%",
+      "single_shot_turnaround_min": "10 - 25 min",
+      "full_project_turnaround": "15-ep mid-drama (e.g.《试婚丫鬟》): 3 - 5 weeks (4-person core team)",
+      "source": "https://eu.36kr.com/zh/p/4127287906933253"
+    },
+    {
+      "tier": "T3_Indie_AI_Festival_ShortFilm",
+      "label_zh": "独立 AI 电影节短片 / 青年导演文艺片",
+      "cost_per_finished_min_cny": "1,100 - 5,500 RMB ($150 - $750 USD/min all-in)",
+      "compute_cost_per_episode_cny": "Total film budget ~8,000 RMB (e.g. 7-min《你好，大头》) to $750-$5,000 USD",
+      "gacha_ratio": "4.0x - 8.0x",
+      "waste_rate_pct": "75% - 88%",
+      "human_labor_share_pct": "20% - 30% (70%-85% of cash spend goes to video generation credits)",
+      "single_shot_turnaround_min": "15 - 40 min",
+      "full_project_turnaround": "3-7 min short film: 10 - 21 days (1-3 person crew)",
+      "source": "https://invideo.io/faq/how-much-does-it-cost-to-make-an-ai-short-film-real/"
+    },
+    {
+      "tier": "T4_Commercial_Brand_TVC",
+      "label_zh": "商业品牌 TVC / 高定概念片 / 汽车游戏宣传片",
+      "cost_per_finished_min_cny": "30,000 - 150,000+ RMB (vs traditional 500,000 - 3,000,000 RMB)",
+      "compute_cost_per_episode_cny": "2,000 - 15,000 RMB (heavy 4K upscale + 3D greybox + multi-round client revisions)",
+      "gacha_ratio": "5.0x - 12.0x (strict brand logo/product accuracy)",
+      "waste_rate_pct": "80% - 92%",
+      "human_labor_share_pct": "65% - 80% (Art Direction, Blender 3D blocking, DaVinci ACES, Nuke/AE comp)",
+      "single_shot_turnaround_min": "45 - 120 min",
+      "full_project_turnaround": "30s-90s TVC: 5 - 14 days (vs traditional 4 - 8 weeks)",
+      "source": "https://news.qq.com/rain/a/20250805A02YN100"
+    }
+  ],
+  "cost_formula": {
+    "formula_text": "Total_Compute_Cost = Final_Seconds * Cut_Margin(1.35) * Gacha_Ratio(2.5~6.0) * Rework_Factor(1.15~1.30) * Price_Per_Second",
+    "source": "https://developer.aliyun.com/article/1768078"
+  },
+  "api_vs_local_gpu_breakeven": {
+    "assumptions": {
+      "rtx_4090_24gb_workstation_cny": 22000,
+      "rtx_5090_32gb_workstation_cny": 36000,
+      "electricity_and_depreciation_per_month_cny": 1200,
+      "local_open_model_stack": "ComfyUI + Wan 2.2 MoE FP8 / LTX-2 / FramePack + Flux + ControlNet",
+      "equivalent_api_cost_per_finished_min_cny": 180
+    },
+    "breakeven_analysis": [
+      {
+        "hardware": "Single RTX 4090 24GB Workstation (~22,000 RMB)",
+        "monthly_finished_minutes_to_breakeven_in_6_months": 27,
+        "monthly_finished_minutes_to_breakeven_in_12_months": 17,
+        "best_for": "Solo creators & small studios producing >= 20-30 finished minutes/month of stylized/ControlNet/V2V shots"
+      },
+      {
+        "hardware": "Single RTX 5090 32GB Workstation (~36,000 RMB)",
+        "monthly_finished_minutes_to_breakeven_in_6_months": 40,
+        "monthly_finished_minutes_to_breakeven_in_12_months": 24,
+        "best_for": "High-throughput comic-drama & game ad studios running 24/7 ComfyUI batch queues + custom LoRA training"
+      },
+      {
+        "hardware": "Pure Cloud API (Kling / Seedance / Veo / Hailuo)",
+        "monthly_finished_minutes_to_breakeven_in_6_months": 0,
+        "monthly_finished_minutes_to_breakeven_in_12_months": 0,
+        "best_for": "Low-volume boutique commercials (<15 min/mo) or photorealistic hero dialogue shots where closed flagship models still beat local open weights"
+      }
+    ]
+  },
+  "round2_added_source_urls": [
+    "https://www.genmedialab.com/ai-video-price-index/",
+    "https://reel-stack.com/compare/hailuo-vs-kling-vs-luma-dream-machine-vs-runway",
+    "https://costperclip.com/ai-video-pricing-comparison",
+    "https://kitcut.ai/blog/ai-video-generator-pricing",
+    "https://www.huxiu.com/article/4918704.html",
+    "https://civitai.com/articles/42566/how-much-do-100-wan-22-or-ltx-25-clips-cost-we-timed-9-gpus",
+    "https://www.ultragamerz.com/run-ai-video-on-your-own-gpu-comfyui-wan-2-2/",
+    "https://pyvren.com/blog/ltx-video-2-5-comfyui-benchmark-index-vram-seconds-per-clip",
+    "https://cinela.ai/en/blog/ai-commercial-cost/",
+    "https://invideo.io/faq/ai-film-production-vs-traditional-film-production-cost/",
+    "https://punx.ai/ai-vs-traditional-production/",
+    "https://youhavenoid.com/blogs/ai-video-production-vs-traditional-cost",
+    "https://socialoperator.ai/learn/ai-creative-production-cost-benchmarks-2026/",
+    "https://comparecrest.com/blog/ai-video-generation-cost-per-minute/",
+    "https://kingy.ai/ai-video-generation-cost-statistics/",
+    "https://www.aitoolbox.hk/articles/best-ai-video-generation-api-pricing-2026-veo-vs-sora-vs-runway-vs-kling-vs-luma/",
+    "https://www.bianews.com/news/details?id=249088"
+  ],
+  "budget_calculator_cli": "scripts/production_budget_calculator.py"
+}

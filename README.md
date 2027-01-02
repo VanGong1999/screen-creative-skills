@@ -1,45 +1,163 @@
-# 影视剧本创作与评估 Skills Collection
+# 影视创作 Skills：从故事到成片
 
-> **赋能影视创作，释放创意潜能**
+> **先把故事做对，再把镜头拍出来。**
 >
-> 31 个专业 AI Skills，涵盖从小说筛选到剧本创作的全流程能力
-> 支持竖屏短剧、中长剧、长剧/电视剧、电影剧本等多种内容类型
+> 86 个可直接装进 Claude Code / Cursor / Codex 的影视 Agent Skills  
+> 31 个剧本策划评估技能 + 55 个 AI 成片技能
 >
-> 版本：2.2.0 | 更新日期：2026-10-12  
-> 兼容：**Claude Code** · **Cursor** · **Codex**（Agent Skills 开放格式） 
+> 新增成片技能来自 **海外优质开源项目与公开数据集的真实提示词整理**：完整底库 **1,556,933** 条，远超上万条规模。主体来自 VidProM、OpenVid-1M、Stable Diffusion Prompts，以及 GitHub 上的 Seedance、Veo、Flux、电影感视频 prompt 仓库。配方、风格和避坑规则都从真实样本里抽出来，再写成可执行技能。
+>
+> 版本：3.0.0 | 更新日期：2027-01-03  
+> 兼容：**Claude Code** · **Cursor** · **Codex**（Agent Skills 开放格式）
 
 我在 [**X @huahua11022**](https://x.com/huahua11022) 分享 AI 前沿资讯、AI Agent 开发和 AI Infra 实践，也聊开源 Skills 和 AI 创作工具。欢迎关注！
 
----
-## 剧本知识库：
-https://github.com/VanGong1999/skills
-
-## 影视创作skills：
-https://github.com/VanGong1999/screen-creative-skills
-
-## 多智能体批量剧本策划评估生成（包含了此项目全部内容)：
-https://github.com/VanGong1999/juben
-
-## 主动型基于事件驱动的多智能体系统面向商业化写作，让写出来的内容更有画面感
-
-https://github.com/VanGong1999/ai-commerical-writing-personalagents
-
-基于DeepSeek的SuperAgents的面向商业化写作的类Grok-bot全流程透明的事件驱动型轻量化多智能系统｜harness&eval｜支持飞书自托管｜ai-commerical-writing-always-on-personal-multiAgents ｜面向番茄小说红果漫剧晋江起点七猫数据爬取热点搜索分析报告生成一键批量投稿剧本知识库支持|多智能体协作|带持久化自动执行人工确认｜Ontology｜146个Agents｜137个skills|83个tools｜自管理记忆｜DPO｜RSI|graph工程|一人公司｜你的主动型AI同事｜用户控制并积累偏好｜超省tokens｜个性化｜主动型AI同事们围绕真实产物协作｜写作任务跨时间继续｜故障回复
-
-
-## 为什么选择这些 Skills？
-
-影视行业蓬勃发展，内容形式日益多元化——从竖屏短剧到长篇剧集，从网文IP到电影剧本，创作效率和质量成为核心竞争力。这 31 个精心设计的 Skills 专为影视创作者、策划师、内容评估师打造，将 AI 能力深度融入创作工作流，让每个环节都如虎添翼。
-
-### 核心价值
-
-- **提升效率 10 倍**：从小说筛选到剧本创作，一键完成
-- **保证创作质量**：专业的评估体系，不放过任何一个优质 IP
-- **降低创作门槛**：即使是新手，也能创作出专业级剧本
-- **全程可控**：每个环节都可单独调用，精准掌控创作方向
-- **多场景覆盖**：支持短剧、中长剧、长剧、电影等多种内容类型
+[English](english-version/README.md) · [安装](#使用指南claude-code--cursor--codex) · [成片技能](#新增-55-个-ai-成片-skills) · [剧本来源](#skills-详细分类) · [提示词来源](docs/overseas-prompt-sources.md) · [配套知识库](#配套知识库)
 
 ---
+
+## 这套仓库现在能做什么
+
+一条内容可以从小说和 IP 评估开始，做到短剧/电影剧本，再继续做到分镜、提示词、选模型、锁脸、修片和交付。
+
+```text
+小说 / IP
+  → 筛选评估 → 故事分析 → 人物小传 → 剧本策划
+  → 分镜与视听语言 → 风格配方 → 首帧锁定 → 模型路由
+  → 失败修复 → 后期混音 → 平台交付
+```
+
+| 你正在做的事 | 先用这些 Skills |
+|---|---|
+| 判断一部小说值不值得改 | `novel-evaluator` → `ip-evaluator` → `drama-evaluator` |
+| 写竖屏短剧 | `drama-planner` → `drama-creator` → `producing-vertical-shortdrama` |
+| 让 AI 真正出镜头 | `directing-ai-films` → 类型技能 → 风格技能 → `prompting-ai-video` |
+| 角色 60 集不换脸 | `character-scene-consistency` → `locking-first-frames` |
+| 片子翻车了 | `diagnosing-ai-video-failures` → `scoring-ai-video` |
+
+### 为什么值得装
+
+- **剧本线和成片线接在一起**：原来的 31 个技能负责筛选、评估、策划、写剧本；新增 55 个技能负责把剧本变成可拍镜头。
+- **从海外优质项目真实整理**：提示词、风格配方、模型写法和翻车修复都来自公开可核验语料，覆盖上万条以上真实 prompt。
+- **409 类细分风格可检索**：王家卫抽帧、国风武侠、赛博雨夜、美食微距、定格黏土都有独立配方目录。
+- **三端即装即用**：Claude Code、Cursor、Codex 共用同一套 Agent Skills 目录。
+
+---
+
+## 配套知识库
+
+Skills 负责把活干完。需要对照样片、镜头、布光、界面风格或提示词时，直接打开这两套公开知识库：
+
+| 知识库 | 适合查什么 | 入口 |
+|---|---|---|
+| **[AI 影视创作手册](https://github.com/VanGong1999/ai-video-prompts-and-creators)** | 分镜、镜头、布光、失败修复、ComfyUI、创作者、成片样例。公开版可检索约 103 万条影像语料 | [在线浏览](https://vangong1999.github.io/ai-video-prompts-and-creators/) |
+| **[AI 界面美学图鉴](https://github.com/VanGong1999/ai-ui-aesthetics-and-prompts)** | 360 种界面风格、100 套提示词、28 个交互演示、366 个案例、89 张实机截图 | [在线浏览](https://vangong1999.github.io/ai-ui-aesthetics-and-prompts/) |
+
+做短剧、广告、分镜时，先用本仓库的 Skills 出方案，再去影视手册里核对镜头和样片。做产品页、工具站、演示界面时，去美学图鉴里选风格和提示词。
+
+---
+
+## 新增 55 个 AI 成片 Skills
+
+> 这 55 个技能专门解决「剧本有了，片子出不来」：提示词发飘、角色换脸、模型选错、镜头越轴、成片闪烁。  
+> 它们的风格目录和避坑规则，整理自海外优质项目的真实 prompt 与生产手册。来源清单见 [docs/overseas-prompt-sources.md](docs/overseas-prompt-sources.md)。
+
+### 30 秒试用
+
+对 Agent 说：
+
+```text
+做一集 75 秒竖屏霸总短剧，前 3 秒要有钩子，女主雨夜回头。
+先按短剧节奏拆分镜，再给出首帧和 I2V 提示词，并推荐模型。
+```
+
+它应加载 `directing-ai-films` → `producing-vertical-shortdrama` → `style-cinematic-realism`，并给出可拍分镜，而不是一段空泛形容。
+
+### 内容类型 16 个
+
+| Skill | 适合做什么 |
+|---|---|
+| `producing-vertical-shortdrama` | 竖屏短剧 / 海外 micro-drama，黄金 3 秒和付费卡点 |
+| `producing-ai-manga-drama` | 漫剧、动态漫、国漫连载 |
+| `producing-tvc-commercials` | 15–90 秒品牌广告 |
+| `producing-ecommerce-product-video` | 主图视频、卖点特写、开箱 |
+| `producing-music-videos` | MV、踩点、舞台表演 |
+| `producing-documentary-films` | 人物纪录、自然纪录、历史再现 |
+| `producing-interactive-film-games` | 互动影游、分支选择 |
+| `producing-game-cinematics` | 游戏 CG、过场、PV |
+| `producing-social-hooks` | 抖音 / Reels / Shorts 前 3 秒 |
+| `producing-educational-explainers` | 科普、课程、流程演示 |
+| `producing-festival-shorts` | 电影节与作者短片 |
+| `producing-heritage-culture-films` | 文博、非遗、工艺微距 |
+| `producing-brand-films` | 企业形象片、城市品牌 |
+| `producing-kids-animation` | 儿童动画、睡前故事 |
+| `producing-virtual-humans` | 数字人口播、虚拟主播 |
+| `producing-news-finance-explainers` | 新闻解读、财报可视化 |
+
+### 风格家族 20 个，覆盖 409 类细分风格
+
+| Skill | 你可能会搜的词 |
+|---|---|
+| `style-cinematic-realism` | 写实电影、剧情、公路、动作 |
+| `style-auteur-cinema` | 王家卫、库布里克、韦斯·安德森、IMAX |
+| `style-vintage-analog` | 35mm、VHS、Super 8、Y2K、蒸汽波 |
+| `style-anime-donghua` | 日漫、吉卜力、新海诚、国漫 |
+| `style-chinese-guofeng` | 水墨、武侠、敦煌、非遗、汉服 |
+| `style-cyberpunk-scifi` | 赛博朋克、机甲、太空、霓虹雨夜 |
+| `style-fantasy-myth` | 奇幻、龙、中世纪、神话 |
+| `style-noir-horror` | 黑色电影、民俗恐怖、悬疑 |
+| `style-stopmotion-handmade` | 定格、黏土、羊毛毡、微缩移轴 |
+| `style-painting-illustration` | 油画、水彩、浮世绘、绘本 |
+| `style-3d-cgi-motion` | UE5、Octane、C4D、动态设计 |
+| `style-commercial-product` | 奢侈品、美妆、腕表、汽车广告 |
+| `style-food-culinary` | 拉面热气、咖啡油脂、巧克力流心 |
+| `style-fashion-portrait` | 时尚大片、美妆、秀场、肖像 |
+| `style-architecture-travel` | 建筑、室内、旅行空镜、市集 |
+| `style-nature-wildlife` | 风光、水下、极光、野生动物 |
+| `style-aerial-sports-fpv` | 航拍、穿越机、极限运动 |
+| `style-documentary-science` | 纪录片、显微、科学可视化 |
+| `style-historical-period` | 古罗马、古埃及、二战、宫廷史诗 |
+| `style-experimental-abstract` | 梦核、故障艺术、抽象流体 |
+
+每个风格技能都带 `references/catalog.md`，里面有该家族全部 `sub_style`、配方和样例。
+
+### 生产技能 19 个
+
+| Skill | 解决什么 |
+|---|---|
+| `directing-ai-films` | 总导演：先拆类型、风格、生产阶段 |
+| `writing-ai-screenplays` | 大纲、Story Bible、短剧分集、分镜脚本 |
+| `prompting-ai-video` | 六层提示词，适配海螺 / 即梦 / 可灵 / Veo / Wan |
+| `locking-first-frames` | 先锁定妆首帧，再图生视频 |
+| `character-scene-consistency` | 锁脸、防串脸、换装不换脸、空景连续 |
+| `cinematography-ai` | 焦段、光比、色温、伦勃朗光 |
+| `audiovisual-language` | 轴线、正反打、场面调度、动作剪辑 |
+| `selecting-video-models` | 按镜头任务给模型，而不是按品牌信仰 |
+| `diagnosing-ai-video-failures` | 变脸、多指、口型、闪烁、穿模分诊 |
+| `comfyui-film-workflows` | 按显存和任务选可运行工作流 |
+| `blender-whitebox-previz` | 白模锁空间，导出 Depth 再精渲 |
+| `lora-character-style` | 角色 / 画风 LoRA 数据与训练 |
+| `postproduction-ai-film` | 统一帧率、调色、四轨混音、-14 LUFS |
+| `scoring-ai-video` | 成片门禁，串脸和多指一票否决 |
+| `producing-cost-efficient-ai-film` | 预算、抽卡倍率、API 与本地 GPU |
+| `searching-prompt-corpus` | 检索风格配方和真实 prompt 样例 |
+| `finding-ai-creators` | 查找影视向创作者与工作流作者 |
+| `commercial-ai-video-delivery` | 商单验收、平台规格、合规 |
+| `building-video-saas` | 视频产品、积分、队列、多模型路由 |
+
+本地可先跑：
+
+```bash
+python3 scripts/search_knowledge.py "王家卫" --in styles
+python3 scripts/route_model.py "竖屏短剧雨夜对白特写"
+python3 scripts/lint_prompt.py "Medium close-up, 50mm, slow dolly in, warm 3000K key light"
+```
+
+---
+
+## 原来的 31 个剧本策划评估 Skills
+
+下面这部分保持原仓库能力：小说初筛、故事分析、人物小传、IP 评估、短剧策划与剧本创作。做完剧本后，再交给上面的成片技能。
 
 ## 支持的内容类型
 
@@ -473,12 +591,30 @@ script-evaluator → story-summarizer → character-profile → script-evaluator
 
 ---
 
+## 从剧本到成片的一条龙示例
+
+```text
+输入：一部都市逆袭小说，目标是 80 集竖屏短剧成片方案
+
+1. novel-summarizer / drama-evaluator     判断能不能改、爽点够不够
+2. drama-planner / drama-creator          做出分集钩子和剧本
+3. producing-vertical-shortdrama          按 9:16 安全区和 25-35 镜拆开
+4. style-cinematic-realism                锁定写实都市影调
+5. character-scene-consistency            男女主三视图和服装变体
+6. locking-first-frames + prompting-ai-video
+7. selecting-video-models                 文戏和对白走可灵 / 即梦 / 海螺
+8. diagnosing-ai-video-failures           变脸、口型、闪烁当场分诊
+9. postproduction-ai-film                 字幕、环境声、响度交付
+```
+
+---
+
 ## 使用指南（Claude Code / Cursor / Codex）
 
 本仓库每个 skill 都是标准 Agent Skills 目录（`SKILL.md` + 可选 `references/`），三端可共用。用安装脚本一键软链到对应目录即可（推荐，升级仓库后自动生效）。
 
 ```bash
-git clone https://github.com/GongLingRui/screen-creative-skills.git
+git clone https://github.com/VanGong1999/screen-creative-skills.git
 cd screen-creative-skills
 
 # 中文 skills（默认）
@@ -505,22 +641,24 @@ cd screen-creative-skills
 python3 scripts/validate-skills.py
 ```
 
+成片技能的检索和体检命令请在本仓库根目录运行。知识索引在 `knowledge/`。完整 155 万条提示词体积较大，默认不放进 GitHub；技能本身靠蒸馏索引即可工作。
+
 ### 各平台怎么用
 
 | 平台 | 发现路径（常见） | 怎么调用 |
 |------|------------------|----------|
-| **Claude Code** | `~/.claude/skills/` 或项目 `.claude/skills/` | 对话提及 skill 名，或 `/character-profile` |
-| **Cursor** | `~/.cursor/skills/`、`.cursor/skills/`；也兼容 `.claude/skills/`、`.agents/skills/` | Agent 聊天输入 `/skill-name`，或让 Agent 按 description 自动选用；也可 `@` 附加 |
-| **Codex** | `~/.agents/skills/` 或项目 `.agents/skills/` | `/skills` 选择，或 `$character-profile`；也可由 description 隐式触发 |
+| **Claude Code** | `~/.claude/skills/` 或项目 `.claude/skills/` | 对话提及 skill 名，或 `/directing-ai-films` |
+| **Cursor** | `~/.cursor/skills/`、`.cursor/skills/`；也兼容 `.claude/skills/`、`.agents/skills/` | Agent 聊天输入 `/skill-name`，或让 Agent 按 description 自动选用 |
+| **Codex** | `~/.agents/skills/` 或项目 `.agents/skills/` | `/skills` 选择，或 `$directing-ai-films`；也可由 description 隐式触发 |
 
 示例：
 
 ```text
 使用 story-five-elements 分析这个故事
 先用 drama-evaluator 评估短剧改编潜力，再用 drama-planner 做策划
-用 script-evaluator 评估这份电影剧本
+用 directing-ai-films 把这集短剧拆成分镜和提示词
 /character-profile
-$ip-evaluator
+$style-chinese-guofeng
 ```
 
 ### 选型提示
@@ -529,6 +667,8 @@ $ip-evaluator
 - **版权/立项尽调** → `ip-evaluator`（结合公开网络信息）
 - **长文戏剧分析流水线** → `drama-workflow`（内部调用 `text-truncator` → `text-splitter` → `drama-analyzer` → `result-integrator`）
 - **大情节点 + 细情节点** → `plot-workflow`
+- **剧本已定、开始出片** → `directing-ai-films`
+- **只要某种电影感** → 直接加载对应 `style-*`
 
 更多组合见 [docs/skill-dependencies.md](docs/skill-dependencies.md) 与 [docs/workflow-examples.md](docs/workflow-examples.md)。
 
@@ -536,24 +676,33 @@ $ip-evaluator
 
 ```
 screen-creative-skills/
-├── category/                 # 中文 Skills（31）
-│   ├── story-analysis/       # 故事分析 (8)
-│   ├── character-analysis/   # 人物分析 (2)
-│   ├── evaluation/           # 评估筛选 (4)
-│   ├── creation/             # 创作策划 (2)
-│   ├── series-analysis/      # 剧集分析 (1)
-│   ├── workflow/             # 工作流编排 (2)
-│   ├── result-processing/    # 结果处理 (2)
-│   ├── tools/                # 工具辅助 (4)
-│   ├── knowledge-research/   # 知识检索 (2)
-│   └── novel-screening/      # 小说初筛 (4)
-├── english-version/category/ # 英文 Skills（同步）
+├── category/                      # 中文 Skills（86）
+│   ├── story-analysis/            # 故事分析 (8)
+│   ├── character-analysis/        # 人物分析 (2)
+│   ├── evaluation/                # 评估筛选 (4)
+│   ├── creation/                  # 创作策划 (2)
+│   ├── series-analysis/           # 剧集分析 (1)
+│   ├── workflow/                  # 工作流编排 (2)
+│   ├── result-processing/         # 结果处理 (2)
+│   ├── tools/                     # 工具辅助 (4)
+│   ├── knowledge-research/        # 知识检索 (2)
+│   ├── novel-screening/           # 小说初筛 (4)
+│   ├── ai-directing/              # AI 成片总导演 (1)
+│   ├── ai-formats/                # AI 内容类型 (16)
+│   ├── ai-styles/                 # AI 风格家族 (20)
+│   └── ai-production/             # AI 生产技能 (18)
+├── english-version/category/      # 英文 Skills（同步 86）
+├── knowledge/                     # 海外真实 prompt 蒸馏索引与生产资产
 ├── scripts/
-│   ├── install-skills.sh     # 三端安装
-│   └── validate-skills.py    # 结构校验
+│   ├── install-skills.sh
+│   ├── validate-skills.py
+│   ├── search_knowledge.py
+│   ├── lint_prompt.py
+│   └── route_model.py
 ├── docs/
 │   ├── skill-dependencies.md
-│   └── workflow-examples.md
+│   ├── workflow-examples.md
+│   └── overseas-prompt-sources.md
 └── README.md
 ```
 
@@ -575,10 +724,22 @@ screen-creative-skills/
 
 | 版本 | 日期 | 更新内容 |
 |------|------|----------|
+| 3.0.0 | 2027-01-03 | 新增 55 个 AI 成片 Skills；从海外优质项目真实整理上万条以上提示词，完整底库 1,556,933 条；补齐类型、风格、分镜、选模型、修片与交付链路 |
 | 2.2.0 | 2026-10-12 | 三端安装说明与脚本；删除无用 changelog/版本历史；精简 frontmatter；强化 workflow 调用链、novel/ip 评估分工与硬约束；结构校验脚本 |
 | 2.1.0 | 2026-01-11 | 维护者信息；README 扩展短剧/中长剧/长剧/电影场景与案例 |
 | 2.0.0 | 2026-01-11 | 按官方规范重构 31 个 Skills |
 | 1.0 | 2026-01-10 | 初始版本 |
+
+---
+
+## 相关项目
+
+- AI 影视创作手册：https://github.com/VanGong1999/ai-video-prompts-and-creators
+- AI 界面美学图鉴：https://github.com/VanGong1999/ai-ui-aesthetics-and-prompts
+- 剧本知识库：https://github.com/VanGong1999/skills
+- 影视创作 Skills：https://github.com/VanGong1999/screen-creative-skills
+- 多智能体批量剧本策划评估：https://github.com/VanGong1999/juben
+- 商业化写作多智能体：https://github.com/VanGong1999/ai-commerical-writing-personalagents
 
 ---
 
@@ -611,8 +772,8 @@ screen-creative-skills/
 
 **让 AI 成为你的创作伙伴**
 
-**31 个专业 Skills，为你的影视创作保驾护航**
+**86 个专业 Skills：31 个把故事做对，55 个把镜头拍出来**
 
-**支持竖屏短剧 · 中长剧 · 长剧/电视剧 · 电影剧本 · IP 改编**
+**支持竖屏短剧 · 漫剧 · TVC · 电影短片 · IP 改编 · 从剧本到成片**
 
 </div>
